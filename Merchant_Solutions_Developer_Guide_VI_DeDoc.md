@@ -289,18 +289,30 @@ Trong giao dịch thanh toán thẻ, sự cố rủi ro nhất là **Kết nối
 
 ```mermaid
 stateDiagram-v2
-    [*] --> GỬI_YÊU_CẦU (SENT)
-    GỬI_YÊU_CẦU --> THÀNH_CÔNG (APPROVED): Nhận phản hồi Approve
-    GỬI_YÊU_CẦU --> TỪ_CHỐI (DECLINED): Nhận phản hồi Decline
-    GỬI_YÊU_CẦU --> BẤT_ĐỊNH (UNKNOWN): Mất kết nối / Timeout
+    direction TB
 
-    BẤT_ĐỊNH --> THÀNH_CÔNG (APPROVED): Tiến hành Truy vấn (Inquiry) xác nhận đã trừ tiền
-    BẤT_ĐỊNH --> TỪ_CHỐI (DECLINED): Truy vấn xác nhận chưa tạo giao dịch
-    BẤT_ĐỊNH --> CHỜ_HỦY (REVERSAL_PENDING): Đã trừ tiền nhưng hết thời gian nghiệp vụ
-    CHỜ_HỦY --> ĐÃ_HỦY (REVERSED): Thực hiện Hủy giữ tiền thành công
+    state "GỬI YÊU CẦU<br/>(SENT)" as SENT
+    state "THÀNH CÔNG<br/>(APPROVED)" as APPROVED
+    state "TỪ CHỐI<br/>(DECLINED)" as DECLINED
+    state "BẤT ĐỊNH<br/>(UNKNOWN)" as UNKNOWN
+    state "CHỜ HỦY<br/>(REVERSAL_PENDING)" as REVERSAL_PENDING
+    state "ĐÃ HỦY<br/>(REVERSED)" as REVERSED
+    state "ĐÃ THU TIỀN<br/>(CAPTURED)" as CAPTURED
 
-    THÀNH_CÔNG --> ĐÃ_THU_TIỀN (CAPTURED)
-    THÀNH_CÔNG --> ĐÃ_HỦY (REVERSED)
+    [*] --> SENT: Gửi yêu cầu (MPGS/NAPAS)
+
+    SENT --> APPROVED: Nhận phản hồi Approve
+    SENT --> DECLINED: Nhận phản hồi Decline
+    SENT --> UNKNOWN: Mất kết nối / Timeout
+
+    UNKNOWN --> APPROVED: Inquiry -> Xác nhận đã trừ tiền
+    UNKNOWN --> DECLINED: Inquiry -> Xác nhận chưa tạo GD
+    UNKNOWN --> REVERSAL_PENDING: Hết thời gian nghiệp vụ / Timeout
+
+    REVERSAL_PENDING --> REVERSED: Thực hiện Hủy giữ tiền thành công (Reversal)
+
+    APPROVED --> CAPTURED: Quyết toán / Thu tiền (Capture)
+    APPROVED --> REVERSED: Hủy giao dịch (Refund / Void)
 ```
 
 ---

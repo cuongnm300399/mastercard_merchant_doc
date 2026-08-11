@@ -241,60 +241,42 @@ Trong Metro PAYG, số tiền tại tap-in có thể chỉ là **nominal amount*
 
 ```mermaid
 flowchart TB
-    subgraph Users[Người dùng và kênh]
-        Passenger[Passenger/Cardholder]
-        MerchantOps[Merchant Admin/Operator]
-        Inspector[Inspector/Service Desk]
-        Web[Merchant Web]
-        App[Mobile App]
-        Terminal[POS/Validator/Gate]
+    subgraph EDGE[Lớp tiếp nhận & Thiết bị - Trang 40 PDF]
+        Passenger[Hành khách / Cardholder]
+        Admin[Quản trị viên / Merchant Admin]
+        Web[Website Bán Vé]
+        App[Ứng dụng Mobile]
+        Gate[Cổng xoay Metro / Gate]
+        Val[Máy soát vé Bus / Validator]
     end
 
-    subgraph MPMS[MPMS / Transit Payment Hub]
-        Portal[Merchant & Operations Portal]
-        API[API Gateway / Partner Integration]
-        MerchantDomain[Merchant Management]
-        FareDomain[Fare & Journey Management]
-        TxDomain[Transaction Orchestration]
-        RiskDomain[Risk Management]
-        PayDomain[Payment Processing]
-        OpsDomain[Financial / History / Reporting]
-        DeviceDomain[Device Management]
+    subgraph MPMS[Hệ thống MPMS Central Hub - Trang 12 PDF]
+        APIGW[Cổng kết nối API / Device Gateway]
+        MM[Quản lý Merchant & Thiết bị<br/>Merchant & Device Management]
+        FARE[Quản lý Giá vé & Hành trình<br/>Fare & Journey Engine]
+        TX[Bộ điều phối Giao dịch<br/>Transaction Orchestrator]
+        RISK[Động cơ Rủi ro & Deny List<br/>Risk & Deny List Engine]
+        PAY[Bộ kết nối Thanh toán<br/>Payment Connector Service]
+        FIN[Xử lý Tài chính & Đối soát<br/>Financial & Reconciliation]
     end
 
-    subgraph External[Hệ thống ngoài]
-        TMS[Metro/Bus Management System]
-        Invoice[Invoice Issuer]
-        MPGS[MPGS]
-        NAPAS[NAPAS]
-        Wallet[E-Wallet]
-        Acquirer[Acquirer]
-        Issuer[Issuer/Card Scheme]
+    subgraph EXT[Hệ thống Bên ngoài - Trang 13 PDF]
+        MPGS[Cổng MPGS]
+        NAPAS[Cổng NAPAS]
+        ACQ[Acquirer Host]
+        ISSUER[Issuer Bank / Card Scheme]
     end
 
-    Passenger --> Web
-    Passenger --> App
-    Passenger --> Terminal
-    MerchantOps --> Portal
-    Inspector --> Portal
-    Web --> API
-    App --> API
-    Terminal --> API
-    Portal --> MerchantDomain
-    API --> FareDomain
-    API --> TxDomain
-    TxDomain --> RiskDomain --> PayDomain
-    MerchantDomain --> TxDomain
-    FareDomain --> TxDomain
-    DeviceDomain <--> Terminal
-    OpsDomain <--> TxDomain
-    TMS <--> FareDomain
-    OpsDomain <--> Invoice
-    PayDomain --> MPGS
-    PayDomain --> NAPAS
-    PayDomain --> Wallet
-    PayDomain --> Acquirer
-    Acquirer --> Issuer
+    Passenger --> Web & App & Gate & Val
+    Admin --> MM
+    Web & App & Gate & Val --> APIGW
+    APIGW --> TX & FARE
+    FARE --> TX
+    TX --> RISK --> PAY
+    MM --> TX
+    PAY --> MPGS & NAPAS & ACQ
+    ACQ --> ISSUER
+    TX -.-> FIN
 ```
 
 ## 5.1. Hai luồng dữ liệu khác nhau
@@ -943,16 +925,30 @@ MPGS, NAPAS và từng acquirer trả field/response code khác nhau. Transactio
 
 ```mermaid
 stateDiagram-v2
-    [*] --> SENT
-    SENT --> APPROVED: Response approved
-    SENT --> DECLINED: Response declined
-    SENT --> UNKNOWN: Timeout / connection lost
-    UNKNOWN --> APPROVED: Inquiry/callback confirms approved
-    UNKNOWN --> DECLINED: Inquiry confirms declined/not found
-    UNKNOWN --> REVERSAL_PENDING: Possible approval, operation no longer needed
-    REVERSAL_PENDING --> REVERSED
-    APPROVED --> CAPTURED
-    APPROVED --> REVERSED
+    direction TB
+
+    state "GỬI YÊU CẦU<br/>(SENT)" as SENT
+    state "THÀNH CÔNG<br/>(APPROVED)" as APPROVED
+    state "TỪ CHỐI<br/>(DECLINED)" as DECLINED
+    state "BẤT ĐỊNH<br/>(UNKNOWN)" as UNKNOWN
+    state "CHỜ HỦY<br/>(REVERSAL_PENDING)" as REVERSAL_PENDING
+    state "ĐÃ HỦY<br/>(REVERSED)" as REVERSED
+    state "ĐÃ THU TIỀN<br/>(CAPTURED)" as CAPTURED
+
+    [*] --> SENT: Gửi yêu cầu (MPGS/NAPAS)
+
+    SENT --> APPROVED: Nhận phản hồi Approve
+    SENT --> DECLINED: Nhận phản hồi Decline
+    SENT --> UNKNOWN: Mất kết nối / Timeout
+
+    UNKNOWN --> APPROVED: Inquiry -> Xác nhận đã trừ tiền
+    UNKNOWN --> DECLINED: Inquiry -> Xác nhận chưa tạo GD
+    UNKNOWN --> REVERSAL_PENDING: Hết thời gian chờ nghiệp vụ (Timeout Expired)
+
+    REVERSAL_PENDING --> REVERSED: Thực hiện Hủy giữ tiền thành công (Reversal)
+
+    APPROVED --> CAPTURED: Quyết toán / Thu tiền (Capture)
+    APPROVED --> REVERSED: Hủy giao dịch (Refund / Void)
 ```
 
 Khi request timeout:
