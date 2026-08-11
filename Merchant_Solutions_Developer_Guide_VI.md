@@ -1290,44 +1290,53 @@ Tài liệu mô tả MTT với bước `VERIFY` cho payment account mới, sau �
 
 ```mermaid
 sequenceDiagram
-    autonumber
-    participant P as Passenger
-    participant GATE as Metro Gate
-    participant F as Fare/Journey
-    participant T as Transaction Service
-    participant MPGS as MPGS
-    participant I as Issuer
+    actor P as 👤 Hành khách
+    participant GATE as 🚪 Cổng Metro
+    participant F as 🧮 Fare Engine
+    participant T as ⚙️ Transaction Engine
+    participant MPGS as 🏦 Payment Gateway
+    participant I as 🏛️ Issuer Bank
 
-    P->>GATE: First tap-in
-    GATE->>F: TAP_IN
-    F->>T: Verify payment account if new/unknown
-    T->>MPGS: VERIFY
-    MPGS->>I: Verify request
-    I-->>MPGS: Verify response
-    MPGS-->>T: Verified/failed
+    Note over P, I: 🔹 GIAI ĐOẠN 1: QUẸT VÀO (TAP-IN) & XÁC THỰC THẺ
 
-    alt Verified/local policy allows
-        F-->>GATE: Open gate
-        F->>F: Open journey/aggregation
-    else Failed
-        F-->>GATE: Reject or deferred-risk path
+    P->>GATE: Quẹt thẻ vào (Tap-in)
+    GATE->>F: Gửi TAP_IN (Token / PAR)
+    F->>T: Yêu cầu Verify tài khoản
+    T->>MPGS: Gọi VERIFY 0đ
+    MPGS->>I: Chuyển yêu cầu tới Issuer
+    I-->>MPGS: Phản hồi Verified / Declined
+    MPGS-->>T: Trả kết quả về MPMS
+
+    alt Verified / Chính sách cho phép
+        T-->>F: Thẻ hợp lệ
+        F-->>GATE: Trả lệnh Mở cổng
+        F->>F: Tạo Journey & Chu kỳ gom
+        GATE-->>P: Mở cổng xoay (Open Gate)
+    else Failed / Thẻ từ chối
+        T-->>F: Thẻ không hợp lệ
+        F-->>GATE: Từ chối mở cổng (Reject)
+        GATE-->>P: Báo lỗi & Giữ cổng đóng
     end
 
-    P->>GATE: Tap-out
-    GATE->>F: TAP_OUT
-    F->>F: Calculate and aggregate fare
-    F->>T: AUTHORIZE aggregated amount
-    T->>MPGS: AUTHORIZE
-    MPGS->>I: Authorization
-    I-->>MPGS: Result
-    MPGS-->>T: Result
+    Note over P, GATE: 🚆 GIAI ĐOẠN 2: HÀNH TRÌNH TÀU METRO
 
-    alt Approved
-        T->>MPGS: CAPTURE
-        MPGS-->>T: Captured
-        T-->>F: PAID
-    else Declined
-        T-->>F: Create debt and deny-list workflow
+    Note over P, I: 🔹 GIAI ĐOẠN 3: QUẸT RA (TAP-OUT) & GOM TIỀN (CAPTURE)
+
+    P->>GATE: Quẹt thẻ ra (Tap-out)
+    GATE->>F: Gửi TAP_OUT
+    F->>F: So khớp hành trình & Tính giá vé<br/>Cộng dồn vào Chu kỳ gom
+    F->>T: Lệnh thu tổng tiền gom
+    T->>MPGS: Gọi API AUTHORIZE + CAPTURE
+    MPGS->>I: Chuyển yêu cầu xử lý tài chính
+    I-->>MPGS: Phản hồi phê duyệt
+    MPGS-->>T: Thu tiền thành công
+
+    alt Approved / Thành công
+        T-->>F: Gạch nợ thành công (PAID)
+        F->>F: Đóng Journey & Aggregation
+    else Declined / Từ chối
+        T-->>F: Ghi nhận Nợ (Create Debt)
+        F->>F: Đưa vào Deny List & Truy thu (MIDR)
     end
 ```
 

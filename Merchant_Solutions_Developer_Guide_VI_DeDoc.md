@@ -252,28 +252,28 @@ Hệ thống thanh toán giao thông quốc tế được chia làm 5 lớp tiê
 ```mermaid
 sequenceDiagram
     autonumber
-    participant T as Thiết bị (Validator / Gate)
-    participant GW as Cổng API (API Gateway)
-    participant TX as Điều phối Giao dịch (Transaction Orchestrator)
-    participant RISK as Engine Rủi ro (Risk Engine)
-    participant PAY as Kết nối Thanh toán (Payment Connector)
-    participant PSP as Cổng Gateway (MPGS / NAPAS)
+    actor T as 📱 Thiết bị (Validator / Gate)
+    participant GW as 🛡️ Cổng API (API Gateway)
+    participant TX as ⚙️ Điều phối GD (Transaction Orchestrator)
+    participant RISK as 🔍 Risk Engine (Rules & Deny List)
+    participant PAY as 🔌 Payment Connector Service
+    participant PSP as 🏦 Cổng Thanh toán (MPGS / NAPAS)
 
-    T->>GW: Gửi Yêu cầu Thanh toán / Tap (kèm Idempotency Key)
-    GW->>GW: Xác minh Chữ ký (mTLS / Signature) & Rate Limit
-    GW->>TX: Chuyển đổi Yêu cầu Chuẩn hóa (Canonical Request)
-    TX->>TX: Khởi tạo Trạng thái Giao dịch (RECEIVED)
-    TX->>RISK: Kiểm tra Quy tắc Rủi ro (Evaluate Risk Rules - Trang 30 PDF)
+    T->>GW: 1. Gửi Yêu cầu Thanh toán / Tap (kèm Idempotency Key)
+    GW->>GW: 2. Xác minh Chữ ký (mTLS / Signature) & Rate Limit
+    GW->>TX: 3. Chuyển đổi Yêu cầu Chuẩn hóa (Canonical Request)
+    TX->>TX: 4. Khởi tạo Trạng thái Giao dịch (RECEIVED)
+    TX->>RISK: 5. Kiểm tra Quy tắc Rủi ro (Evaluate Risk Rules - Trang 30 PDF)
 
-    alt Bị Từ chối bởi Risk Engine
-        RISK-->>TX: Kết quả Từ chối (REJECT) + Lý do
-        TX-->>GW: Trả lỗi Rủi ro
-        GW-->>T: Từ chối mở cổng / Báo lỗi
-    else Được phép đi tiếp (ALLOWED)
+    alt 🔴 Bị Từ chối bởi Risk Engine
+        RISK-->>TX: Kết quả Từ chối (REJECT) + Lý do rủi ro
+        TX-->>GW: Trả lỗi Rủi ro chuẩn hóa
+        GW-->>T: Phản hồi Thiết bị (Từ chối mở cổng / Báo lỗi)
+    else 🟢 Được phép đi tiếp (ALLOWED)
         RISK-->>TX: Cho phép (ALLOW) + Ràng buộc Định tuyến (Trang 29 PDF)
         TX->>PAY: Gửi lệnh Ủy quyền (Authorize Command)
         PAY->>PSP: Gọi API cổng MPGS / NAPAS theo định dạng riêng (Trang 31 PDF)
-        PSP-->>PAY: Phản hồi từ Cổng / Ngân hàng
+        PSP-->>PAY: Phản hồi kết quả từ Cổng / Ngân hàng
         PAY-->>TX: Chuẩn hóa Mã kết quả (Normalized Result)
         TX->>TX: Cập nhật Trạng thái (AUTHORIZED / DECLINED)
         TX-->>GW: Trả kết quả chuẩn hóa
@@ -339,40 +339,47 @@ flowchart TD
 
 ```mermaid
 sequenceDiagram
-    autonumber
-    participant P as Hành khách (Passenger)
-    participant IN as Cổng Vào (Entry Gate)
-    participant OUT as Cổng Ra (Exit Gate)
-    participant FARE as Động cơ Giá vé (Fare Engine)
-    participant TX as Động cơ Giao dịch (Transaction Engine)
-    participant PSP as Cổng Thanh toán (MPGS)
+    actor P as 👤 Hành khách
+    participant IN as 🚪 Cổng Vào
+    participant OUT as 🚪 Cổng Ra
+    participant FARE as 🧮 Fare Engine
+    participant TX as ⚙️ Transaction Engine
+    participant PSP as 🏦 Payment Gateway
 
-    P->>IN: Quẹt vào (Tap-in)
-    IN->>IN: Kiểm tra Hạn thẻ local, Deny List local & Chip CDA (Trang 134 PDF)
-    IN->>FARE: Gửi sự kiện TAP_IN
-    FARE->>FARE: Khởi tạo Chuyến đi (Journey) & Chu kỳ Gom (Aggregation Cycle)
+    Note over P, PSP: 🔹 GIAI ĐOẠN 1: QUẸT VÀO (TAP-IN)
 
-    opt Nếu là lượt quẹt đầu tiên trong chu kỳ
-        FARE->>TX: Yêu cầu Giữ tiền Danh nghĩa (Nominal Auth - Trang 135 PDF)
-        TX->>PSP: Gửi AUTHORIZE 1.000 VND / 10.000 VND
-        PSP-->>TX: Phản hồi Thành công (Approved)
+    P->>IN: Quẹt thẻ vào (Tap-in)
+    IN->>IN: Check offline<br/>(Deny list & Chip CDA)
+    IN->>FARE: Gửi TAP_IN<br/>(Token / PAR)
+    FARE->>FARE: Tạo Journey & Chu kỳ gom
+
+    opt Thử thẻ lượt quẹt đầu tiên
+        FARE->>TX: Giữ tiền danh nghĩa<br/>(Nominal Auth)
+        TX->>PSP: AUTHORIZE 1.000đ
+        PSP-->>TX: Approved
     end
 
-    FARE-->>IN: Trả lệnh Mở cổng xoay (Open Gate)
+    FARE-->>IN: Trả lệnh Mở cổng
+    IN-->>P: Mở cổng xoay (Open Gate)
 
-    Note over P: Hành khách di chuyển trên tàu Metro
+    Note over P, OUT: 🚆 GIAI ĐOẠN 2: HÀNH TRÌNH TÀU METRO
 
-    P->>OUT: Quẹt ra (Tap-out)
-    OUT->>FARE: Gửi sự kiện TAP_OUT
-    FARE->>FARE: So khớp Chuyến đi (Match Journey) & Tính giá vé chính xác (Trang 136 PDF)
-    FARE->>FARE: Cộng dồn tiền vé vào Chu kỳ Gom (Aggregation)
+    Note over P, PSP: 🔹 GIAI ĐOẠN 3: QUẸT RA (TAP-OUT) & GOM TIỀN (CAPTURE)
 
-    alt Chu kỳ Gom vẫn chưa kết thúc
-        FARE-->>OUT: Đóng chuyến đi, mở cổng cho ra, chờ chuyến tiếp theo
-    else Chu kỳ Gom kết thúc (Hết ngày / Đạt hạn mức tiền / Đạt số chuyến)
-        FARE->>TX: Lệnh thu tổng tiền gom (Capture Aggregated Fare - Trang 138 PDF)
-        TX->>PSP: Gọi API CAPTURE (Ví dụ: Tổng 45.000 VND)
-        PSP-->>TX: Kết quả Thu tiền thành công
+    P->>OUT: Quẹt thẻ ra (Tap-out)
+    OUT->>FARE: Gửi TAP_OUT
+    FARE->>FARE: So khớp & Tính tiền vé<br/>Cộng dồn vào Chu kỳ gom
+
+    alt Chu kỳ gom chưa kết thúc
+        FARE-->>OUT: Đóng chuyến & Mở cổng ra
+        OUT-->>P: Mở cổng cho khách ra
+    else Cuối ngày / Hết chu kỳ gom
+        FARE->>TX: Lệnh thu tổng tiền gom<br/>(Capture Aggregated Fare)
+        TX->>PSP: CAPTURE tổng tiền<br/>(Ví dụ: 45.000đ)
+        PSP-->>TX: Thu tiền thành công
+        TX-->>FARE: Đánh dấu Paid & Closed
+        FARE-->>OUT: Trả lệnh Mở cổng ra
+        OUT-->>P: Mở cổng cho khách ra
     end
 ```
 
