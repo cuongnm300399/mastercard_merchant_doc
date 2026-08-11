@@ -1,0 +1,53 @@
+27
+CONFIGURATION & SYNC FLOW ON MPMS
+Merchant Profile 
+Config
+Service Provider 
+Profile Config
+Transaction 
+Processing Config
+1
+2
+3
+By Admin Users
+Internal 
+Users Config
+Client Users
+Config
+4
+6
+5
+Service Provider 
+Users Config
+By Admin Users or Operator uses (after privileges assignment)
+Loyalty Program 
+Config
+Promotion 
+Campaign Config
+L& P Processing 
+Config
+7
+8
+9
+Financial 
+Processing
+13
+History Transaction
+Reporting
+14
+15
+Transaction 
+Processing Config
+10
+Risk Management 
+Config
+Payment 
+Processing Config
+11
+12
+Data Sync
+Data Sync
+Data Sync
+Data Sync
+Data Sync
+Data Sync

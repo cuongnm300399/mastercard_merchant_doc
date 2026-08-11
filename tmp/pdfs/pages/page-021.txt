@@ -1,0 +1,83 @@
+21
+TRANSACTION MANAGEMENT MODULES
+• Transaction processing (TP) ID
+• Transaction Processing Name
+• Transaction Routing ID
+• L&P Processing ID
+Transaction Processing Profile
+• Profile Management Rule
+–
+MID or TP ID or TR ID
+–
+Action
+• Account Management Rule
+• Payer Authentication
+–
+MID or TP ID or TR ID
+–
+Action
+• Negative/Positive Acquirer Lists
+–
+MID or TP ID or TR ID
+–
+Action
+• Counter Velocity
+–
+MID or TP ID or TR ID
+–
+Action
+• Value-Based Velocity
+–
+MID or TP ID or TR ID
+–
+Action
+• Merchant Threshold Velocity
+–
+MID or TP ID or TR ID
+–
+Action
+• Change-Detection Velocity
+–
+MID or TP ID or TR ID
+–
+Action
+• Customized Rules
+Risk Rule Configuration
+• Payment Initiator
+• Payment gateway
+–
+MID
+–
+Integration Credential
+• Key Management
+• Token/ Encrypted/ PAN Hash/ Mask card 
+Vault
+Payment Processing Module
+Transaction Processing 
+Module
+MST Management
+Account Management 
+Module
+Loyalty & Promotion 
+Module
+Merchant Management System
+Risk Rule Modules
+Payment Processing Module
+Financial Processing 
+Module
+Historical Transaction 
+Module
+Reporting Module
+Operation Management Modules
+Manage 
+User access
+Sync MST 
+data
+Sync Loyalty 
+Processing
+Synchronize Transaction data for 
+operation processing
+Sync 
+Parameter 
+for Rule 
+setup

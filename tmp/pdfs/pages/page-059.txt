@@ -1,0 +1,65 @@
+59
+59
+Travel
+Exit
+0
+Verify Request
+Issuer
+Verify Request
+Verify  Response
+Verify Response
+1
+2
+3
+4
+RIDE 1
+RIDE 2
+Back office sends acquirer tap details 
+to enable initial auth request with 
+nominal amount
+VISA MOBILITY TRANSPORT TRANSACTION FOR BUS
+Transaction 
+Management 
+Module
+
+Card expiry date
+
+Not in Deny List
+
+CDA
+Accept
+Decline
+Entry
+Travel
+Exit
+Entry
+Deferred Authorization
+Sync transaction 
+data
+Accept
+Decline
+Deferred Authorization
+
+Card expiry date
+
+Not in Deny List
+
+CDA
+Sync transaction 
+data
+7
+Back office calculates final cost of travel and 
+acquirer sends final authorize amount to issuer
+Auth Request
+Issuer
+Auth Request
+Auth  Response
+Auth Response
+1
+2
+3
+4
+Transaction 
+Management 
+Module
+Capture API is processed after the authorization is successful

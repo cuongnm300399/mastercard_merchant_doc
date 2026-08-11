@@ -1,0 +1,56 @@
+50
+Terminals
+TERMINAL APPS DEVELOPMENT MANAGEMENT
+•
+Collect EMV information 
+•
+Process MC & Visa Contactless Card 
+Payment
+International Payment Service
+•
+Manage Ticket Generation
+•
+Ticket Printing format
+Ticket Sale Services
+•
+Read QR data
+•
+Process QR Payment
+QR Payment Service
+MDM Server
+•
+Collect EMV information 
+•
+Process Napas Card Payment
+Domestic Payment Service
+•
+Monitor Device Performance
+•
+Update status to Device 
+Management
+Device Monitoring Service
+Device Management 
+Module
+Transaction 
+Processing Module
+Integrate for 
+App Updating/ EMV 
+Profile Management/ 
+Device Status
+Integrate for 
+Payment List Management
+Integrate for payment 
+processing
+PAYMENT 
+APP
+BUS 
+TRANSIT 
+APP
+•
+Collect GPS data from 
+terminal
+GPS Collection
+•
+Tracking stations on 
+the journey
+Station Tracking

@@ -1,0 +1,66 @@
+55
+REAL TIME AUTHORIZTION
+Entry
+Travel
+Exit
+Issuer
+Authorization 
+Request
+Authorization 
+Request
+Authorization 
+Response
+Authorization 
+Response
+DEFERRED AUTHORIZATION
+Authorization 
+Request
+Issuer
+Authorization 
+Request
+1
+2
+3
+5
+0
+Authorization 
+Response
+Authorization 
+Response
+1
+2
+3
+4
+MC RETAIL-LIKE ACCEPTANCE MODEL FOR BUS
+Transaction 
+Management 
+Module
+Deferred Authorization
+Transaction 
+Management 
+Module
+
+Card expiry date
+
+Not in Deny List
+
+CDA
+Accept
+Decline
+Sync transaction 
+data
+4
+6
+•
+Basic entry checks and auth send in 
+real time and wait for response
+•
+Denied entry if authorization failed
+•
+Basic entry checks to 
+allow entry
+•
+Authorization sent 
+during journey
+Capture API is processed after the authorization is successful
+Capture API is processed after the authorization is successful

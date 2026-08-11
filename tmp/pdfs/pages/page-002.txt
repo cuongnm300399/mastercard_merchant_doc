@@ -1,0 +1,11 @@
+2
+OVERVIEW 4 PARTIES MODEL IN CARD PAYMENT
+1
+1.
+Merchant
+2.
+Acquirer
+3.
+Issuer
+4.
+Cardholder

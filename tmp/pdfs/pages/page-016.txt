@@ -1,0 +1,147 @@
+16
+MERCHANT MANAGEMENT MODULES – MST MANAGEMENT 
+Merchant Profile with Acquirer
+• Merchant Name
+Acquiring Profile
+• Acquirer bank
+• Contract agreement ID 
+(Contract ID managed by 
+Merchant)
+• Pricing setup 
+• Category Code (Provided by 
+Bank)
+• Category Code Description 
+(Provided by bank according to 
+business license)
+• Merchant ID (Provided by 
+Bank)
+• Payment Gateway
+–
+MPGS
+–
+Napas
+Acceptance
+• Card Schemes (MC/ Visa/ JCB 
+for MPGS)
+• Currency (for MPGS)
+Integration Model (Align with 
+Acquirer’s setup)
+• Hosted Check Out
+• Hosted Session
+• Direct Payment
+3DS Authentication
+•
+Mastercard 3DS
+•
+Visa 3DS
+•
+Napas 3DS
+Merchant Profile Creation 
+(According to Merchant Profile at Acquirer)
+Transaction Type
+• Auth
+• Capture
+• Purchase
+• Voids
+• Refunds
+• Verify
+• Tokenize
+Additional Feature
+• Recurring
+• Card Present transaction
+• Enforce Unique Merchant 
+Transaction Reference
+• Enforce Unique Order 
+Reference
+Token Management
+• Setup Token Pool with 
+Token ID
+•
+Gateway Token
+•
+Network Token (MPGS)
+Terminal ID
+• TID
+• Location (For physical 
+terminal)
+•
+Service Provider ’s name
+•
+Service ID (Managed by Merchant)
+•
+Contract number (Contract between 
+Merchant and Providers)
+•
+Category Code (ISO standard of 
+Payment)
+•
+Category Code Description (ISO 
+standard of Payment)
+•
+Pricing for service provider
+•
+Address
+•
+Website
+•
+Contact name 
+•
+Contact Mobile Number
+•
+Contact Email
+Service Provider Creation 
+(Managed by Merchant)
+Merchant/Service/ Processing Rule 
+(MST) Management
+Transaction Routing Profile
+•
+Transaction Routing (TR) ID
+•
+Routing Name
+•
+Service ID (allow to choose 
+Multiple Service ID)
+Routing method
+•
+Round Robin - MID (allow to choose 
+multiple MID)
+•
+First in-list - MID (Choose the 
+priority order with volume or 
+number of transaction)
+Risk Management
+•
+Enable Risk Management
+NOTE: Service ID & MID must have the 
+same MCC
+Transaction Routing Creation
+Account Management 
+Module
+Manage User access
+Config Loyalty & Promotion 
+by services
+Loyalty & Promotion 
+Module
+Transaction Processing 
+Module
+Risk Management 
+Module
+Payment Processing 
+Module
+Transaction Management Modules
+Financial Processing 
+Module
+Historical Transaction 
+Module
+Reporting Module
+Operation Management Modules
+Synchronize MID/ Service ID / TP 
+rule for further configuration
+Merchant 
+Profile
+Service 
+Provider Profile
+Transaction 
+Processing Profile
+Synchronize MID/ Service ID / for financial 
+configuration and reporting customize

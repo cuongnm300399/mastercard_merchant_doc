@@ -1,0 +1,92 @@
+24
+OPERATION MANAGEMENT MODULES
+Accounting setup
+• Merchant & Bank
+–
+Merchant ID
+–
+Settlement amount
+–
+Processing Amount 
+• Merchant & Service Provider 
+–
+Service ID
+–
+Settlement amount
+–
+Processing Amount
+–
+Commission Amount (If have)
+• Loyalty point
+–
+Service ID
+–
+Expense for point
+• Promotion Campaign
+–
+Service ID
+–
+Expense for promotion
+Invoice Integration
+Reconciliation & Settlement
+Financial Processing Module
+Transaction Data Record
+• Transaction date
+• MID & Service ID
+• Processed by
+• Payment method
+• Card/ Wallet ID/…
+• Transaction Amount
+• Reference ID/ Order ID/ Ref. code
+• Approval code
+• Response code
+• Invoice ID
+• Reconciliation status
+• Settlement status.
+• View log
+Historical Transaction 
+Financial Processing Module
+Web Server
+App Server
+Website
+Application
+Merchants
+Website
+Application
+Service Provider
+Website
+Application
+Client Users
+• Gateway processing fee report
+• Transaction volume by MID
+• Transaction volume by Service ID
+• Processing fee by MID
+• Processing fee by Service ID
+• Pending settlement report
+• Mismatch reconciliation report
+• Acquiring volume by MPGS
+• Acquiring volume by Napas
+• Other reports
+Reporting
+Transaction Processing 
+Module
+Risk Management 
+Module
+Payment Processing 
+Module
+Transaction Management Modules
+Merchant/Service/ 
+Transaction Processing 
+(MST) Management
+Account Management 
+Module
+Loyalty & Promotion 
+Module
+Merchant Management Modules
+Integrate for Financial Processing/ Sync 
+transaction  data
+Historical Transaction 
+Module
+Reporting Module
+Sync for Financial Processing/ Sync 
+transaction  data

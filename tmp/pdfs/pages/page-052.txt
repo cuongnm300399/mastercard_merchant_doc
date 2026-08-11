@@ -1,0 +1,21 @@
+52
+OPEN-LOOP TRANSIT PAYMENT MODEL THROUGH MPGS
+11
+1.
+Open-Loop Payment for Transit with EMV cards
+2.
+MC Retail like acceptance vs Visa Known Fare Transaction
+3.
+MC – Retail Like Acceptance Model For Bus
+4.
+VISA – Know Fare Transaction (KFT) for Bus
+5.
+MC Pay as You go (PAYG) vs Visa Mobility Transport Transaction (MTT)
+6.
+MC – Pay As You Go (PAYG) for Bus
+7.
+VISA – Mobility Transport Transaction (KFT) for Bus
+8.
+MC – Pay As You Go (PAYG) for Metro
+9.
+VISA – Mobility Transport Transaction (KFT) for Metro

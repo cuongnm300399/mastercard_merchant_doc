@@ -1,0 +1,30 @@
+26
+Web/ App/ Device/ 
+Partners
+MPMS
+MPGS/ NAPAS
+OVERVIEW TRANSACTION PROCESSING CONCEPT
+API INTEGRATION
+Merchant’s API
+Payment Gateway API
+TRAFFIC
+Transaction 
+Processing Module
+Risk Management 
+Module
+Payment Processing 
+Module
+MID 1
+MID 2
+MID 3
+Merchant
+Risk Rules
+Rule 
+MID 1
+MPGS
+Other 
+gateways
+Validate Service ID & 
+MID 
+Validate Service Risk 
+rule

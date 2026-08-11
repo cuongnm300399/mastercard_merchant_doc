@@ -1,0 +1,178 @@
+29
+TRANSACTION PROCESSING FUNCTION
+Transaction Processing 
+Module
+Website
+Application
+Merchants
+Use SSL certificate to 
+authenticate message 
+exchange 
+User encryption/ 
+decryption for message 
+exchange
+Transaction Routing Profile
+•
+Transaction Routing (TR) ID
+•
+Routing Name
+•
+Service ID (allow to choose Multiple Service ID)
+Routing method
+•
+Round Robin - MID (allow to choose multiple MID)
+•
+First in-list - MID (Choose the priority order with 
+volume or number of transaction)
+Risk Management
+•
+Enable Risk Management
+NOTE: Service ID & MID must have the same MCC
+Transaction Routing Creation
+Transaction Processing Order:
+1.
+Service IDs
+2.
+Gateways
+A. International card – MPGS and another
+B. Domestic card – Napas
+3.
+MIDs
+A. Round-Robin
+B. First In-list
+NOTE: same service providers should be processed with same 
+MID for each card scheme
+MPGS
+International Another Napas
+MPGS
+International Another Napas
+MID 1
+MID 1
+MID 2
+MID 3
+MID 3
+MID 4
+International card transaction
+Yes
+-
+-
+Yes
+-
+-
+Domestic card transaction
+-
+-
+Yes
+-
+-
+Yes
+International card transaction
+-
+-
+-
+-
++ First in-list
+Yes
+Later
+-
+Yes
+Later
+-
+It w ill depend on the processing fee 
+threshold setup for routing
++ Round Robin
+Yes
+Yes
+-
+Yes
+Yes
+-
+Domestic card transaction
+-
+-
+Yes
+-
+-
+Yes
+International card transaction
++ First in-list
+Yes
+-
+-
+Later
+-
+-
+It w ill depend on the processing fee 
+threshold setup for routing
++ Round Robin
+Yes
+-
+-
+Yes
+-
+-
+Domestic card transaction
++ First in-list
+-
+-
+Yes
+-
+-
+Later
+It w ill depend on the processing fee 
+threshold setup for routing
++ Round Robin
+-
+-
+Yes
+-
+-
+Yes
+International card transaction
++ First in-list
+Yes
+Later
+-
+Later
+Later
+-
+It w ill depend on the processing fee 
+threshold setup for routing
++ Round Robin
+Yes
+Yes
+-
+Yes
+Yes
+-
+Domestic card transaction
++ First in-list
+-
+-
+Yes
+-
+-
+Later
+It w ill depend on the processing fee 
+threshold setup for routing
++ Round Robin
+-
+-
+Yes
+-
+-
+Yes
+If Merchant has only Acquirer A & Acquirer B with MPGS/ Another international gateway & Napas
+NOTE
+Routing Scenarios
+Acquirer A
+Acquirer B
+If Merchant has only Acquirer A OR Acquirer B with MPGS & Napas
+If Merchant has only Acquirer A OR Acquirer B with MPGS/ Another international gateway & Napas
+If Merchant has only Acquirer A AND Acquirer B with MPGS & Napas
+Below is sample Routing scenarios for ecommerce transactions:
+Yes – Later Transactions 1 go to gateway A & 
+Transaction 2 goes to gateway A until hit to the 
+threshold setup
+Yes – Yes Transactions 1 go to gateway A & 
+Transaction 2 goes to gateway B continuously.

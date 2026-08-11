@@ -1,0 +1,37 @@
+97
+Cardholder
+MPGS
+FARE Management
+Payment Module
+AFC
+SUCCESSFUL 
+NON-ZERO 
+DEBT RECOVERY
+WITH 
+FAILED 
+REVERSAL
+Denylist Updating Request
+Denylist Updating Response
+Update Denylist to 
+other terminals
+Notify any failed 
+Denylist Updating
+Zero Debt Recovery  Reversal
+Response
+Attempt to send the 
+reversal from the list 
+until got successful
+API Request
+API Response
+VOID API with  the 
+DEBT  amount
+Zero Debt Recovery Reversal 
+Request
+Verify card is in 
+deny list or not
+No update the 
+Deny list
+Update new 
+denylist version
+Acquirer
+ZERO DEBT RECOVERY – ACQUIRER CALL CENTER (4)

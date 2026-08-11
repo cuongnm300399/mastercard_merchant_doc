@@ -1,0 +1,41 @@
+115
+Cardholder
+Terminal
+MPGS
+FARE Management
+Payment Module
+AFC
+Display Valid
+Card
+Verify Transit model
+Verify Aggregation Info.
+Have Aggregation
+Tap-in Updating status Request
+Tap-in Updating status Response
+Tap-in Status Sync Request
+Tap-in Status Sync Response
+
+Do Aggregation
+
+Update Tap in status
+Aggregation collect request
+Aggregation collect response
+Auth API with 
+AGGREGATED amount
+API Request
+API Response
+
+Update aggregated result
+
+Close the aggregation cycle
+Remove Aggregation info
+MOBILITY & TRANSPORT TRANSACTION (MTT) (4)
+SUCCESFUL 
+AUTHORIZATION
+Capture API with 
+AGGREGATED amount
+API Request
+API Response
+If Auth with nominal amount is 
+successful & the aggregated fare 
+amount hit to the aggregation limit

@@ -1,0 +1,35 @@
+148
+AUTHORIZE API Parameters for MIDR:
+• order.id
+• order.amount - The debt recovery amount
+• order.currency
+• transaction.id - Unique value
+• Transaction.source = MERCHANT
+• transaction.transit.knownfare.type =DEBT_RECOVERY_MERCHANT_INITIATED
+• transaction.transit.knownfare.transportationMode = TRAIN
+• referenceOrderId is required
+• transaction.resubmission = true
+• Sourceoffunds.type = CARD
+CAPTURE API Parameters for MIDR:
+• order.id - Of the successful Authorize
+• transaction.amount - The total aggregated fare
+• transaction.currency - Same as the successful Authorize
+Retail Like Acceptance – Deferred Authorization WITH referenceOrderId
+MERCHANT INITIATED DEBT RECOVERY – HIGHLIGHTING (3)
+CAPTURE API Parameters for MIDR:
+• order.id - Of the successful Authorize
+• transaction.amount - Same as successful Authorize
+• transaction.currency - Same as successful Authorize
+PAYG – Debt Recovery WITH referenceOrderId
+AUTHORIZE API Parameters for MIDR:
+• order.id
+• order.amount - The debt recovery amount
+• order.currency
+• transaction.id - Unique value
+• Transaction.source = MERCHANT
+• Sourceoffunds.type = CARD
+• transaction.transit.aggregatedFare.type = DEBT_RECOVERY_MERCHANT_INITIATED
+• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd
+• transaction.transit.aggregatedFare.transportationMode = TRAIN
+• referenceOrderId is required
+• transaction.resubmission = true

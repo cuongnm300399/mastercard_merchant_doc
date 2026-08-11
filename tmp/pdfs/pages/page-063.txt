@@ -1,0 +1,36 @@
+63
+OVERVIEW DEBT RECOVERY & FRR OR SLL
+Failed 
+Authorization
+Add card to 
+Deny List
+Failed 
+Authorization
+Debt Recovery 
+Process
+Remove card from Deny 
+list
+Successful
+First Ride Risk 
+Failed
+Customer can use card 
+for payment
+Add card to 
+Deny List
+Debt Recovery 
+Process
+Remove card from Deny 
+list
+Successful
+Share Liability Limit
+Failed
+Customer can use card 
+for payment
+•
+Retail- Like Acceptance – Deferred Authorization
+•
+Pay As you Go (PAYG)
+•
+Known Fare Transaction (KFT)
+•
+Mobility Transport Transaction (MTT)

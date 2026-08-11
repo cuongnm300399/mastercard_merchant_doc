@@ -1,0 +1,33 @@
+144
+Cardholder
+Terminal
+MPGS
+Debt Recovery Create request
+API Request
+API Response
+Authorize API with  the 
+DEBTED  amount
+Temporarily Recoverable & 
+Recoverable Response code –
+Keep sending 45 days (9 
+attempts)
+FRR will be applied for:
+Failed Debt Recover
+Unrecovered Response  
+code with First-use card
+FAILED 
+DEBT RECOVERY
+FARE Management
+Payment Module
+AFC
+Debt Recovery List
+Debt Recovery Create Response
+Attempt Debt Recovery Create 
+Request
+API Request
+API Response
+Authorize API with  the 
+DEBTED  amount
+Attempt Debt Recovery Create
+Response
+MERCHANT INITIATED DEBT RECOVERY – AUTO (1)

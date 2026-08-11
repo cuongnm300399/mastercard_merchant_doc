@@ -1,0 +1,10 @@
+106
+KNOWN FARE TRANSACTION
+WITH
+DEFERRED AUTHORIZATION
+Authorize with 
+ACTUAL amount
+Capture with ACTUAL
+amount
+Deferred 
+Authorization

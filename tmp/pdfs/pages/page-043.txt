@@ -1,0 +1,47 @@
+43
+Bus validator
+Inspector 
+Device
+Service desk
+Mobile device
+Terminal 
+Management 
+System
+Usage Data 
+Collection System
+Back -end
+Back -end
+Back -end
+Layer 3 - Concentrator
+Layer 2 - Front-end Equipment
+Front-end
+Front-end
+Front-end
+•
+Working well for VN transit environments
+•
+Support GPS and other transit information displaying as Transit Operators require
+•
+Support all contactless EMV card/ Device payment & Almost main card schemes acceptance.
+•
+Archive card payment security standard for card payment
+•
+Support QR code payment/ closed loop card payment & other payment method in VN 
+•
+Be easy for Transit solution customization/ remotely/ monitoring
+•
+Provide transit applications on device
+•
+Provide transit information to passenger such as historical journey, transit payment,…
+•
+Integrate with Transit Department for payment solutions such as QR, eWallet.
+•
+Integrate with Transit Department for e-Ticket solution
+•
+Provide the counter service such as transit information, ticket purchasing, 
+debt recovery
+•
+The Inspectors can use their device to scan ticket for their operation. 
+All service must be synchronized 
+to support Inspector’s activities
+LAYER 2 & 3 – DEFINE & TARGET

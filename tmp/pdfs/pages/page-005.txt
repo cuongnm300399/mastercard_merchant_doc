@@ -1,0 +1,53 @@
+5
+Acquirer
+Acquirer system:
+•
+A financial system 
+provides payment 
+gateway services to 
+establish payment 
+connection, 
+•
+Processing transaction 
+including authorization/ 
+clearing and settlement
+•
+Working with Merchant 
+for payment integration
+Issuer
+Issuer system:
+•
+Provide card or account to 
+cardholders for payment
+•
+Applying the funds from 
+cardholder’s accounts.
+Merchant
+Merchant system:
+•
+Merchant can sell their 
+goods and service through 
+stores, websites or 
+applications.
+•
+Integrate with payment 
+gateway for card payment
+•
+Manage their goods& 
+service, payment, 
+reconciliation & 
+settlement with acquirer.
+Payment network:
+- Switching system provides 
+the payment connection for 
+routing transaction in 
+domestic and global.
+- Manage transaction 
+settlement
+- Setup rules for transaction 
+processing/operation.
+Cardholder
+Use Mastercard card for 
+check out as purchase goods 
+and service
+KEY STAKEHOLDERS IN CARD PAYMENT TRANSACTION

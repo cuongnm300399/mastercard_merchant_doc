@@ -1,0 +1,33 @@
+108
+108
+Cardholder
+Terminal
+MPGS
+Tap-in Updating status Response
+
+Record Transaction data for AFC 
+operation
+
+Add to Debt Recovery list
+
+Update new denylist version
+API Request
+API Response
+Authorize API with 
+ACTUAL amount
+DECLINED 
+AUTHORIZATION
+FARE Management
+Payment Module
+AFC
+Add to Denylist
+Request to update Denylist
+Response with 
+Denylist updating result
+Update Denylist to 
+other terminals
+Update transaction 
+result
+Tap-in Status Sync Request
+Tap-in Status Sync Response
+KNOWN FARE TRANSACTION – DEFERRED AUTHORIZATION (1)

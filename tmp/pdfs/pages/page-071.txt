@@ -1,0 +1,25 @@
+71
+Cardholder
+Terminal
+MPGS
+SUCCESFUL 
+AUTHORIZATION
+Tap-in Updating status Response
+Display Successful 
+Transaction Result
+FARE Management
+Payment Module
+AFC
+RETAIL-LIKE ACCEPTANCE – REAL TIME AUTHORIZATION (3)
+API Request
+API Response
+API Response
+Authorize API with 
+ACTUAL amount
+API Request
+Capture API with 
+ACTUAL amount
+Tap-in Status Sync Request
+Update the 
+transaction
+Tap-in Status Sync Response

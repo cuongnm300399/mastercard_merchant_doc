@@ -1,0 +1,42 @@
+64
+MARCH 27, 2024
+Cardholder-initiated
+Acquirer
+3. Debt Recovery Authorization (CNP)
+AUTHORIZE API WITH 
+DEBT AMOUNT
+Issuer
+Merchant-initiated
+TICKET
+TRANSIT
+APP
+PAY
+PAY
+1. Debt Recovery Authorization (CP)
+2. Debt Recovery Authorization (CNP)
+1
+2
+Attended 
+terminal
+Unattended 
+terminal
+Transit 
+app/portal
+System scheduled
+OR
+Newly initiated authorization messages that occur to 
+recover a transit debt owed by the passenger or remove 
+passenger from deny list in order to travel. 
+May occur under the following circumstances:  
+Automatically, after set periods of time–possibly daily 
+to obtain authorization for the amount owed by the 
+passenger
+Automatically after a tap from a card that is on the 
+Deny List –usually at an attended or unattended 
+terminal
+At a passenger’s request without a card being tapped –
+such as through a call center or web page/mobile app
+Debt collection method
+DEBT COLLECTION CHANNELS
+Fare Management
+Fare Management

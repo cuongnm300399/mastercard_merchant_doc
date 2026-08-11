@@ -1,0 +1,70 @@
+60
+Travel
+Exit
+0
+Auth Request
+Issuer
+Auth Request
+Auth  Response
+Auth Response
+1
+2
+3
+4
+RIDE 1
+RIDE 2
+Back office sends acquirer tap details to enable initial auth 
+request with nominal amount
+MC PAY AS YOU GO (PAYG) MODEL FOR METRO
+Transaction 
+Management 
+Module
+
+Card expiry date
+
+Not in Deny List
+
+CDA
+Accept
+Decline
+Entry
+Travel
+Exit
+Entry
+Deferred Authorization
+Sync transaction 
+data
+Accept
+Decline
+Capture Request
+Capture Response
+8
+Transaction 
+Management 
+Module
+
+Card expiry date
+
+Not in Deny List
+
+CDA
+Sync transaction 
+data
+5
+Back office calculates final cost of travel and acquirer 
+sends final clearing amount to issuer
+7
+Accept
+Decline
+
+Card expiry date
+
+Not in Deny List
+
+CDA
+Transaction 
+Management Module
+Sync transaction 
+data
+6
+9

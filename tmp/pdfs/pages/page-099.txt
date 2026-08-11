@@ -1,0 +1,18 @@
+99
+VISA BUS TRANSIT TRANSACTION FLOW FOR BUS 
+THROUGH MPGS
+14
+1.
+Transit implementation scope
+2.
+Retail Like Acceptance Model – Real time authorization
+3.
+Retail Like Acceptance Model- Deferred authorization
+4.
+Pay As You Go (PAYG) 
+5.
+Merchant Initiated Debt Recovery
+6.
+First Ride Risk
+7.
+Zero Debt Recovery

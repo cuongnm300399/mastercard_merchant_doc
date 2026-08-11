@@ -1,0 +1,52 @@
+87
+Recoverable
+Insufficient funds/Over credit limit
+51
+Invalid PIN
+55
+Exceeds withdrawal limit
+61
+Exceeds withdrawal count limit
+65
+PIN not changed
+71
+Allowable number of PIN tries exceeded
+75
+Invalid/nonexistent “To Account” specified
+76
+Invalid/nonexistent “From Account” specified
+77
+Invalid/Nonexistent account specified
+78
+Procedure:
+Utilize debt recovery procedure to send Authorization Request/0100 
+message to attempt debt recovery from issuer or cardholder
+Unrecoverable
+Invalid merchant
+03
+Capture card
+04
+Invalid transaction
+12
+Invalid amount
+13
+Invalid card number
+14
+Lost card
+41
+Stolen card
+43
+Transaction not permitted to acquirer/terminal
+58
+Restricted card
+62
+Security violation
+63
+Cryptographic failure
+88
+Procedure:
+Utilize FRR Claim procedure by submitting a First 
+Presentment/1240 clearing message without a valid 
+authorization approval
+AFC system should base on the response code to process debt recover properly
+MERCHANT INITIATED DEBT RECOVERY – HIGHLIGHTING (1)

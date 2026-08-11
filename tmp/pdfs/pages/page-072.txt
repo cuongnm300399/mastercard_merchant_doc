@@ -1,0 +1,37 @@
+72
+Unrecoverable
+Capture card
+04
+Invalid card number
+14
+Lost card
+41
+Stolen card
+43
+Restricted card
+62
+Security violation
+63
+Not Claimable
+Expired card
+54
+• Transit Operator (AFC) can consider to add cards with Unrecoverable & Not 
+Claimable Response codes to blacklist to not sending Authorization.
+• No authorization sending for blacklist card will help to reduce the cost of 
+failed authorization
+• If card numbers are added to blacklist, cardholder should contact Issuer for 
+contacting Transit Operator to whitelist/ remove the card from blacklist.
+• AFC must have the team to support whitelisting card as Issuer request.
+AUTHORIZE API Parameters  for terminal:
+• transaction.transit.knownFare.type =FARE_REAL_TIME_AUTHORIZATION
+• transaction.transit.knownFare.transportationMode = URBAN_BUS
+• posTerminal.attended = UNATTENDED
+• posTerminal.location = MERCHANT_TERMINAL_ON_PREMISES
+• posTerminal.cardholerActivated = NOT_CARDHOLDER_ACTIVATED
+• posTerminal.panEntryMode = CONTACTLESS
+• posTerminal.inputCapability = CONTACTLESS_CHIP
+• posTerminal.pinEntryCapability = PIN_NOT_SUPPORTED
+• posTerminal.cardPresenceCapability = CARD_PRESENT
+AUTHORIZE API Parameters :
+• referenceOrderId is required
+RETAIL-LIKE ACCEPTANCE – REAL TIME AUTHORIZATION - HIGHLIGHTING

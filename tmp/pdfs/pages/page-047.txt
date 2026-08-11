@@ -1,0 +1,39 @@
+47
+OVERVIEW MPMS SYSTEM DEVELOPMENT
+Website
+Application
+Terminals
+Transaction Processing 
+Module
+Risk Management 
+Module
+Payment Processing 
+Module
+Historical Transaction 
+Module
+Merchant/Service/ Terminal 
+Management
+Account Management 
+Module
+Financial Processing 
+Module
+Loyalty & Promotion 
+Module
+Reporting Module
+Web Server
+App Server
+MDM Server
+Partner Integration 
+Server
+Transaction Management Modules
+Operation Management Modules
+Acquirer
+E-Wallet
+Merchant Management Modules
+Transit Management
+Systems
+Integration for 
+Trip/Ticket Fare
+Fare Management
+Device Management 
+Module

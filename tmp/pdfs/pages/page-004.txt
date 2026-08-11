@@ -1,0 +1,16 @@
+4
+MARCH 8, 2026
+Acquirer
+Issuer
+Merchant
+Cardholder
+&
+&
+AUTHORIZATION
+CLEARING
+SETTLEMENT
+The process by which an issuer approves a card payment
+The exchange of transactions between issuers and acquirers to work 
+out who owes what to whom
+The actual transfer of net funds after clearing
+3 KEY STEPS IN CARD PAYMENT TRANSACTION

@@ -1,0 +1,54 @@
+141
+Cardholder
+Terminal
+MPGS
+FARE Management
+Payment Module
+AFC
+Aggregation collect request
+Aggregation collect response
+Capture API with 
+AGGREGATED amount
+API Request
+API Response
+AGGREGATION 
+PAYMENT
+COLLECTION
+
+Update aggregated result
+
+Close the aggregation cycle
+Remove Aggregation info
+Tap-out Updating status Request
+Verify Tap-out 
+status
+Tap-out Status Sync Request
+Tap-out Status Sync Response
+•
+Verify Tap-in/ Auth status
+•
+Update Tap-out status
+Tap-out Updating status Response
+Gate is opened as:
+•
+Have Tap-in & Successful Auth
+•
+Have Tap-in & No Auth 
+•
+Have Tap-in & Failed Auth 
+(Domestic)
+Gate is closed as:
+•
+No Tap-in & No Auth 
+•
+No Tap-in & Successful Auth
+•
+No Tap-in & Failed Auth
+•
+Have Tap-in & Failed Auth 
+(Cross-border)
+If Auth with nominal amount is 
+successful & the aggregated fare 
+amount hit to the aggregation limit
+OPEN OR CLOSE TAP-OUT GATE WILL DEPEND ON THE TRANSIT OPERATOR’S OPERATION STRATEGY
+--------------------------------------------------------- JOURNEY 2 ENDING ---------------------------------------------------------

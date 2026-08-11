@@ -1,0 +1,74 @@
+20
+TRANSACTION MANAGEMENT MODULES
+Transaction Processing 
+Module
+Risk Management Module
+Payment Processing 
+Module
+Transaction Management Modules
+• Transaction Processing Module: To setup receiving & routing transactions 
+between MIDs or Gateways for optimizing the cost and improve traffic 
+performance
+• Risk Management Module: support validate transaction parameters and 
+reduce risk and fraud from payment before forwarding to Payment 
+Processing Module
+• Payment Processing Module:  Integrate with payment channels, manage 
+transaction keys and Token/ Masked card/ Pan hash (If have)
+Transaction Processing Profile
+• Transaction processing ID
+• Transaction Processing Name
+• Transaction Routing ID
+• L&P Processing ID
+Transaction Processing 
+Module
+Risk Rule Configuration
+• Profile Management Rule
+–
+MID or TP ID or TR ID
+–
+Action
+• Account Management Rule
+• Payer Authentication
+–
+MID or TP ID or TR ID
+–
+Action
+• Negative/Positive Acquirer Lists
+–
+MID or TP ID or TR ID
+–
+Action
+• Counter Velocity
+–
+MID or TP ID or TR ID
+–
+Action
+• Value-Based Velocity
+–
+MID or TP ID or TR ID
+–
+Action
+• Merchant Threshold Velocity
+–
+MID or TP ID or TR ID
+–
+Action
+• Change-Detection Velocity
+–
+MID or TP ID or TR ID
+–
+Action
+• Customized Rules
+Risk Management Module
+Payment Processing 
+Module
+Payment Processing Module
+• Payment Initiator
+• Payment gateway
+–
+MID
+–
+Integration Credential
+• Key Management
+• Token/ Encrypted/ PAN Hash/ 
+Mask card Vault

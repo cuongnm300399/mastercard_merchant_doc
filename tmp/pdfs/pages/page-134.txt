@@ -1,0 +1,10 @@
+134
+PAY AS YOU (PAYG)
+Deferred 
+Authorization
+Authorize with 
+NOMINAL amount
+Capture with 
+AGGREGATED amount
+DEFERRED & 
+AGGREGATE

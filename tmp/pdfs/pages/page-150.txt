@@ -1,0 +1,20 @@
+150
+Cardholder
+Terminal
+MPGS
+First Ride Risk Create Request
+API Request
+API Response
+CAPTURE API with  the 
+FRR  amount
+
+Do not remove card from 
+Denylist
+
+Update Collected FRR list
+FARE Management
+Payment Module
+AFC
+First Ride Risk List
+First Ride Risk Create Response
+FIRST RIDE RISK

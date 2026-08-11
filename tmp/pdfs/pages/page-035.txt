@@ -1,0 +1,68 @@
+35
+MPGS ECOMMERCE INTEGRATION MODELS
+Card Credential 
+Collecting 
+Hosted Check-Out
+Hosted Session
+Direct Payment
+3DS Authentication
+Authorization
+Clearing
+INITIATE_CHECKOUT API
+With Interaction.Operation
+Use checkout.min.js to:
+•
+Create a Checkout object.
+•
+Configure the Checkout object
+•
+Use the appropriate method of 
+the Checkout object to start the 
+payment process.
+•
+MPGS initiate 3DS 
+authentication flow.
+•
+Merchant display 3DS page.
+•
+Cardholder Input OTP for 
+3DS authentication
+•
+MPGS processed 
+authorization according to 
+Interaction.Operation.
+•
+MPGS callbacks to 
+merchant URL
+CAPTURE API 
+(if interaction.operation is 
+AUTHORIZE )
+CREATE_SESSION API
+Call session.js for payment page to 
+collect card information
+UPDATE_SESSION API
+INITIATE_AUTHENTICATION API
+AUTHENTICATION_PAYETER API
+PAY API
+OR
+AUTHORIZE API
+CAPTURE API 
+(if interaction.operation is 
+AUTHORIZE )
+INITIATE_AUTHENTICATION API
+AUTHENTICATION_PAYETER API
+PAY API
+OR
+AUTHORIZE API
+CAPTURE API 
+(if interaction.operation is 
+AUTHORIZE )
+Merchant can create page to 
+collect card information
+NOTE:  
+-
+Merchant should use the latest API version for integration
+-
+Merchant can consider using hosted session and migrate to Direct Payment as archive PCIDSS, because the APIs are similar
+-
+Merchant can be easy to build the risk rule for Hosted session and Direct Payment model

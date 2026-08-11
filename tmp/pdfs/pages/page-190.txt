@@ -1,0 +1,45 @@
+190
+Note
+Status
+Timeline
+In-charge
+Task
+No
+•
+The transit back office must capture all details of the passenger’s aggregated 
+journeys (for example, date, location, fare) and provide this information to 
+the relevant systems to provide travel history upon the passenger’s request
+•
+The transit back office must provide the travel history for at least 120 days.
+•
+PAYG, are not displayed
+Software Solution team
+Develop Transaction History on Client 
+application
+6
+•
+The transit back office should be able to validate in real time whether a card 
+has checked in for revenue inspection
+Software Solution team
+Develop Inspector system for checking
+7
+Software Solution team
+Develop API collection for Fare 
+Management’s communication
+8
+Software Solution team
+Develop Fare Pricing with
+•
+API integration with Transit 
+Management Systems
+•
+Manual Fare configuration with many 
+fare type.
+•
+Fare calculation according Ticket Type
+9
+Software Solution team
+Develop Fare payment processing 
+according to transit model
+10
+IMPLEMENTATION – DEVELOP FARE MANAGEMENT

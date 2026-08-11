@@ -1,0 +1,51 @@
+163
+163
+Cardholder
+Terminal
+MPGS
+Tap-in Updating status Response
+API Request
+API Response
+Verify API with 
+Zero amount
+DECLINED 
+AUTHORIZATION
+FARE Management
+Payment Module
+AFC
+Tap-in Status Sync Request
+Tap-in Status Sync Response
+
+No Aggregation cycle for card
+
+Create new Aggregation ID
+
+Update Tap in status
+
+Add to Debt Recovery list
+
+Update new denylist version
+Add to Denylist at Tap-
+in Terminal
+Denylist Updating Request
+Denylist Updating Response
+Update Denylist to 
+other terminals
+Notify any failed 
+Denylist Updating
+API Response
+Verify API with 
+Zero amount
+API Request
+Tap-in Updating status Response
+
+For acknowledgement 
+
+No Display
+SUCCESFUL 
+AUTHORIZATION
+Temporary 
+Aggregation info 
+storing
+No Aggregation
+MOBILITY & TRANSPORT TRANSACTION (MTT) (2)

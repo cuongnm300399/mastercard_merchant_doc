@@ -1,0 +1,29 @@
+70
+70
+Cardholder
+Terminal
+MPGS
+Tap-in Updating status Response
+API Request
+API Response
+Authorize API with 
+ACTUAL amount
+DECLINED 
+AUTHORIZATION
+FARE Management
+Payment Module
+AFC
+Display the Failed 
+Transaction Result
+Add to Denylist
+Tap-in Status Sync Request
+Update new 
+denylist version
+Denylist Updating Request
+Denylist Updating Response
+Update Denylist to 
+other terminals
+Notify any failed 
+Denylist Updating
+RETAIL-LIKE ACCEPTANCE – REAL TIME AUTHORIZATION (2)
+Tap-in Status Sync Response

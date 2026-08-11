@@ -1,0 +1,14 @@
+159
+VISA TRANSIT TRANSACTION FLOW FOR METRO 
+THROUGH MPGS
+16
+1.
+Transit implementation scope
+2.
+Mobility Transport Transaction
+3.
+Merchant Initiated Debt Recovery
+4.
+First Ride Risk
+5.
+Zero Debt Recovery

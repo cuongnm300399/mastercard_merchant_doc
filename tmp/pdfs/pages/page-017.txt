@@ -1,0 +1,114 @@
+17
+MERCHANT MANAGEMENT MODULES – ACCOUNT MANAGEMENT
+Internal Users
+• Admin User
+–
+User ID
+–
+Reset Password
+–
+Email
+–
+Create Operator user
+• Operator User ID
+• Temporary Password
+• Operator’s Email
+• Merchant Management
+• Service Management
+• Loyalty Management
+• Transaction Processing 
+Management
+• Allow to change setup or 
+View Only (choose specific 
+modules)
+• Operator users
+Merchant Users
+Client Users
+• Client ID
+• Client Profile ID
+–
+Client Name
+–
+Client Age
+–
+Client email
+–
+Client Mobile number
+–
+KYC status
+• Client Authentication
+–
+Client Password
+–
+Client Passkey
+–
+Client Biometric authentication
+• Payment information
+–
+Card ID
+–
+Wallet ID
+–
+Historical payment
+• Loyalty information
+–
+Balance
+–
+Historical usage
+Client Users
+Account Management Module
+Web Server
+App Server
+Website
+Application
+Merchants
+Website
+Application
+Service Provider
+Website
+Application
+Client Users
+Service Provider Users
+• Admin User
+–
+User ID
+–
+Reset Password
+–
+Service ID
+–
+Create Operator user
+–
+Email
+–
+Create Operator user
+• Operator User ID
+• Temporary Password
+• Operator’s Email
+–
+View dashboard for service 
+delivery
+• Operator users
+Service Provider Users
+MST Management Module Loyalty & Promotion 
+Module
+Validate and allow user to 
+update configuration
+Transaction Processing 
+Module
+Risk Management 
+Module
+Payment Processing 
+Module
+Transaction Management Modules
+Financial Processing 
+Module
+Historical Transaction 
+Module
+Reporting Module
+Operation Management Modules
+Synchronize Internal user access /Client User for 
+Payment information/transaction Management
+Synchronize for  Client user / Service Provider 
+for reporting customize/ Internal user for 
+financial processing setup

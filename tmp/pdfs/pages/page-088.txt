@@ -1,0 +1,37 @@
+88
+Not Claimable
+Invalid issuer
+15
+Format error
+30
+Expired card
+54
+Transaction not permitted to issuer/cardholder
+57
+Unable to route transaction
+92
+Duplicate transmission detected
+94
+System error
+96
+Procedure:
+None – Transit merchant liable
+Temporarily Recoverable
+Refer to card issuer
+01
+Do not honor
+05
+Contact card issuer
+70
+PIN Validation not possible
+86
+Purchase Amount Only. No Cash Back Allowed
+87
+Authorization system or issuer system inoperative
+91
+Procedure:
+Make at least nine attempts at debt recovery from cardholder within 45 
+calendar days. When all debt recovery attempts are exhausted, debt 
+becomes unrecoverable, and a First Presentment/1240 clearing 
+message without a valid authorization approval may be submitted. 
+MERCHANT INITIATED DEBT RECOVERY – HIGHLIGHTING (2)

@@ -1,0 +1,43 @@
+53
+Transit Back-office
+Or 
+MPMS
+Acquirers
+Issuers
+MC System
+MPGS
+Napas Nostro Bank
+Issuers
+Payment Request
+Payment Response
+Clearing
+Settlement
+Clearing for MC 
+transaction 
+Clearing for Visa 
+Settlement
+Authorization API 
+with Cryptogram
+Authorization
+ISO 8583
+Authorization
+ISO 8583
+Authorization
+ISO 8583
+Napas Settlement
+Napas Settlement
+Authorization
+ISO 8583
+NOTE: Currently C19 compliance is for MC transactions on MPGS
+Tap card for Payment
+OPEN-LOOP PAYMENT FLOW FOR TRANSIT WITH EMV CARDS
+Domestic settlement
+Authorization API 
+with Cryptogram
+Nostro Banks
+for settlement
+Cross-border settlement
+Authorization
+ISO 8583
+Capture API
+DCF file

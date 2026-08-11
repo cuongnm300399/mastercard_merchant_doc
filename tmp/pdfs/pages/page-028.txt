@@ -1,0 +1,63 @@
+28
+28
+TRANSACTION THROUGH MPMS
+28
+Website
+Application
+Web/ App 
+Server
+Acquirer
+E-Wallet
+Historical Transaction 
+Module
+Financial Processing 
+Module
+Reporting Module
+Sync transaction 
+data
+Request to 
+issue Invoice
+Transaction Processing 
+Module
+Risk Management 
+Module
+Payment Processing 
+Module
+Calculate the 
+loyalty point
+MST Management
+Account Management 
+Module
+Loyalty & Promotion 
+Module
+Validate transaction with 
+Rule set
+Update the loyalty point 
+to Client
+Website
+Application
+Merchants
+Website
+Application
+Service Provider
+Website
+Application
+Client Users
+Display account 
+information & 
+Notify Client
+Web/ App 
+Server
+Web/ App 
+Server
+Invoice 
+Issuers
+Invoice 
+Issuing
+Sync transaction 
+data
+Payment Request
+Payment Response
+Internal Integration
+Internal flow for 
+transactions

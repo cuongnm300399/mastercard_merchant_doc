@@ -1,0 +1,33 @@
+98
+ZERO Debt Recovery for Retail Like Acceptance – Deferred Authorization
+AUTHORIZE API Parameters for MIDR:
+• order.id
+• order.amount - The debt recovery amount
+• order.currency
+• transaction.id - Unique value
+• Transaction.source = MERCHANT
+• transaction.transit.knownfare.type =DEBT_RECOVERY_MERCHANT_INITIATED
+• transaction.transit.knownfare.transportationMode = URBAN_BUS
+• referenceOrderId is required
+• transaction.resubmission = true
+• Sourceoffunds.type = CARD
+VOID API Parameters for MIDR:
+• transaction.targetTransactionId - The identifier for the transaction you wish to void (That is the 
+{transactionId} URL field for REST and the transaction.id field for NVP)
+ZERO DEBT RECOVERY – ACQUIRER CALL CENTER HIGLIGHTING
+PAYG – Debt Recovery WITH referenceOrderId
+AUTHORIZE API Parameters for MIDR:
+• order.id
+• order.amount - The debt recovery amount
+• order.currency
+• transaction.id - Unique value
+• Transaction.source = MERCHANT
+• Sourceoffunds.type = CARD
+• transaction.transit.aggregatedFare.type = DEBT_RECOVERY_MERCHANT_INITIATED
+• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd
+• transaction.transit.aggregatedFare.transportationMode = URBAN_BUS
+• referenceOrderId is required
+• transaction.resubmission = true
+VOID API Parameters for MIDR:
+• transaction.targetTransactionId - The identifier for the transaction you wish to void (That is the 
+{transactionId} URL field for REST and the transaction.id field for NVP)

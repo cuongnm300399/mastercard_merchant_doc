@@ -1,0 +1,192 @@
+15
+Merchant Management Modules
+Merchant/Service/ Transaction 
+Processing (MST) Management
+Account Management Module
+Loyalty & Promotion 
+Module
+MERCHANT MANAGEMENT MODULES
+–
+MST Management: Configure and manage Merchant Profile , Service Provider Profile, 
+and Transaction Processing Profile.
+–
+Account Management: Manage Merchant internal users/ Client Users & Service provider 
+users for accessing Web Portal and Application
+–
+Loyalty & Promotion Module: Customer Loyalty Program & Promotion Campaign for 
+customer.
+Merchant info
+• Merchant Name
+• Category Code 
+(Provided by Bank)
+• Category Code 
+Description
+Transaction Type
+• Auth
+• Capture
+• Purchase
+• Voids
+• Refunds
+• Verify
+• Tokenize
+Additional Feature
+•
+Recurring
+•
+Card Present transaction
+•
+Enforce Unique Merchant 
+Transaction Reference
+•
+Enforce Unique Order Reference
+3DS Authentication
+•
+Mastercard 3DS
+•
+Visa 3DS
+•
+Napas
+Integration model
+• Hosted Check Out
+• Hosted Session
+• Direct Payment
+Payment gateway
+• MPGS
+• NAPAS
+Acceptance
+• Card Schemes (MC/ Visa for MPGS)
+• Currency (for MPGS)
+Service info
+•
+Service ID
+•
+Supplier’s name
+•
+Address
+•
+Website
+•
+Contact name 
+•
+Contact Mobile 
+Number
+•
+Contact Email
+Merchant/Service/ Transaction Processing (MST) 
+Management
+Account Management Module
+Internal User
+• Admin User
+–
+Reset Password
+–
+Create Operator user
+–
+User ID
+–
+Email
+–
+Temporary Password
+–
+Operator user access
+–
+Allow to change setup 
+(choose specific modules)
+–
+Only view the merchant 
+parameters (Choose specific 
+modules)
+• Operator users
+Service Provider Users
+• Admin User
+–
+User ID
+–
+Reset Password
+–
+Service ID
+–
+Create Operator user
+–
+Email
+–
+Create Operator user
+• Operator User ID
+• Temporary Password
+• Operator’s Email
+–
+View dashboard for service 
+delivery
+• Operator users
+Client Users
+• Client ID
+• Client Profile ID
+–
+Client Name
+–
+Client Age
+–
+Client email
+–
+Client Mobile number
+–
+KYC status
+• Client Authentication
+–
+Client Password
+–
+Client Passkey
+–
+Client Biometric 
+authentication
+• Payment information
+–
+Card ID
+–
+Wallet ID
+–
+Historical payment
+• Loyalty information
+–
+Balance
+–
+Historical usage
+Loyalty Module
+Loyalty Program
+• Loyalty ID
+• Loyalty Name
+• Period (Timeline for 
+Loyalty Program)
+• Customer types
+• Earn Rate setup
+–
+Earn Rate
+–
+Round up
+–
+Round down
+–
+Condition for 
+point earning
+• Burn rate
+–
+Burn Rate
+–
+Service ID
+Promotion Campaign
+• Promotion ID
+• Promotion Name
+• Promotion Period
+• Promotion Rule
+–
+Card Payment
+–
+Wallet Payment
+• Promotion Funding
+• Additional Rule
+L&P Process Profile
+• L&P Processing ID
+• L&P Name
+• Service ID (Choose 
+multiple service to apply)
+• Processing L&P order

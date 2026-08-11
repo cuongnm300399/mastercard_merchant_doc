@@ -1,0 +1,34 @@
+105
+105
+KNOWN FARE TRANSACTION WITH REAL-TIME AUTHORIZATION HILIGHTING
+• Terminal readers will send the authorization as real-time.
+• The amount of the fare charged is always known before the card is tapped.
+• No authorization sending for blacklist card will help to reduce the cost of failed 
+authorization
+• Transaction amounts are likely to be restricted to the market specific contactless 
+Cardholder Verification Limit (CVL), since the reader has no card contact chip reader 
+or magnetic-stripe reader
+• If card numbers are added to blacklist, cardholder should contact Issuer for 
+contacting Transit Operator to whitelist/ remove the card from blacklist.
+• AFC must have the team to support removing the card in the deny list as Issuer 
+request.
+• There is no special shared liability model available like there is with the MTT framework. All 
+transactions must be Authorized and approved before they may be submitted to Clearing
+• Terminal readers must successfully perform ODA on accepted cards to remove risk of counterfeit 
+card use.
+• Terminal readers must check the expiration date of the card and reject expired cards.
+• AFC operators must submit the Deferred Authorization request in accordance with the Visa Rules 
+and issuers must be able to process these transactions correctly
+AUTHORIZE API Parameters  for terminal:
+• transaction.transit.knownFare.type =FARE_REAL_TIME_AUTHORIZATION
+•
+transaction.transit.knownFare.transportationMode = URBAN_BUS
+• posTerminal.attended = UNATTENDED
+• posTerminal.location = MERCHANT_TERMINAL_ON_PREMISES
+• posTerminal.cardholerActivated = NOT_CARDHOLDER_ACTIVATED
+• posTerminal.panEntryMode = CONTACTLESS
+• posTerminal.inputCapability = CONTACTLESS_CHIP
+• posTerminal.pinEntryCapability = PIN_NOT_SUPPORTED
+• posTerminal.cardPresenceCapability = CARD_PRESENT
+AUTHORIZE API Parameters :
+• referenceOrderId is required

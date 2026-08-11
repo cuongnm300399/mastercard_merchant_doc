@@ -1,0 +1,80 @@
+44
+Layer 4 
+Transit back office
+Fare Configuration 
+& Management
+Bus Management
+System
+Transit Back-office
+System
+Metro Management
+System
+LAYER 4 & 5 – DEFINE & TARGET
+Upgrade Transit Management Systems 
+for:
+o
+Integration to Fare system for Fare 
+Pricing Payment.
+o
+Develop new reports for fare 
+payment operation
+o
+Digitize the transit operation
+Support to synchronize all existing data 
+with reporting system.
+Transit Management System
+A centralized fare system operated by the transit 
+operators:
+o
+Integrate with transit management system for 
+transit route information
+o
+Integrate with transit management system for 
+transit route information
+o
+Calculate the ticket fare
+o
+Synchronize the ticket fare to terminal for linking 
+ticket fare
+o
+Manage ticket creation/ selling
+Fare Configuration & Distribution
+A centralized system operated by the transit operator 
+that is responsible for:
+o
+Account management
+o
+Transaction processing
+o
+Payment Processing
+o
+Customer portals
+o
+Fare Calculation
+o
+Reporting
+o
+Front-end equipment
+o
+Invoice Integration Module
+Transit Back-Office
+Clearing & Settlement
+Common Reporting
+Revenue Partitioning
+•
+The central clearing house that provides:
+o
+Financial management and 
+o
+Other services to the operators such as 
+
+Clearing and settlement of funds, 
+
+Common reporting and
+
+Apportionment of revenue between service operators.
+•
+In some cases, Layer 4 and 5 functionalities are integrated in one system 
+depending on the relation between the different involved parties or when 
+there is only one operator.
+Layer 5 - Central Clearing House

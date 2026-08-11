@@ -1,0 +1,41 @@
+56
+Entry
+Travel
+Exit
+DEFERRED AUTHORIZATION
+Authorization 
+Request
+Issuer
+Authorization 
+Request
+0
+Authorization 
+Response
+Authorization 
+Response
+1
+2
+3
+4
+VISA KNOWN-FARE TRANSACTION MODEL FOR BUS
+Deferred Authorization
+Transaction 
+Management 
+Module
+
+Card expiry date
+
+Not in Deny List
+
+CDA
+Accept
+Decline
+Sync transaction 
+data
+•
+Basic entry checks to 
+allow entry
+•
+Authorization sent 
+during journey
+Capture API is processed after the authorization is successful

@@ -1,0 +1,45 @@
+189
+Note
+Status
+Timeline
+In-charge
+Task
+No
+•
+The transit back office must remove the card from the automatic debt 
+recovery process immediately after the debt recovery authorization has been 
+approved by the issuer
+•
+The transit back office should automatically schedule debt recovery jobs to 
+request debt recovery authorization
+•
+The number of attempts to retrieve the debt and the interval between the 
+attempts should be configurable and reassessed periodically together with 
+Mastercard and local issuers to achieve an optimal debt recovery success rate 
+within a market.
+•
+Mastercard recommends a maximum of three debt recovery attempts per 
+week after the outstanding debt is detected.
+•
+The transit back office should remove the card from the automatic debt 
+recovery process when it considers the debt associated with the card is 
+unrecoverable and automatic debt recovery should not be attempted 
+indefinitely.
+Software Solution team
+Develop Automated Debt Recovery 
+4
+•
+Channel for Debt Recovery: Website or App/ Call Center/ Service Desk/ 
+Transit Terminal.
+•
+The transit back office should only accept the payment account of the card 
+that is on the deny list for paying a debt.
+•
+If the passenger settles the outstanding debt with other payment method or 
+account, Mastercard recommends removing the card from the deny list only 
+after a successful nominal authorization.
+Software Solution team
+Develop Channel for Passenger to initiate 
+Debt recovery
+5
+IMPLEMENTATION – DEVELOP FARE MANAGEMENT
