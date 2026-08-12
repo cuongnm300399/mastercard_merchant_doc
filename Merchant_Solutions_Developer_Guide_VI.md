@@ -1106,20 +1106,20 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    START([Bắt đầu]) --> LOAD[Đọc danh sách tuyến<br/>(routes)]
-    LOAD --> ACTIVE[Lọc tuyến đang hoạt động<br/>(active)]
-    ACTIVE --> MCC[Lọc tuyến có MCC trùng dịch vụ<br/>(route.mcc == service.mcc)]
-    MCC --> SUPPORT[Lọc tuyến hỗ trợ tổ chức thẻ,<br/>tiền tệ và thao tác<br/>(cardScheme, currency, operation)]
-    SUPPORT --> HEALTH[Lọc bộ kết nối không ở trạng thái<br/>mạch hở (OPEN_CIRCUIT)]
-    HEALTH --> RISK[Lọc theo ràng buộc rủi ro<br/>(riskConstraints)]
-    RISK --> EMPTY{Còn tuyến phù hợp?}
+    START(["Bắt đầu"]) --> LOAD["Đọc danh sách tuyến<br/>(routes)"]
+    LOAD --> ACTIVE["Lọc tuyến đang hoạt động<br/>(active)"]
+    ACTIVE --> MCC["Lọc tuyến có MCC trùng dịch vụ<br/>(route.mcc == service.mcc)"]
+    MCC --> SUPPORT["Lọc tuyến hỗ trợ tổ chức thẻ,<br/>tiền tệ và thao tác<br/>(cardScheme, currency, operation)"]
+    SUPPORT --> HEALTH["Lọc bộ kết nối không ở trạng thái<br/>mạch hở (OPEN_CIRCUIT)"]
+    HEALTH --> RISK["Lọc theo ràng buộc rủi ro<br/>(riskConstraints)"]
+    RISK --> EMPTY{"Còn tuyến phù hợp?"}
 
-    EMPTY -->|Không| NO_ROUTE[Trả mã không có tuyến phù hợp<br/>(NO_ELIGIBLE_ROUTE)]
-    NO_ROUTE --> STOP([Kết thúc])
+    EMPTY -->|Không| NO_ROUTE["Trả mã không có tuyến phù hợp<br/>(NO_ELIGIBLE_ROUTE)"]
+    NO_ROUTE --> STOP(["Kết thúc"])
 
-    EMPTY -->|Có| SELECT[Chọn tuyến theo chiến lược và<br/>bối cảnh giao dịch<br/>(strategy.select, transactionContext)]
-    SELECT --> RECORD[Ghi quyết định định tuyến:<br/>giao dịch, tuyến, phiên bản hồ sơ<br/>(transactionId, route, profileVersion)]
-    RECORD --> RETURN[Trả tuyến đã chọn<br/>(route)]
+    EMPTY -->|Có| SELECT["Chọn tuyến theo chiến lược và<br/>bối cảnh giao dịch<br/>(strategy.select, transactionContext)"]
+    SELECT --> RECORD["Ghi quyết định định tuyến:<br/>giao dịch, tuyến, phiên bản hồ sơ<br/>(transactionId, route, profileVersion)"]
+    RECORD --> RETURN["Trả tuyến đã chọn<br/>(route)"]
     RETURN --> STOP
 ```
 
@@ -1365,7 +1365,7 @@ sequenceDiagram
         alt Xác minh thất bại
             M-->>UI: Thông báo và dừng
         else Xác minh thành công
-            M-->>UI: Thông báo kết quả; lưu 8 số đầu, 4 số cuối (First 8/Last 4) và PAR theo phạm vi được phép
+            M-->>UI: Thông báo kết quả và lưu 8 số đầu, 4 số cuối (First 8/Last 4) và PAR theo phạm vi được phép
         end
     end
 ```
@@ -2673,15 +2673,15 @@ Không đưa thông tin xác thực thanh toán vào ngữ cảnh truyền kèm 
 
 ```mermaid
 flowchart LR
-    A[Tạo MSO mới cho vận tải công cộng] --> B[Trao đổi định giá, tiếp nhận đơn vị chấp nhận thanh toán và chứng nhận thiết bị đầu cuối]
-    B --> C[Ký hợp đồng kinh doanh cho đơn vị chấp nhận thanh toán vận tải công cộng]
-    C --> D[Hoàn thành thủ tục chứng nhận thiết bị đầu cuối]
-    D --> E[Hoàn thành thiết lập cần thiết cho kiểm thử]
-    E --> F[Cấu hình đơn vị chấp nhận thanh toán vận tải công cộng thử nghiệm trên MSO]
-    F --> G[Kiểm thử giao dịch vận tải công cộng trong môi trường kiểm thử (TEST)]
-    G --> H[Hoàn thành chứng nhận thiết bị đầu cuối]
-    H --> I[Xác nhận hoàn tất kiểm thử]
-    I --> J[Chuyển sang môi trường vận hành chính thức]
+    A["Tạo MSO mới cho vận tải công cộng"] --> B["Trao đổi định giá, tiếp nhận đơn vị chấp nhận thanh toán và chứng nhận thiết bị đầu cuối"]
+    B --> C["Ký hợp đồng kinh doanh cho đơn vị chấp nhận thanh toán vận tải công cộng"]
+    C --> D["Hoàn thành thủ tục chứng nhận thiết bị đầu cuối"]
+    D --> E["Hoàn thành thiết lập cần thiết cho kiểm thử"]
+    E --> F["Cấu hình đơn vị chấp nhận thanh toán vận tải công cộng thử nghiệm trên MSO"]
+    F --> G["Kiểm thử giao dịch vận tải công cộng trong môi trường kiểm thử (TEST)"]
+    G --> H["Hoàn thành chứng nhận thiết bị đầu cuối"]
+    H --> I["Xác nhận hoàn tất kiểm thử"]
+    I --> J["Chuyển sang môi trường vận hành chính thức"]
 ```
 
 > PDF tr. 194 không giải nghĩa `MSO` hoặc `ATG`; phải xác nhận với ngân hàng thanh toán/Mastercard thay vì tự mở rộng hai chữ viết tắt này. Các bước mở dự án MPGS, kiểm thử API/tệp `DCF` **[Cần xác nhận: PDF không giải nghĩa DCF]** và thí điểm (pilot) nằm ở PDF tr. 39, không thuộc luồng PDF tr. 194 ở trên.
@@ -2811,45 +2811,43 @@ Ba nguyên tắc kỹ thuật quyết định thành bại:
 
 > **[Đề xuất kỹ thuật]** Cây thư mục dưới đây không có trong PDF. Tên thư mục là định danh kỹ thuật (identifier) nên được giữ nguyên; ý nghĩa lần lượt bao gồm ứng dụng, mô-đun nghiệp vụ, thành phần dùng chung, hạ tầng và tài liệu vận hành.
 
-```text
-payment-hub/
-├── apps/
-│   ├── public-api/
-│   ├── device-gateway/
-│   ├── merchant-portal-api/
-│   └── workers/
-├── modules/
-│   ├── merchant-config/
-│   ├── identity-access/
-│   ├── transit-journey/
-│   ├── fare-engine/
-│   ├── transaction-orchestration/
-│   ├── risk-engine/
-│   ├── payment-connectors/
-│   │   ├── mpgs/
-│   │   ├── napas/
-│   │   └── acquirer-x/
-│   ├── debt-recovery/
-│   ├── deny-list/
-│   ├── device-management/
-│   ├── reconciliation/
-│   └── reporting/
-├── shared/
-│   ├── canonical-model/
-│   ├── security/
-│   ├── observability/
-│   └── testing-fixtures/
-├── infrastructure/
-│   ├── database/
-│   ├── messaging/
-│   ├── secrets/
-│   └── deployment/
-└── docs/
-    ├── adr/
-    ├── api/
-    ├── data-model/
-    └── runbooks/
-```
+- **`payment-hub/`**
+  - **`apps/`**
+    - `public-api/`
+    - `device-gateway/`
+    - `merchant-portal-api/`
+    - `workers/`
+  - **`modules/`**
+    - `merchant-config/`
+    - `identity-access/`
+    - `transit-journey/`
+    - `fare-engine/`
+    - `transaction-orchestration/`
+    - `risk-engine/`
+    - **`payment-connectors/`**
+      - `mpgs/`
+      - `napas/`
+      - `acquirer-x/`
+    - `debt-recovery/`
+    - `deny-list/`
+    - `device-management/`
+    - `reconciliation/`
+    - `reporting/`
+  - **`shared/`**
+    - `canonical-model/`
+    - `security/`
+    - `observability/`
+    - `testing-fixtures/`
+  - **`infrastructure/`**
+    - `database/`
+    - `messaging/`
+    - `secrets/`
+    - `deployment/`
+  - **`docs/`**
+    - `adr/`
+    - `api/`
+    - `data-model/`
+    - `runbooks/`
 
 ---
 
