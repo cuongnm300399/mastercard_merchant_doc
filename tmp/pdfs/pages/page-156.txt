@@ -1,0 +1,44 @@
+156
+Cardholder
+MPGS
+FARE Management
+Payment Module
+AFC
+API Request
+API Response
+Authorize API with  the 
+DEBT  amount
+SUCCESSFUL 
+NON-ZERO 
+DEBT RECOVERY
+WITH 
+FAILED 
+REVERSAL
+Zero debt recovery Response
+Display SUCESSFUL
+VERIFICATION STATUS
+Synchronize 
+transaction data internally
+Zero debt recovery Reversal Request
+API Request
+API Response
+VOID API with  the 
+DEBT  amount
+Zero debt recovery  Reversal Response
+ZERO DEBT RECOVERY – ACQUIRER CALL CENTER (3)
+Display the authorization 
+with debt amount
+Auto-Initiated the Reversal 
+for Successful Debt recovery
+Inform customer when 
+customer can start use card 
+to pay their trip
+Acquirer
+Update new 
+denylist version
+Denylist Updating Request
+Denylist Updating Response
+Update Denylist to 
+other terminals
+Notify any failed 
+Denylist Updating

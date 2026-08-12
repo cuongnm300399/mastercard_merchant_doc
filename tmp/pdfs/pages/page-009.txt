@@ -1,0 +1,50 @@
+9
+CONTACTLESS POS TERMINAL TRANSACTION FLOW 
+THROUGH MPGS
+Merchants
+Merchants
+Management
+Acquirers
+Issuers
+Issuers
+MC System
+MPGS
+Napas Nostro Bank
+MC Nostro Banks for 
+Domestic/ Cross-
+border
+Issuers
+Card Scheme’s Nostro 
+Banks for Domestic/ Cross-
+border
+Payment Request
+Payment Response
+Clearing
+Settlement
+DCF File 
+Clearing for MC 
+transaction 
+Clearing for Card’s 
+scheme 
+transaction 
+MC Settlement
+MC Settlement
+Card Scheme’s 
+Settlement
+Card Scheme’s 
+Settlement
+Authorization API
+Authorization API
+Authorization
+ISO 8583
+Authorization
+ISO 8583
+Authorization
+ISO 8583
+Authorization
+ISO 8583
+Napas Settlement
+Napas Settlement
+Authorization
+ISO 8583
+NOTE: Currently C19 compliance is for MC transactions on MPGS

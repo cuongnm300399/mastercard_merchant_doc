@@ -1,0 +1,44 @@
+54
+MC RETAIL-LIKE ACCEPTANCE MODEL vs VISA KNOW-FARE TRANSACTION
+RETAIL-LIKE 
+ACCEPTANCE
+Real-time 
+Authorization
+Authorization 
+Result
+KNOWN FARE 
+TRANSACTION
+Authorization 
+Result
+Customer start journey
+Successful
+Customer pay with 
+another method
+Failed
+Successful
+Debt 
+recovery
+Failed
+Add card to deny list
+First Ride Risk
+(FRR)
+Share Liability 
+Limit
+(SLL)
+Deferred 
+Authorization
+Verify card by CDA/ 
+Expiry date/ Deny list
+Failed
+Customer pay with 
+another method
+Add card to deny list
+Customer continues the 
+journey
+Successful
+Customer continues the 
+journey
+Add card to 
+deny list
+Real-time Authorization
+Deferred Authorization

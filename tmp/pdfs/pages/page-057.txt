@@ -1,0 +1,65 @@
+57
+MC PAY AS YOU GO (PAYG) vs VISA MOBILITY TRANSPORT  TRANSACTION (MTT)
+PAY AS YOU GO 
+(PAYG)
+Authorization 
+Result
+MOBILITY 
+TRANSPORT 
+TRANSACTION 
+(MTT)
+Successful
+Debt 
+recovery
+Failed
+First Ride Risk
+(FRR)
+Share Liability 
+Limit
+(SLL)
+Deferred Authorization 
+with nominal amount
+Verify card by CDA/ 
+Expiry date/ Deny list
+Failed
+Customer pay with 
+another method
+Add card to deny list
+Customer continues 
+the journey and other 
+trips
+Successful
+Customer continues the 
+journey
+Add card to 
+deny list
+AFC aggregate 
+other fare 
+Process clearing with 
+total amount
+Authorization 
+Result
+Successful
+Debt 
+recovery
+Failed
+Deferred Verify with 
+zero amount
+Verify card by CDA/ 
+Expiry date/ Deny list
+Failed
+Customer pay with 
+another method
+Add card to deny list
+Customer continues 
+the journey and other 
+trips
+Successful
+Customer continues the 
+journey
+Add card to 
+deny list
+AFC aggregate 
+other fare 
+Process authorization & 
+clearing with total amount

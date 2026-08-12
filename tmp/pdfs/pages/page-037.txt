@@ -1,0 +1,41 @@
+37
+Open App
+Add Card
+Input Card Number
+Open new Session Request
+CREATE SESSION API Request
+Open new Session Response
+Input CARD INFO
+Synchronize the update 
+session result
+Open Hosted Session
+•
+Collect In-app authentication
+•
+Choose to add card
+Display fields to collect 
+card information
+CREATE SESSION API Response
+UPDATE SESSION API Request
+UPDATE SESSION API Response
+INITIATE AUTHENTICATION 
+API Request
+Verify BIN range for 3DS 
+enablement
+INITIATE AUTHENTICATION
+API Response
+Forward ACS 3DS Method 
+URL
+Collect data from device 
+via HTML iframe
+App/ Browser interacts directly with ACS
+Notify to compete the 
+3DS method URL call
+Web/App
+Cardholders
+MPMS
+MPGS
+3DS Directory 
+Servers
+Issuer ACS
+SAMPLE FLOW – 3DS AUTHENTICATION & VERFY CARD (1)

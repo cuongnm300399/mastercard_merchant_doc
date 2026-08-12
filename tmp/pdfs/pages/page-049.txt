@@ -1,0 +1,78 @@
+49
+DEVICE MANAGEMENT
+Device Management 
+Module
+MDM Server
+Terminals
+Integrate for 
+App Updating/ EMV 
+Profile Management/ 
+Device Status
+Integrate for 
+Payment List 
+Management
+•
+Terminal information
+o
+TID
+o
+Location & Vehicle Information
+•
+Memory Performance
+•
+Hardware Status
+•
+Firmware version
+•
+Device location
+Device Status Monitoring
+•
+Terminal information
+o
+TID
+o
+Location & Vehicle 
+Information
+•
+Connection Type
+•
+Connection Status
+•
+Connection log
+Connection Monitoring
+•
+Terminal information
+o
+TID
+o
+Location & Vehicle 
+Information
+•
+Apps Versions
+•
+Working Status
+•
+Application Working log
+Application Monitoring
+•
+Terminal information
+•
+Terminal information
+o
+TID
+o
+Location & Vehicle 
+Information
+•
+Deny List Version
+List Updating Monitoring
+•
+Terminal information
+o
+TID
+o
+Location & Vehicle 
+Information
+•
+Transit Profile 
+EMV Profile Monitoring

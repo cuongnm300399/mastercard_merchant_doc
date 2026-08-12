@@ -1,0 +1,9 @@
+14
+MERCHANT MANAGEMENT MODULESS
+4
+1.
+Merchant/Service/ Transaction Processing (MST) Management
+2.
+Account Management Module
+3.
+Loyalty & Promotion Module

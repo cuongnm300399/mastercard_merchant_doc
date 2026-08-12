@@ -1,0 +1,8 @@
+101
+KNOWN FARE TRANSACTION
+WITH 
+REAL TIME AUTHORIZATION
+Authorize with 
+ACTUAL amount
+Capture with 
+ACTUAL amount

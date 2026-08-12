@@ -1,0 +1,45 @@
+83
+• Deferred Authorization (Offline Authentication method in EMV) will support to 
+increase the passenger experience.
+• Card must support offline CAM combined data authentication (CDA) method.
+• Checking against local Deny List and Card Expiration Date.
+• EMV Tag 9F02 should contain zero for Pay As You Go aggregation model
+• Contains a nominal amount determined by market
+• Aggregation limit is up to 14 days & limit 1 million VND.
+• The debt recovery and FRR are required for supporting deferred authorization. 
+• FRR limit for Vietnam market is 50,000 VND
+•
+For the transit Merchant to receive chargeback protection, all the following 
+must occur:
+The Merchant must send a properly identified authorization Request/0100 
+message 
+The Issuer must approve the transaction 
+The combined amount of the taps must be equal to or less than the 
+applicable CVM limit – Contactless transit aggregated
+The maximum period from the first tap until the first presentment/1240 
+message is generated must be 14 calendar days or less
+AUTHORIZE API Parameters for terminal:
+• posTerminal.attended = UNATTENDED
+• posTerminal.location = MERCHANT_TERMINAL_ON_PREMISES
+• posTerminal.cardholerActivated = NOT_CARDHOLDER_ACTIVATED
+• posTerminal.panEntryMode = CONTACTLESS
+• posTerminal.inputCapability = CONTACTLESS_CHIP
+• posTerminal.pinEntryCapability = PIN_NOT_SUPPORTED
+• posTerminal.cardPresenceCapability = CARD_PRESENT
+AUTHORIZE API Parameters for FIRST TAP:
+• order.id
+• order.amount - The nominal amount agreed with acquirer
+• order.currency
+• transaction.id - Unique value
+• sourceOfFunds.provided.card.emvRequest = with valid EMV tag data
+• transaction.transit.aggregatedFare.type = FARE
+• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd
+• transaction.transit.aggregatedFare.transportationMode = URBAN_BUS
+• referenceOrderId is required
+• transaction.resubmission = true
+CAPTURE API Parameters for END OF TRAVEL:
+• order.id - Of the successful Authorize
+• transaction.id - Unique value
+• transaction.amount - The total aggregated fare
+• transaction.currency - Same as the successful Authorize
+PAY AS YOU GO (PAYG) - HIGHLIGHTING

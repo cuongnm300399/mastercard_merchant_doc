@@ -1,0 +1,1172 @@
+[
+  {
+    "page": 1,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "MERCHANT MANAGEMENT \nSYSTEM"
+  },
+  {
+    "page": 2,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "2\nOVERVIEW 4 PARTIES MODEL IN CARD PAYMENT\n1\n1.\nMerchant\n2.\nAcquirer\n3.\nIssuer\n4.\nCardholder"
+  },
+  {
+    "page": 3,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "3\nAcquirer\nIssuer\nMerchant\nCardholder\n•\nContract with the merchant and \n•\nEnable card payments acceptance\nNational or/and \ninternational network\n•\nMerchant equipped with a POS terminal\n•\nBank that issues the payment card and \ngives it to the cardholder\n•\nOwner of a payment card\n4 PATIES MODEL IN CARD PAYMENT\nCard Issuing\nCard \nAcceptance"
+  },
+  {
+    "page": 4,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "4\nMARCH 8, 2026\nAcquirer\nIssuer\nMerchant\nCardholder\n&\n&\nAUTHORIZATION\nCLEARING\nSETTLEMENT\nThe process by which an issuer approves a card payment\nThe exchange of transactions between issuers and acquirers to work \nout who owes what to whom\nThe actual transfer of net funds after clearing\n3 KEY STEPS IN CARD PAYMENT TRANSACTION"
+  },
+  {
+    "page": 5,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "5\nAcquirer\nAcquirer system:\n•\nA financial system \nprovides payment \ngateway services to \nestablish payment \nconnection, \n•\nProcessing transaction \nincluding authorization/ \nclearing and settlement\n•\nWorking with Merchant \nfor payment integration\nIssuer\nIssuer system:\n•\nProvide card or account to \ncardholders for payment\n•\nApplying the funds from \ncardholder’s accounts.\nMerchant\nMerchant system:\n•\nMerchant can sell their \ngoods and service through \nstores, websites or \napplications.\n•\nIntegrate with payment \ngateway for card payment\n•\nManage their goods& \nservice, payment, \nreconciliation & \nsettlement with acquirer.\nPayment network:\n- Switching system provides \nthe payment connection for \nrouting transaction in \ndomestic and global.\n- Manage transaction \nsettlement\n- Setup rules for transaction \nprocessing/operation.\nCardholder\nUse Mastercard card for \ncheck out as purchase goods \nand service\nKEY STAKEHOLDERS IN CARD PAYMENT TRANSACTION"
+  },
+  {
+    "page": 6,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "6\nOVERVIEW CARD PAYMENT TRANSACTION FLOW\nWITH\nMERCHANT PAYMENT MANAGEMENT SYSTEM\n2\n1.\nContactless POS through Acquiring host\n2.\nEcommerce transaction through MPGS\n3.\nContactless POS through MPGS\n4.\nRole of MPMS"
+  },
+  {
+    "page": 7,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "7\nCONTACTLESS POS TERMINAL TRANSACTION FLOW \nTHROUGH ACQUIRING HOST\nMerchants\nMerchants\nManagement\nAcquirers\nNapas Nostro Bank\nNostro Banks for \nCross-border \nSettlement\nIssuers\nNostro Bank for Domestic \nSettlement\nPayment Request\nPayment Response\nClearing\nSettlement\nClearing for cards \ntransaction \nDomestic \nSettlement\nAuthorization API\nAuthorization\nISO 8583\nNapas Settlement\nNapas Settlement\nAuthorization\nISO 8583\nCard Scheme \nSystem\nAuthorization\nISO 8583\nIssuers\nClearing for cards \ntransaction \nCross-border \nSettlement"
+  },
+  {
+    "page": 8,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "8\nECOMMERCER TRANSACTION FLOW\nWebsite\nApplication\nMerchants\nManagement\nAcquirers\nIssuers\nIssuers\nMC System\nMPGS\nNapas Nostro Bank\nMC Nostro Banks for \nDomestic/ Cross-\nborder\nIssuers\nCard Scheme’s Nostro \nBanks for Domestic/ Cross-\nborder\nPayment Request\nPayment Response\nClearing\nSettlement\nDCF File \nClearing for MC \ntransaction \nClearing for Card’s \nscheme \ntransaction \nMC Settlement\nMC Settlement\nCard Scheme’s \nSettlement\nCard Scheme’s \nSettlement\nSettlement File \nAuthorization API\nAuthorization API\nAuthorization\nISO 8583\nAuthorization\nISO 8583\nAuthorization\nISO 8583\nAuthorization\nISO 8583\nAuthorization API\nNapas Settlement\nNapas Settlement"
+  },
+  {
+    "page": 9,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "9\nCONTACTLESS POS TERMINAL TRANSACTION FLOW \nTHROUGH MPGS\nMerchants\nMerchants\nManagement\nAcquirers\nIssuers\nIssuers\nMC System\nMPGS\nNapas Nostro Bank\nMC Nostro Banks for \nDomestic/ Cross-\nborder\nIssuers\nCard Scheme’s Nostro \nBanks for Domestic/ Cross-\nborder\nPayment Request\nPayment Response\nClearing\nSettlement\nDCF File \nClearing for MC \ntransaction \nClearing for Card’s \nscheme \ntransaction \nMC Settlement\nMC Settlement\nCard Scheme’s \nSettlement\nCard Scheme’s \nSettlement\nAuthorization API\nAuthorization API\nAuthorization\nISO 8583\nAuthorization\nISO 8583\nAuthorization\nISO 8583\nAuthorization\nISO 8583\nNapas Settlement\nNapas Settlement\nAuthorization\nISO 8583\nNOTE: Currently C19 compliance is for MC transactions on MPGS"
+  },
+  {
+    "page": 10,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "10\nROLE OF MERCHANT MANAGEMENT SYSTEM IN PAYMENT\nMerchants\nManagement\n• Support to expand payment channel for different digital sale channels.\n• Be technical readiness for new payment method integration \n• Be convenience to manage payment for goods & services\n• Centralize payment management through different channels \n• Attract more customers through different payment channel connections.\n• Manage risk & fraud through payment channels.\n• Be easy to create loyal customer through monitor their shopping behavior \nwith loyalty program or promotion program\nTECH\nBIZ\n• Be easy to connect Third Party Invoice issuer and other vendors for financial \noperation activity.\n• Manage Payment processing cost effectively\n• Visualize & customize the reporting according to management activities.\nOPS"
+  },
+  {
+    "page": 11,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "11\nOVERVIEW MPMS WITH FUNCTIONAL MODULES\n3\n1.\nMPMS Functional Modules\n2.\nMerchant Management Modules\n3.\nTransaction Management Modules\n4.\nOperation Management Modules"
+  },
+  {
+    "page": 12,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "12\nMPMS’S FUNCTION MODULES \nWebsite\nApplication\nTerminals\nWeb Server\nApp Server\nMDM Server\nTransaction \nProcessing Module\nRisk Management \nModule\nPayment Processing \nModule\nHistorical Transaction \nModule\nMerchant/Service/ \nTerminal Management\nAccount Management \nModule\nFinancial Processing \nModule\nLoyalty Module\nReporting Module\nPartner Integration \nServer\nPartner \nSystems\nTransaction Management Modules\nMerchant Management Modules\nOperation Management Modules\nAcquirer\nE-Wallet"
+  },
+  {
+    "page": 13,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "13\nOVERVIEW MODULES INTEGRATION\n13\nWebsite\nTransaction \nProcessing Module\nRisk Management \nModule\nPayment Processing \nModule\nHistorical Transaction \nModule\nMerchant/Service/ \nTerminal Management\nAccount Management \nModule\nFinancial Processing \nModule\nLoyalty & Promotion \nModule\nReporting Module\nMerchant Management System\nOperation Management System\nApplication\nWeb/ App Server\nAcquirer\nE-Wallet\nIntegration for \npayment \nprocessing\nIntegration for \ntransaction \nprocessing status\nIntegrate for \nmerchant parameters \nmanagement\nIntegrate for merchant \nparameters Synchronize\nWeb/ App Server\nPayment Request\nPayment Response\nInternal Integration\nIntegration for payment \nprocessing\nIntegrate for internal \naccount parameters \nmanagement\nInternal Merchant \nApp/ Web Portal"
+  },
+  {
+    "page": 14,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "14\nMERCHANT MANAGEMENT MODULESS\n4\n1.\nMerchant/Service/ Transaction Processing (MST) Management\n2.\nAccount Management Module\n3.\nLoyalty & Promotion Module"
+  },
+  {
+    "page": 15,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "15\nMerchant Management Modules\nMerchant/Service/ Transaction \nProcessing (MST) Management\nAccount Management Module\nLoyalty & Promotion \nModule\nMERCHANT MANAGEMENT MODULES\n–\nMST Management: Configure and manage Merchant Profile , Service Provider Profile, \nand Transaction Processing Profile.\n–\nAccount Management: Manage Merchant internal users/ Client Users & Service provider \nusers for accessing Web Portal and Application\n–\nLoyalty & Promotion Module: Customer Loyalty Program & Promotion Campaign for \ncustomer.\nMerchant info\n• Merchant Name\n• Category Code \n(Provided by Bank)\n• Category Code \nDescription\nTransaction Type\n• Auth\n• Capture\n• Purchase\n• Voids\n• Refunds\n• Verify\n• Tokenize\nAdditional Feature\n•\nRecurring\n•\nCard Present transaction\n•\nEnforce Unique Merchant \nTransaction Reference\n•\nEnforce Unique Order Reference\n3DS Authentication\n•\nMastercard 3DS\n•\nVisa 3DS\n•\nNapas\nIntegration model\n• Hosted Check Out\n• Hosted Session\n• Direct Payment\nPayment gateway\n• MPGS\n• NAPAS\nAcceptance\n• Card Schemes (MC/ Visa for MPGS)\n• Currency (for MPGS)\nService info\n•\nService ID\n•\nSupplier’s name\n•\nAddress\n•\nWebsite\n•\nContact name \n•\nContact Mobile \nNumber\n•\nContact Email\nMerchant/Service/ Transaction Processing (MST) \nManagement\nAccount Management Module\nInternal User\n• Admin User\n–\nReset Password\n–\nCreate Operator user\n–\nUser ID\n–\nEmail\n–\nTemporary Password\n–\nOperator user access\n–\nAllow to change setup \n(choose specific modules)\n–\nOnly view the merchant \nparameters (Choose specific \nmodules)\n• Operator users\nService Provider Users\n• Admin User\n–\nUser ID\n–\nReset Password\n–\nService ID\n–\nCreate Operator user\n–\nEmail\n–\nCreate Operator user\n• Operator User ID\n• Temporary Password\n• Operator’s Email\n–\nView dashboard for service \ndelivery\n• Operator users\nClient Users\n• Client ID\n• Client Profile ID\n–\nClient Name\n–\nClient Age\n–\nClient email\n–\nClient Mobile number\n–\nKYC status\n• Client Authentication\n–\nClient Password\n–\nClient Passkey\n–\nClient Biometric \nauthentication\n• Payment information\n–\nCard ID\n–\nWallet ID\n–\nHistorical payment\n• Loyalty information\n–\nBalance\n–\nHistorical usage\nLoyalty Module\nLoyalty Program\n• Loyalty ID\n• Loyalty Name\n• Period (Timeline for \nLoyalty Program)\n• Customer types\n• Earn Rate setup\n–\nEarn Rate\n–\nRound up\n–\nRound down\n–\nCondition for \npoint earning\n• Burn rate\n–\nBurn Rate\n–\nService ID\nPromotion Campaign\n• Promotion ID\n• Promotion Name\n• Promotion Period\n• Promotion Rule\n–\nCard Payment\n–\nWallet Payment\n• Promotion Funding\n• Additional Rule\nL&P Process Profile\n• L&P Processing ID\n• L&P Name\n• Service ID (Choose \nmultiple service to apply)\n• Processing L&P order"
+  },
+  {
+    "page": 16,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "16\nMERCHANT MANAGEMENT MODULES – MST MANAGEMENT \nMerchant Profile with Acquirer\n• Merchant Name\nAcquiring Profile\n• Acquirer bank\n• Contract agreement ID \n(Contract ID managed by \nMerchant)\n• Pricing setup \n• Category Code (Provided by \nBank)\n• Category Code Description \n(Provided by bank according to \nbusiness license)\n• Merchant ID (Provided by \nBank)\n• Payment Gateway\n–\nMPGS\n–\nNapas\nAcceptance\n• Card Schemes (MC/ Visa/ JCB \nfor MPGS)\n• Currency (for MPGS)\nIntegration Model (Align with \nAcquirer’s setup)\n• Hosted Check Out\n• Hosted Session\n• Direct Payment\n3DS Authentication\n•\nMastercard 3DS\n•\nVisa 3DS\n•\nNapas 3DS\nMerchant Profile Creation \n(According to Merchant Profile at Acquirer)\nTransaction Type\n• Auth\n• Capture\n• Purchase\n• Voids\n• Refunds\n• Verify\n• Tokenize\nAdditional Feature\n• Recurring\n• Card Present transaction\n• Enforce Unique Merchant \nTransaction Reference\n• Enforce Unique Order \nReference\nToken Management\n• Setup Token Pool with \nToken ID\n•\nGateway Token\n•\nNetwork Token (MPGS)\nTerminal ID\n• TID\n• Location (For physical \nterminal)\n•\nService Provider ’s name\n•\nService ID (Managed by Merchant)\n•\nContract number (Contract between \nMerchant and Providers)\n•\nCategory Code (ISO standard of \nPayment)\n•\nCategory Code Description (ISO \nstandard of Payment)\n•\nPricing for service provider\n•\nAddress\n•\nWebsite\n•\nContact name \n•\nContact Mobile Number\n•\nContact Email\nService Provider Creation \n(Managed by Merchant)\nMerchant/Service/ Processing Rule \n(MST) Management\nTransaction Routing Profile\n•\nTransaction Routing (TR) ID\n•\nRouting Name\n•\nService ID (allow to choose \nMultiple Service ID)\nRouting method\n•\nRound Robin - MID (allow to choose \nmultiple MID)\n•\nFirst in-list - MID (Choose the \npriority order with volume or \nnumber of transaction)\nRisk Management\n•\nEnable Risk Management\nNOTE: Service ID & MID must have the \nsame MCC\nTransaction Routing Creation\nAccount Management \nModule\nManage User access\nConfig Loyalty & Promotion \nby services\nLoyalty & Promotion \nModule\nTransaction Processing \nModule\nRisk Management \nModule\nPayment Processing \nModule\nTransaction Management Modules\nFinancial Processing \nModule\nHistorical Transaction \nModule\nReporting Module\nOperation Management Modules\nSynchronize MID/ Service ID / TP \nrule for further configuration\nMerchant \nProfile\nService \nProvider Profile\nTransaction \nProcessing Profile\nSynchronize MID/ Service ID / for financial \nconfiguration and reporting customize"
+  },
+  {
+    "page": 17,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "17\nMERCHANT MANAGEMENT MODULES – ACCOUNT MANAGEMENT\nInternal Users\n• Admin User\n–\nUser ID\n–\nReset Password\n–\nEmail\n–\nCreate Operator user\n• Operator User ID\n• Temporary Password\n• Operator’s Email\n• Merchant Management\n• Service Management\n• Loyalty Management\n• Transaction Processing \nManagement\n• Allow to change setup or \nView Only (choose specific \nmodules)\n• Operator users\nMerchant Users\nClient Users\n• Client ID\n• Client Profile ID\n–\nClient Name\n–\nClient Age\n–\nClient email\n–\nClient Mobile number\n–\nKYC status\n• Client Authentication\n–\nClient Password\n–\nClient Passkey\n–\nClient Biometric authentication\n• Payment information\n–\nCard ID\n–\nWallet ID\n–\nHistorical payment\n• Loyalty information\n–\nBalance\n–\nHistorical usage\nClient Users\nAccount Management Module\nWeb Server\nApp Server\nWebsite\nApplication\nMerchants\nWebsite\nApplication\nService Provider\nWebsite\nApplication\nClient Users\nService Provider Users\n• Admin User\n–\nUser ID\n–\nReset Password\n–\nService ID\n–\nCreate Operator user\n–\nEmail\n–\nCreate Operator user\n• Operator User ID\n• Temporary Password\n• Operator’s Email\n–\nView dashboard for service \ndelivery\n• Operator users\nService Provider Users\nMST Management Module Loyalty & Promotion \nModule\nValidate and allow user to \nupdate configuration\nTransaction Processing \nModule\nRisk Management \nModule\nPayment Processing \nModule\nTransaction Management Modules\nFinancial Processing \nModule\nHistorical Transaction \nModule\nReporting Module\nOperation Management Modules\nSynchronize Internal user access /Client User for \nPayment information/transaction Management\nSynchronize for  Client user / Service Provider \nfor reporting customize/ Internal user for \nfinancial processing setup"
+  },
+  {
+    "page": 18,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "18\nMERCHANT MANAGEMENT MODULES – LOYALTY & PROMOTIONS MANAGEMENT\n• Loyalty ID\n• Loyalty Name\n• Period (Timeline for Loyalty \nProgram)\n• Customer types\n• Earn Rate setup\n–\nEarn Rate\n–\nRound up\n–\nRound down\n–\nCondition for point earning\n• Burn rate\n–\nBurn Rate\n–\nService ID\n• Scheduler for applying\nLoyalty Program Setup\n• Promotion ID\n• Promotion Name\n• Promotion Period\n• Promotion Rule\n–\nCard Payment\n–\nWallet Payment\n• Promotion Funding\n• Additional Rule\n• Scheduler for applying\nPromotion Campaign\n• L&P Processing ID\n• L&P Name\n• Service ID (Choose multiple \nservice to apply)\n• Processing L&P order\nLoyalty & Promotion \nProcessing \nLoyalty & Promotion Module\nAccount Management \nModule\nManage User access\nSynchronize Service Provider \nInfo\nMST Management \nModule\nTransaction Processing \nModule\nRisk Management \nModule\nPayment Processing \nModule\nTransaction Management Modules\nFinancial Processing \nModule\nHistorical Transaction \nModule\nReporting Module\nOperation Management Modules\nSynchronize Loyalty & Promotion for \nprocessing configuration\nSynchronize Loyalty & Promotion for financial \nconfiguration and reporting customize\nLoyalty \nProgram\nPromotion \nCampaign\nL & P Processing"
+  },
+  {
+    "page": 19,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "19\n5\n1.\nTransaction Processing Module\n2.\nRisk Management Module\n3.\nPayment Processing Module\nTRANSACTION MANAGEMENT MODULESS"
+  },
+  {
+    "page": 20,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "20\nTRANSACTION MANAGEMENT MODULES\nTransaction Processing \nModule\nRisk Management Module\nPayment Processing \nModule\nTransaction Management Modules\n• Transaction Processing Module: To setup receiving & routing transactions \nbetween MIDs or Gateways for optimizing the cost and improve traffic \nperformance\n• Risk Management Module: support validate transaction parameters and \nreduce risk and fraud from payment before forwarding to Payment \nProcessing Module\n• Payment Processing Module:  Integrate with payment channels, manage \ntransaction keys and Token/ Masked card/ Pan hash (If have)\nTransaction Processing Profile\n• Transaction processing ID\n• Transaction Processing Name\n• Transaction Routing ID\n• L&P Processing ID\nTransaction Processing \nModule\nRisk Rule Configuration\n• Profile Management Rule\n–\nMID or TP ID or TR ID\n–\nAction\n• Account Management Rule\n• Payer Authentication\n–\nMID or TP ID or TR ID\n–\nAction\n• Negative/Positive Acquirer Lists\n–\nMID or TP ID or TR ID\n–\nAction\n• Counter Velocity\n–\nMID or TP ID or TR ID\n–\nAction\n• Value-Based Velocity\n–\nMID or TP ID or TR ID\n–\nAction\n• Merchant Threshold Velocity\n–\nMID or TP ID or TR ID\n–\nAction\n• Change-Detection Velocity\n–\nMID or TP ID or TR ID\n–\nAction\n• Customized Rules\nRisk Management Module\nPayment Processing \nModule\nPayment Processing Module\n• Payment Initiator\n• Payment gateway\n–\nMID\n–\nIntegration Credential\n• Key Management\n• Token/ Encrypted/ PAN Hash/ \nMask card Vault"
+  },
+  {
+    "page": 21,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "21\nTRANSACTION MANAGEMENT MODULES\n• Transaction processing (TP) ID\n• Transaction Processing Name\n• Transaction Routing ID\n• L&P Processing ID\nTransaction Processing Profile\n• Profile Management Rule\n–\nMID or TP ID or TR ID\n–\nAction\n• Account Management Rule\n• Payer Authentication\n–\nMID or TP ID or TR ID\n–\nAction\n• Negative/Positive Acquirer Lists\n–\nMID or TP ID or TR ID\n–\nAction\n• Counter Velocity\n–\nMID or TP ID or TR ID\n–\nAction\n• Value-Based Velocity\n–\nMID or TP ID or TR ID\n–\nAction\n• Merchant Threshold Velocity\n–\nMID or TP ID or TR ID\n–\nAction\n• Change-Detection Velocity\n–\nMID or TP ID or TR ID\n–\nAction\n• Customized Rules\nRisk Rule Configuration\n• Payment Initiator\n• Payment gateway\n–\nMID\n–\nIntegration Credential\n• Key Management\n• Token/ Encrypted/ PAN Hash/ Mask card \nVault\nPayment Processing Module\nTransaction Processing \nModule\nMST Management\nAccount Management \nModule\nLoyalty & Promotion \nModule\nMerchant Management System\nRisk Rule Modules\nPayment Processing Module\nFinancial Processing \nModule\nHistorical Transaction \nModule\nReporting Module\nOperation Management Modules\nManage \nUser access\nSync MST \ndata\nSync Loyalty \nProcessing\nSynchronize Transaction data for \noperation processing\nSync \nParameter \nfor Rule \nsetup"
+  },
+  {
+    "page": 22,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "22\n6\n1.\nFinancial Processing Module\n2.\nHistorical Transaction Module\n3.\nReporting Module\nOPERATION MANAGEMENT MODULES"
+  },
+  {
+    "page": 23,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "23\n• Financial Processing Module:  is for financial operation such as accounting, \ninvoice issuing, reconciliation, settlement,…\n• Historical Transaction Module: It serves the transaction data such as transaction \ndata, API log request & response,… and provide data for front-end dashboard\n• Reporting Module: Build up reports for management and monitor system\nHistorical Transaction \nModule\nFinancial Processing \nModule\nReporting Module\nOperation Management System\nOPERATION MANAGEMENT MODULES\nFinancial Processing\nAccounting setup\n• Merchant & Bank\n–\nMerchant ID\n–\nSettlement amount\n–\nProcessing Amount \n• Merchant & Service Provider \n–\nService ID\n–\nSettlement amount\n–\nProcessing Amount\n–\nCommission Amount (If have)\n• Loyalty point\n–\nService ID\n–\nExpense for point\n• Promotion Campaign\n–\nService ID\n–\nExpense for promotion\nInvoice Integration\nReconciliation & Settlement\nHistorical Transaction Module\nTransaction Data Record\n• Transaction date\n• MID & Service ID\n• Processed by\n• Payment method\n• Card/ Wallet ID/…\n• Transaction Amount\n• Reference ID/ Order ID/ Ref. code\n• Approval code\n• Response code\n• Invoice ID\n• Reconciliation status\n• Settlement status.\n• View log\nReporting Module\n• Gateway processing fee report\n• Transaction volume by MID\n• Transaction volume by Service ID\n• Processing fee by MID\n• Processing fee by Service ID\n• Pending settlement report\n• Mismatch reconciliation report\n• Acquiring volume by MPGS\n• Acquiring volume by Napas\n• Other reports"
+  },
+  {
+    "page": 24,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "24\nOPERATION MANAGEMENT MODULES\nAccounting setup\n• Merchant & Bank\n–\nMerchant ID\n–\nSettlement amount\n–\nProcessing Amount \n• Merchant & Service Provider \n–\nService ID\n–\nSettlement amount\n–\nProcessing Amount\n–\nCommission Amount (If have)\n• Loyalty point\n–\nService ID\n–\nExpense for point\n• Promotion Campaign\n–\nService ID\n–\nExpense for promotion\nInvoice Integration\nReconciliation & Settlement\nFinancial Processing Module\nTransaction Data Record\n• Transaction date\n• MID & Service ID\n• Processed by\n• Payment method\n• Card/ Wallet ID/…\n• Transaction Amount\n• Reference ID/ Order ID/ Ref. code\n• Approval code\n• Response code\n• Invoice ID\n• Reconciliation status\n• Settlement status.\n• View log\nHistorical Transaction \nFinancial Processing Module\nWeb Server\nApp Server\nWebsite\nApplication\nMerchants\nWebsite\nApplication\nService Provider\nWebsite\nApplication\nClient Users\n• Gateway processing fee report\n• Transaction volume by MID\n• Transaction volume by Service ID\n• Processing fee by MID\n• Processing fee by Service ID\n• Pending settlement report\n• Mismatch reconciliation report\n• Acquiring volume by MPGS\n• Acquiring volume by Napas\n• Other reports\nReporting\nTransaction Processing \nModule\nRisk Management \nModule\nPayment Processing \nModule\nTransaction Management Modules\nMerchant/Service/ \nTransaction Processing \n(MST) Management\nAccount Management \nModule\nLoyalty & Promotion \nModule\nMerchant Management Modules\nIntegrate for Financial Processing/ Sync \ntransaction  data\nHistorical Transaction \nModule\nReporting Module\nSync for Financial Processing/ Sync \ntransaction  data"
+  },
+  {
+    "page": 25,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "25\nOVERVIEW MPMS TRANSACTION PROCESSING FUNCTIONS\n7\n1.\nOverview Transaction processing Concept\n2.\nConfiguration and Sync flow on MPMS\n3.\nTransaction Through in MPMS\n4.\nTransaction Processing Function\n5.\nRisk Management Function\n6.\nPayment Processing Function\n7.\nFinancial Processing Function"
+  },
+  {
+    "page": 26,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "26\nWeb/ App/ Device/ \nPartners\nMPMS\nMPGS/ NAPAS\nOVERVIEW TRANSACTION PROCESSING CONCEPT\nAPI INTEGRATION\nMerchant’s API\nPayment Gateway API\nTRAFFIC\nTransaction \nProcessing Module\nRisk Management \nModule\nPayment Processing \nModule\nMID 1\nMID 2\nMID 3\nMerchant\nRisk Rules\nRule \nMID 1\nMPGS\nOther \ngateways\nValidate Service ID & \nMID \nValidate Service Risk \nrule"
+  },
+  {
+    "page": 27,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "27\nCONFIGURATION & SYNC FLOW ON MPMS\nMerchant Profile \nConfig\nService Provider \nProfile Config\nTransaction \nProcessing Config\n1\n2\n3\nBy Admin Users\nInternal \nUsers Config\nClient Users\nConfig\n4\n6\n5\nService Provider \nUsers Config\nBy Admin Users or Operator uses (after privileges assignment)\nLoyalty Program \nConfig\nPromotion \nCampaign Config\nL& P Processing \nConfig\n7\n8\n9\nFinancial \nProcessing\n13\nHistory Transaction\nReporting\n14\n15\nTransaction \nProcessing Config\n10\nRisk Management \nConfig\nPayment \nProcessing Config\n11\n12\nData Sync\nData Sync\nData Sync\nData Sync\nData Sync\nData Sync"
+  },
+  {
+    "page": 28,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "28\n28\nTRANSACTION THROUGH MPMS\n28\nWebsite\nApplication\nWeb/ App \nServer\nAcquirer\nE-Wallet\nHistorical Transaction \nModule\nFinancial Processing \nModule\nReporting Module\nSync transaction \ndata\nRequest to \nissue Invoice\nTransaction Processing \nModule\nRisk Management \nModule\nPayment Processing \nModule\nCalculate the \nloyalty point\nMST Management\nAccount Management \nModule\nLoyalty & Promotion \nModule\nValidate transaction with \nRule set\nUpdate the loyalty point \nto Client\nWebsite\nApplication\nMerchants\nWebsite\nApplication\nService Provider\nWebsite\nApplication\nClient Users\nDisplay account \ninformation & \nNotify Client\nWeb/ App \nServer\nWeb/ App \nServer\nInvoice \nIssuers\nInvoice \nIssuing\nSync transaction \ndata\nPayment Request\nPayment Response\nInternal Integration\nInternal flow for \ntransactions"
+  },
+  {
+    "page": 29,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "29\nTRANSACTION PROCESSING FUNCTION\nTransaction Processing \nModule\nWebsite\nApplication\nMerchants\nUse SSL certificate to \nauthenticate message \nexchange \nUser encryption/ \ndecryption for message \nexchange\nTransaction Routing Profile\n•\nTransaction Routing (TR) ID\n•\nRouting Name\n•\nService ID (allow to choose Multiple Service ID)\nRouting method\n•\nRound Robin - MID (allow to choose multiple MID)\n•\nFirst in-list - MID (Choose the priority order with \nvolume or number of transaction)\nRisk Management\n•\nEnable Risk Management\nNOTE: Service ID & MID must have the same MCC\nTransaction Routing Creation\nTransaction Processing Order:\n1.\nService IDs\n2.\nGateways\nA. International card – MPGS and another\nB. Domestic card – Napas\n3.\nMIDs\nA. Round-Robin\nB. First In-list\nNOTE: same service providers should be processed with same \nMID for each card scheme\nMPGS\nInternational Another Napas\nMPGS\nInternational Another Napas\nMID 1\nMID 1\nMID 2\nMID 3\nMID 3\nMID 4\nInternational card transaction\nYes\n-\n-\nYes\n-\n-\nDomestic card transaction\n-\n-\nYes\n-\n-\nYes\nInternational card transaction\n-\n-\n-\n-\n+ First in-list\nYes\nLater\n-\nYes\nLater\n-\nIt w ill depend on the processing fee \nthreshold setup for routing\n+ Round Robin\nYes\nYes\n-\nYes\nYes\n-\nDomestic card transaction\n-\n-\nYes\n-\n-\nYes\nInternational card transaction\n+ First in-list\nYes\n-\n-\nLater\n-\n-\nIt w ill depend on the processing fee \nthreshold setup for routing\n+ Round Robin\nYes\n-\n-\nYes\n-\n-\nDomestic card transaction\n+ First in-list\n-\n-\nYes\n-\n-\nLater\nIt w ill depend on the processing fee \nthreshold setup for routing\n+ Round Robin\n-\n-\nYes\n-\n-\nYes\nInternational card transaction\n+ First in-list\nYes\nLater\n-\nLater\nLater\n-\nIt w ill depend on the processing fee \nthreshold setup for routing\n+ Round Robin\nYes\nYes\n-\nYes\nYes\n-\nDomestic card transaction\n+ First in-list\n-\n-\nYes\n-\n-\nLater\nIt w ill depend on the processing fee \nthreshold setup for routing\n+ Round Robin\n-\n-\nYes\n-\n-\nYes\nIf Merchant has only Acquirer A & Acquirer B with MPGS/ Another international gateway & Napas\nNOTE\nRouting Scenarios\nAcquirer A\nAcquirer B\nIf Merchant has only Acquirer A OR Acquirer B with MPGS & Napas\nIf Merchant has only Acquirer A OR Acquirer B with MPGS/ Another international gateway & Napas\nIf Merchant has only Acquirer A AND Acquirer B with MPGS & Napas\nBelow is sample Routing scenarios for ecommerce transactions:\nYes – Later Transactions 1 go to gateway A & \nTransaction 2 goes to gateway A until hit to the \nthreshold setup\nYes – Yes Transactions 1 go to gateway A & \nTransaction 2 goes to gateway B continuously."
+  },
+  {
+    "page": 30,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "30\nRISK MANAGEMENT FUNCTION\nTransaction Processing \nModule\nRisk Management\nNegative/Positive Acquirer Lists\n• Card Good List: Checks if the card used in the transaction is on the good list. \n• BIN Good List: Checks if the BIN, denoted by the first 6 or 8 digits of the card, is on the good list. \n• Email Address Good List: Checks if the email address used in the transaction is on the good list.\n• Mobile Number Good List: Checks if the Mobile telephone number used in the transaction is on the good list. \n• Bad Card: Checks if the card used in the transaction is on the bad list\n• BIN Bad List: Checks if the BIN, denoted by the first 6 or 8 digits of the card, is on the bad list.\n• Email Address Bad List: Checks if the email address used in the transaction is on the bad list\n• Merchant BIN Country Bad List: Checks if the issuing country of the card is on the bad list for this Merchant. \n• Unacceptable Country and 3DS Unauthenticated: For specific Merchants, checks whether the card is not in the acceptable issuing \ncountry list and 3DS was not fully authenticated denoted by the ECI indicator of '02’ or '05’.\n• Unknown Country and 3DS Unauthenticated: For specific Merchants, checks whether the card issuing country is unknown and 3DS was \nnot fully authenticated denoted by the ECI indicator of '02’ or '05’.\n• Merchant BIN Bad List: The BIN, denoted by the first 6 digits of the card, is on the bad list for this specific Merchant.\n• IP Country found in the Merchant Bad List: The country of the IP address is on the bad list for this specific Merchant.\n• Approved Merchant BIN List: The BIN,  denoted by the first 6 digits of the card, is not in the approved list for this specific Merchant.\nMerchant \nProfiles\nService \nProfiles\nCounter Velocity\nDaily Transaction Count Exceeded (card): Checks that the card has not been \nused more than ‘x’ times across all the Acquirers Merchants in the last 24 \nhours. \nWeekly Transaction Count Exceeded (card): Checks that the card has not \nbeen used more than ‘x’ times across all the Acquirers Merchants in the last 7 \ndays. \nMonthly Transaction Count Exceeded (card): Checks that the card has not \nbeen used more than ‘x’ times across all the Acquirers Merchants in the last \n30 days. \nTransaction is routed to Risk \nManagement to verify Risk \nRule Management setup\nPass or Reject Rules\nWarning Rules\nValue-Base d Velocity\nDaily Spend Limit Exceeded (card): Checks the spend on the card across\nall the Acquirers Merchants does not exceed the set threshold in the last\n24 hours. The threshold will be set in VND with transaction amounts. \nWeekly Spend Limit Exceeded (card): Checks the spend on the card across\nall the Acquirers Merchants does not exceed the set threshold in the last\n7 days. The threshold will be set in VND with transaction amounts. \nMonthly Spend Limit Exceeded (card): Checks the spend on the card across \nall the Acquirers Merchants does not exceed the set threshold in the last 30 \ndays. The threshold will be set in VND with transaction amounts. \nWarning Rules\nOTHER RULES CAN BE SETUP ACCORDING TO THE SERVICE’S PERFORMANCE"
+  },
+  {
+    "page": 31,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "31\nPAYMENT PROCESSING FUNCTION\nTransaction Processing \nModule\nRisk Management\nPayment Processing\nAPI Gateway\nMPGS Gateway \n-\nMID\n-\nAPI Credential  information\n-\nAPI integration collection\nAnother international gateway \n-\nMID\n-\nAPI Credential information\n-\nAPI integration collection\nNapas\n-\nMID\n-\nAPI Credential information\n-\nAPI integration collection\nWallet\n-\nIntegration information\n-\nAPI Credential information\n-\nAPI integration collection\nISO Gateway\nMC ISO message \n-\nMID\n-\nMessage Encryption keys\n-\nISO Message collection\nAnother international ISO \nmessage \n-\nMID\n-\nMessage Encryption keys\n-\nISO Message collection\nNapas ISO message \n-\nMID\n-\nMessage Encryption keys\n-\nISO Message collection\nPayment Initiator\nKey Management System\nSynchronize keys to device:\n•\nFor communication\n•\nFor PAN Hash Processing\nSynchronize keys to external \npartner for communication if \nneeded\nToken Vault/ Card Data Vault\n• Client ID\n• Card Schemes\n• Encrypted card\n• PAN Hash\n• Masked card number\n• Token number\n• Payment account Reference (PAR)\n• Wallet information"
+  },
+  {
+    "page": 32,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "32\nFINANCIAL PROCESSING FUNCTION\nTransaction Processing \nModule\nFinancial Processing \nModule\nInvoice \nIssuers\nMerchants (A = B + C)\n• Transaction amount (A)\n• Settlement amount (B) (Merchant receives)\n• Processing fee with acquirer (C) (Merchant pays to ACQ)\nServices (A = B’ + C’)\n• Transaction amount (A)\n• Settlement amount (B’) (Service Provider receives)\n• Processing fee with Service Providers (C’) (SP pays to Merchant)\nRevenue (C’ = C + D)\n• Processing fee with acquirer (C)\n• Processing fee with Service provider (C’)\n• Processing fee revenue (D)\nInvoice \nIssuing\nSFTP for daily \nreconciliation file \nexchange\nAcquirers\nWallets\nTransaction Accounting\nReconcile between Merchant’s record and Acquirer’s record\n-\nMatched file – Merchant and Acquirers have\n-\nMismatch file – 2 sheets\n\nMerchant have but Acquirers does not have\n\nMerchant does not have but Acquirer have.\nTransaction record updating\nMark the matched/settled record\nMark the matched/ unsettled record\nMark the unmatched/ settled record\nMark the unmatched/ unsettled record\nReconciliation\nLoyalty point capital\n• Loyalty funding\n• Loyalty available\nLoyalty point earning\n• Loyalty point expense\n• Loyalty point accumulate (client)\nLoyalty point burning\n• Loyalty point collect from client\n• Loyalty point spending\nLoyalty Accounting\n• Reconcile report for Merchants\n• Reconcile report for service providers\n• Settlement report for Merchants\n• Settlement report for service providers\nFinancial reports\nService Providers\nDaily reconciliation file \nexchange\nNOTE: Should work with Accounting team to have proper accounting for transactions and loyalty service\nPromotion\n• Promotion funding\n• Promotion available\nPromotion transaction\n• Promotion transaction\n• Promotion expense\nPromotion remaining\n• Remained Promotion Funding\n• Remained Promotion Available\nPromotion Accounting"
+  },
+  {
+    "page": 33,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "33\nOVERVIEW SYSTEM CONNECTION – USER INTERFACE \nMerchant \nMonitoring\nMERCHANT INTERFACE\nCLIENT\nINTERFACE\nMerchant Web \nfor client\n• MFA for access with Admin \nuser and Operator users\n• Dashboard for mobile to view\n–\nDaily volume\n–\nEst. Cost for processing\n–\nEst. Revenue\n• Transaction performance\n• System performance\n• Number of Client\n• Other status\n• MFA for access\n• Sell Product on mobile\n• Manage client account \nwith Loyalty point\nMerchant app for \nclient\nMerchant \nMonitoring\nAdmin User\n•\nCan config merchant/ service & \nterminal.\n•\nFull access\nOperator Users\n•\nView config merchant/ service & \nterminal.\n• Dashboard\n• Merchant Management\n• Transaction Search\n• Risk rule setup\n• Loyalty & Promotion Setup\n• Transaction Processing setup\n• Admin User Management\nFUNCTIONS\n• Online Shopping\n• Account Management\n• Transaction History\n• Loyalty Management\nFUNCTIONS"
+  },
+  {
+    "page": 34,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "34\nABOUT MPGS ECOMMERCE IMPLEMENTATION\n8\n1.\nIntegration Model\n2.\nAPI Supporting\n3.\nSample flows\n4.\nOverview Implementation"
+  },
+  {
+    "page": 35,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "35\nMPGS ECOMMERCE INTEGRATION MODELS\nCard Credential \nCollecting \nHosted Check-Out\nHosted Session\nDirect Payment\n3DS Authentication\nAuthorization\nClearing\nINITIATE_CHECKOUT API\nWith Interaction.Operation\nUse checkout.min.js to:\n•\nCreate a Checkout object.\n•\nConfigure the Checkout object\n•\nUse the appropriate method of \nthe Checkout object to start the \npayment process.\n•\nMPGS initiate 3DS \nauthentication flow.\n•\nMerchant display 3DS page.\n•\nCardholder Input OTP for \n3DS authentication\n•\nMPGS processed \nauthorization according to \nInteraction.Operation.\n•\nMPGS callbacks to \nmerchant URL\nCAPTURE API \n(if interaction.operation is \nAUTHORIZE )\nCREATE_SESSION API\nCall session.js for payment page to \ncollect card information\nUPDATE_SESSION API\nINITIATE_AUTHENTICATION API\nAUTHENTICATION_PAYETER API\nPAY API\nOR\nAUTHORIZE API\nCAPTURE API \n(if interaction.operation is \nAUTHORIZE )\nINITIATE_AUTHENTICATION API\nAUTHENTICATION_PAYETER API\nPAY API\nOR\nAUTHORIZE API\nCAPTURE API \n(if interaction.operation is \nAUTHORIZE )\nMerchant can create page to \ncollect card information\nNOTE:  \n-\nMerchant should use the latest API version for integration\n-\nMerchant can consider using hosted session and migrate to Direct Payment as archive PCIDSS, because the APIs are similar\n-\nMerchant can be easy to build the risk rule for Hosted session and Direct Payment model"
+  },
+  {
+    "page": 36,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "36\nNOTE\nDirect Payment Model\nHosted Payment Session Model\nHosted Checkout\n•\nHosted Payment Session \nModel uses Session ID as the \nFPAN for API operation\n•\nDirect Payment use FPAN for \nAPI operation\nCreate Session API\nUpdate Session API\nInitiate Checkout API\nSession Management\nInitiate Authentication API\nAuthenticate Payer API\nInitiate Authentication API\nAuthenticate Payer API\nMPGS handles 3DS authentication\n3DS Authentication\nAuthorize API & Capture API\nPay API\nVoid API\nRefund API\nVerify API\nRetrieve Order API\nRetrieve Transaction API\nAuthorize API & Capture API\nPay API\nVoid API\nRefund API\nVerify API\nRetrieve Order API\nRetrieve Transaction API\nSingle Authorization\nTransaction source & Agreement \nID will be updated according to \nspecific scenarios\nInitiate Authentication API\nAuthenticate Payer API\nAuthorize API & Capture API\nPay API\nInitiate Authentication API\nAuthenticate Payer API\nAuthorize API & Capture API\nPay API\nCredential on file transaction\nSupport Gateway Token & \nNetwork Token\nCreate or Update Token API\nRetrieve token API\nDelete Token API\nSearch Token API\nCreate or Update Token API\nRetrieve token API\nDelete Token API\nSearch Token API\nTokenization\nReporting API\nReporting API\nReporting\nMODELS & TRANSACTION TYPE SUPPORTING\nNOTE:  \n-\nEcommerce API will be developed according to Transaction Context to support business demand and card scheme’s mandates"
+  },
+  {
+    "page": 37,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "37\nOpen App\nAdd Card\nInput Card Number\nOpen new Session Request\nCREATE SESSION API Request\nOpen new Session Response\nInput CARD INFO\nSynchronize the update \nsession result\nOpen Hosted Session\n•\nCollect In-app authentication\n•\nChoose to add card\nDisplay fields to collect \ncard information\nCREATE SESSION API Response\nUPDATE SESSION API Request\nUPDATE SESSION API Response\nINITIATE AUTHENTICATION \nAPI Request\nVerify BIN range for 3DS \nenablement\nINITIATE AUTHENTICATION\nAPI Response\nForward ACS 3DS Method \nURL\nCollect data from device \nvia HTML iframe\nApp/ Browser interacts directly with ACS\nNotify to compete the \n3DS method URL call\nWeb/App\nCardholders\nMPMS\nMPGS\n3DS Directory \nServers\nIssuer ACS\nSAMPLE FLOW – 3DS AUTHENTICATION & VERFY CARD (1)"
+  },
+  {
+    "page": 38,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "38\n38\n38\nAUTHENTICATE PAYER API Request\nAUTHENTICATE PAYER API Response\nInitiate Cardholder Authentication\nFrictionless\n(No OTP/ No authentication methods)\nRedirect to Payment page\nNotify authentication result\nChallenge\n(OTP/ Other authentication methods)\n•\nRedirect to Authentication page\n•\nNotify authentication result\n•\nRedirect to Payment page\nProcess Cardholder Authentication\nFailed authentication - STOP\nSynchronize \nauthentication data\nSuccessful authentication Verify card \nSynchronize authentication data \n& Request Verify card\nVERIFY API Request\nVerify card information with Issuer\nVERIFY API Response\nFailed Verification – Notify and STOP\nSuccessful Verification – Notify result \nCollect card information: \n•\nFirst 8, Last 4\n•\nPAR\nWeb/App\nCardholders\nMPMS\nMPGS\n3DS Directory \nServers\nIssuer ACS\nSAMPLE FLOW – 3DS AUTHENTICATION & VERFY CARD (2)"
+  },
+  {
+    "page": 39,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "39\nNote\nStatus\nTimeline\nIn-charge\nTask\nNo.\nMerchant\nDevelop MPMS function & API Integration flow\n1.\nMerchant/ Acquirer\nDiscuss about business pricing/ Merchant onboarding \nwith Acquirer\n2\nMerchant/ Acquirer\nSign-up the business contract for transaction processing \nthrough payment gateway\n3\nAcquirer/ MPGS\nCreate new MSO for transit (If needed)\n4\nAcquirer/ MPGS\nOpen MPGS project for new MSO setup\n5\nAcquirer/ MPGS/ Merchant\nSetup merchant profile for transit testing\n6\nAcquirer/ MPGS/ Merchant\nProcess MPGS API integration testing\n7\nAcquirer/ MPGS\nProcess DCF testing (If Acquirer did not support new \nfeatures before)\n8\nAcquirer/ MPGS\nDo Production Migration (for new MSO) or Create \nproduction merchant profile\n9\nAcquirer/ MPGS/ Merchant\nPilot\n10\nOVERVIEW IMPLEMENTATION TASKS"
+  },
+  {
+    "page": 40,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "40\nTRANSIT AUTOMATED FARE COLLECTION (AFC) SYSTEM\n9\n1.\nTransit AFC Concept\n2.\nLayer 1 – Fare Media\n3.\nLayer 2 - Front-end Equipment\n4.\nLayer 3 – Concentrator\n5.\nLayer 4 - Back office\n6.\nLayer 5 - Central Clearing House\n7.\nMPMS vs AFC"
+  },
+  {
+    "page": 41,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "41\nLayer 1 \nFare Media\nLayer 2 \nFront-end Equipment\nLayer 3 \nConcentrator\nLayer 4 \nBack office\nTerminal Management System\nUsage Data Collection System\nFare Configuration \n& Management\nBus validator\nInspector Device\nService desk\nMobile device\nLayer 5 \nCentral Clearing House\nClearing & Settlement\nCommon Reporting\nRevenue Partitioning\nEMV \nContactless card\nQR Scan\nDevice \nPayment\nCash\nContactless Public \nTransportation card\nE-wallet\nBus Management\nSystem\nTransit Back-office\nSystem\n*** Citizenship card is removed from the Layer 1 – because of processing cost. We can use KYC through application as another option \nTRANSIT AUTOMATED FARE COLLECTION (AFC) CONCEPT – 5 LAYERS\nMetro Management\nSystem"
+  },
+  {
+    "page": 42,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "42\nEMV \nContactless card\nQR Scan\nDevice \nPayment\nCash\nContactless Public \nTransportation card\nE-wallet\n• Record Cash volume into system for analysis\n• Digitize the operation with paper ticket and cash  \n• Build up EMV card payment for transit\n• Accept the card payment from all issued bank cards  \n• Build up QR payment \n• Create e-ticket system through QR payment  \n• Accept the advance Device payment \n• Build up open payment \nintegration system with \npopular e-wallet \n• Maintain the existing Fare card (if have)\nLAYER 1 – DEFINE & TARGET"
+  },
+  {
+    "page": 43,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "43\nBus validator\nInspector \nDevice\nService desk\nMobile device\nTerminal \nManagement \nSystem\nUsage Data \nCollection System\nBack -end\nBack -end\nBack -end\nLayer 3 - Concentrator\nLayer 2 - Front-end Equipment\nFront-end\nFront-end\nFront-end\n•\nWorking well for VN transit environments\n•\nSupport GPS and other transit information displaying as Transit Operators require\n•\nSupport all contactless EMV card/ Device payment & Almost main card schemes acceptance.\n•\nArchive card payment security standard for card payment\n•\nSupport QR code payment/ closed loop card payment & other payment method in VN \n•\nBe easy for Transit solution customization/ remotely/ monitoring\n•\nProvide transit applications on device\n•\nProvide transit information to passenger such as historical journey, transit payment,…\n•\nIntegrate with Transit Department for payment solutions such as QR, eWallet.\n•\nIntegrate with Transit Department for e-Ticket solution\n•\nProvide the counter service such as transit information, ticket purchasing, \ndebt recovery\n•\nThe Inspectors can use their device to scan ticket for their operation. \nAll service must be synchronized \nto support Inspector’s activities\nLAYER 2 & 3 – DEFINE & TARGET"
+  },
+  {
+    "page": 44,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "44\nLayer 4 \nTransit back office\nFare Configuration \n& Management\nBus Management\nSystem\nTransit Back-office\nSystem\nMetro Management\nSystem\nLAYER 4 & 5 – DEFINE & TARGET\nUpgrade Transit Management Systems \nfor:\no\nIntegration to Fare system for Fare \nPricing Payment.\no\nDevelop new reports for fare \npayment operation\no\nDigitize the transit operation\nSupport to synchronize all existing data \nwith reporting system.\nTransit Management System\nA centralized fare system operated by the transit \noperators:\no\nIntegrate with transit management system for \ntransit route information\no\nIntegrate with transit management system for \ntransit route information\no\nCalculate the ticket fare\no\nSynchronize the ticket fare to terminal for linking \nticket fare\no\nManage ticket creation/ selling\nFare Configuration & Distribution\nA centralized system operated by the transit operator \nthat is responsible for:\no\nAccount management\no\nTransaction processing\no\nPayment Processing\no\nCustomer portals\no\nFare Calculation\no\nReporting\no\nFront-end equipment\no\nInvoice Integration Module\nTransit Back-Office\nClearing & Settlement\nCommon Reporting\nRevenue Partitioning\n•\nThe central clearing house that provides:\no\nFinancial management and \no\nOther services to the operators such as \n\nClearing and settlement of funds, \n\nCommon reporting and\n\nApportionment of revenue between service operators.\n•\nIn some cases, Layer 4 and 5 functionalities are integrated in one system \ndepending on the relation between the different involved parties or when \nthere is only one operator.\nLayer 5 - Central Clearing House"
+  },
+  {
+    "page": 45,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "45\nMPMS vs AFC\nWebsite\nApplication\nTerminals\nTransaction \nProcessing Module\nRisk Management \nModule\nPayment Processing \nModule\nHistorical Transaction \nModule\nMerchant/Service/ \nTerminal Management\nAccount Management \nModule\nFinancial Processing \nModule\nLoyalty Module\nReporting Module\nWeb Server\nApp Server\nMDM Server\nPartner Integration \nServer\nPartner \nSystems\nTransaction Management Modules\nOperation Management Modules\nAcquirer\nE-Wallet\nLayer 2 - Front-\nend Equipment\nLayer 3 - Concentrator\nMerchant Management Modules\nLayer 4  - Back office\nLayer 5 - Central Clearing House\n•\nThe structure is similar between MPMS and AFC system \nconcepts.\n•\nThe settlement in layer 5 is processed through acquirer \nbanks"
+  },
+  {
+    "page": 46,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "46\nMPMS DEVELOPMENTS FOR TRANSIT OPERATION\n10\n1.\nOverview MPMS System Development\n2.\nFARE Configuration and Management\n3.\nDevice Management\n4.\nTerminal Applications\n5.\nTransit API Developments"
+  },
+  {
+    "page": 47,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "47\nOVERVIEW MPMS SYSTEM DEVELOPMENT\nWebsite\nApplication\nTerminals\nTransaction Processing \nModule\nRisk Management \nModule\nPayment Processing \nModule\nHistorical Transaction \nModule\nMerchant/Service/ Terminal \nManagement\nAccount Management \nModule\nFinancial Processing \nModule\nLoyalty & Promotion \nModule\nReporting Module\nWeb Server\nApp Server\nMDM Server\nPartner Integration \nServer\nTransaction Management Modules\nOperation Management Modules\nAcquirer\nE-Wallet\nMerchant Management Modules\nTransit Management\nSystems\nIntegration for \nTrip/Ticket Fare\nFare Management\nDevice Management \nModule"
+  },
+  {
+    "page": 48,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "48\nFARE CONFIGURATION AND MANAGEMENT\nFare Management\nTransit Management\nSystems\nIntegrate for \nPricing Sync & \nTrip information\nDevice Management \nModule\nIntegrate for \nTransit Payment \nOperation Info\n•\nThere is manual Fare Configuration for \nTransit Fare such as \no\nTrip & Fare\no\nVehicle Information\no\nTerminal Information\no\nStations\no\nFare types (Flat, By Distance, \nBy time,  Multiple trips)\n•\nSupport to integrate with Transit \nManagement System for Trip & Fare\n•\nTransit Payment Model Management\no\nMID\no\nTID\n•\nScheduler for Fare Updating\nFare Configuration\n•\nBus Ticket Payment\no\nAggregation ID\no\nTicket Number\no\nTap In\no\nAuth\no\nTap out (If have)\no\nCapture\no\nPayment Information\no\nStations\no\nPayment Status\n•\nMetro Ticket Payment\no\nAggregation ID\no\nTicket Number\no\nTap In\no\nAuth\no\nTap out \no\nCapture\no\nPayment Information\no\nPayment Status\nTicket Payment Management\n•\nDeny List: Managed by Version\no\nPAN Hash\no\nToken Hash\no\nMasked PAN\no\nPayment Account Reference\n•\nDebt Recovery List: Managed by Version\no\nFailed Authorization\no\nFailed tap-out (uncollected Fare)\n•\nFRR List: Managed by Version\no\nFailed Debt Recovery\n•\nZero Debt Recovery: Managed by Version\no\nSuccessful FRR\n•\nZero Debt Recovery Reversal List: Managed by Version\no\nSuccessful Auth after Successful FRR\n•\nScheduler for List Updating\nFare Payment List Management\nTransaction \nProcessing Module\nIntegrate for \npayment operation"
+  },
+  {
+    "page": 49,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "49\nDEVICE MANAGEMENT\nDevice Management \nModule\nMDM Server\nTerminals\nIntegrate for \nApp Updating/ EMV \nProfile Management/ \nDevice Status\nIntegrate for \nPayment List \nManagement\n•\nTerminal information\no\nTID\no\nLocation & Vehicle Information\n•\nMemory Performance\n•\nHardware Status\n•\nFirmware version\n•\nDevice location\nDevice Status Monitoring\n•\nTerminal information\no\nTID\no\nLocation & Vehicle \nInformation\n•\nConnection Type\n•\nConnection Status\n•\nConnection log\nConnection Monitoring\n•\nTerminal information\no\nTID\no\nLocation & Vehicle \nInformation\n•\nApps Versions\n•\nWorking Status\n•\nApplication Working log\nApplication Monitoring\n•\nTerminal information\n•\nTerminal information\no\nTID\no\nLocation & Vehicle \nInformation\n•\nDeny List Version\nList Updating Monitoring\n•\nTerminal information\no\nTID\no\nLocation & Vehicle \nInformation\n•\nTransit Profile \nEMV Profile Monitoring"
+  },
+  {
+    "page": 50,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "50\nTerminals\nTERMINAL APPS DEVELOPMENT MANAGEMENT\n•\nCollect EMV information \n•\nProcess MC & Visa Contactless Card \nPayment\nInternational Payment Service\n•\nManage Ticket Generation\n•\nTicket Printing format\nTicket Sale Services\n•\nRead QR data\n•\nProcess QR Payment\nQR Payment Service\nMDM Server\n•\nCollect EMV information \n•\nProcess Napas Card Payment\nDomestic Payment Service\n•\nMonitor Device Performance\n•\nUpdate status to Device \nManagement\nDevice Monitoring Service\nDevice Management \nModule\nTransaction \nProcessing Module\nIntegrate for \nApp Updating/ EMV \nProfile Management/ \nDevice Status\nIntegrate for \nPayment List Management\nIntegrate for payment \nprocessing\nPAYMENT \nAPP\nBUS \nTRANSIT \nAPP\n•\nCollect GPS data from \nterminal\nGPS Collection\n•\nTracking stations on \nthe journey\nStation Tracking"
+  },
+  {
+    "page": 51,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "51\nTap-in Updating status Request\nTap-in Updating status Response\nTap-in Status Sync Request\nTap-in Status Sync Response\nFARE Management\nTransaction Management\nTerminal\nMPGS\nDenylist Updating Request\nDenylist Updating Response\nTap-out Updating status Request\nTap-out Updating status Response\nAuthorize API Request with NOMINAL amount\nAuthorize API Response with NOMINAL amount\nTap-out Status Sync Request\nTap-out Status Sync Response\nCapture API Request with Aggerated amount\nCapture API Response with Aggregated amount\nDebt Recovery Create Request\nDebt Recovery Create Response\nAttempt Debt Recovery Create Request\nAttempt Debt Recovery Create Response\nFirst Ride Risk Create Request\nFirst Ride Risk Create Response\nZero Debt Recovery Create Request\nZero Debt Recovery Create Response\nZero Debt Recovery Reversal Request\nZero Debt Recovery Reversal Response\nADDITIONAL API DEVELOPMENT FOR TRANSIT\nAuthorize API Request with Debt amount\nAuthorize API Response with Debt amount\nCapture API Request with FRR amount\nCapture API Response with FRR amount\nVoid API Request with Debt amount\nVoid API Response with Debt amount"
+  },
+  {
+    "page": 52,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "52\nOPEN-LOOP TRANSIT PAYMENT MODEL THROUGH MPGS\n11\n1.\nOpen-Loop Payment for Transit with EMV cards\n2.\nMC Retail like acceptance vs Visa Known Fare Transaction\n3.\nMC – Retail Like Acceptance Model For Bus\n4.\nVISA – Know Fare Transaction (KFT) for Bus\n5.\nMC Pay as You go (PAYG) vs Visa Mobility Transport Transaction (MTT)\n6.\nMC – Pay As You Go (PAYG) for Bus\n7.\nVISA – Mobility Transport Transaction (KFT) for Bus\n8.\nMC – Pay As You Go (PAYG) for Metro\n9.\nVISA – Mobility Transport Transaction (KFT) for Metro"
+  },
+  {
+    "page": 53,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "53\nTransit Back-office\nOr \nMPMS\nAcquirers\nIssuers\nMC System\nMPGS\nNapas Nostro Bank\nIssuers\nPayment Request\nPayment Response\nClearing\nSettlement\nClearing for MC \ntransaction \nClearing for Visa \nSettlement\nAuthorization API \nwith Cryptogram\nAuthorization\nISO 8583\nAuthorization\nISO 8583\nAuthorization\nISO 8583\nNapas Settlement\nNapas Settlement\nAuthorization\nISO 8583\nNOTE: Currently C19 compliance is for MC transactions on MPGS\nTap card for Payment\nOPEN-LOOP PAYMENT FLOW FOR TRANSIT WITH EMV CARDS\nDomestic settlement\nAuthorization API \nwith Cryptogram\nNostro Banks\nfor settlement\nCross-border settlement\nAuthorization\nISO 8583\nCapture API\nDCF file"
+  },
+  {
+    "page": 54,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "54\nMC RETAIL-LIKE ACCEPTANCE MODEL vs VISA KNOW-FARE TRANSACTION\nRETAIL-LIKE \nACCEPTANCE\nReal-time \nAuthorization\nAuthorization \nResult\nKNOWN FARE \nTRANSACTION\nAuthorization \nResult\nCustomer start journey\nSuccessful\nCustomer pay with \nanother method\nFailed\nSuccessful\nDebt \nrecovery\nFailed\nAdd card to deny list\nFirst Ride Risk\n(FRR)\nShare Liability \nLimit\n(SLL)\nDeferred \nAuthorization\nVerify card by CDA/ \nExpiry date/ Deny list\nFailed\nCustomer pay with \nanother method\nAdd card to deny list\nCustomer continues the \njourney\nSuccessful\nCustomer continues the \njourney\nAdd card to \ndeny list\nReal-time Authorization\nDeferred Authorization"
+  },
+  {
+    "page": 55,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "55\nREAL TIME AUTHORIZTION\nEntry\nTravel\nExit\nIssuer\nAuthorization \nRequest\nAuthorization \nRequest\nAuthorization \nResponse\nAuthorization \nResponse\nDEFERRED AUTHORIZATION\nAuthorization \nRequest\nIssuer\nAuthorization \nRequest\n1\n2\n3\n5\n0\nAuthorization \nResponse\nAuthorization \nResponse\n1\n2\n3\n4\nMC RETAIL-LIKE ACCEPTANCE MODEL FOR BUS\nTransaction \nManagement \nModule\nDeferred Authorization\nTransaction \nManagement \nModule\n\nCard expiry date\n\nNot in Deny List\n\nCDA\nAccept\nDecline\nSync transaction \ndata\n4\n6\n•\nBasic entry checks and auth send in \nreal time and wait for response\n•\nDenied entry if authorization failed\n•\nBasic entry checks to \nallow entry\n•\nAuthorization sent \nduring journey\nCapture API is processed after the authorization is successful\nCapture API is processed after the authorization is successful"
+  },
+  {
+    "page": 56,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "56\nEntry\nTravel\nExit\nDEFERRED AUTHORIZATION\nAuthorization \nRequest\nIssuer\nAuthorization \nRequest\n0\nAuthorization \nResponse\nAuthorization \nResponse\n1\n2\n3\n4\nVISA KNOWN-FARE TRANSACTION MODEL FOR BUS\nDeferred Authorization\nTransaction \nManagement \nModule\n\nCard expiry date\n\nNot in Deny List\n\nCDA\nAccept\nDecline\nSync transaction \ndata\n•\nBasic entry checks to \nallow entry\n•\nAuthorization sent \nduring journey\nCapture API is processed after the authorization is successful"
+  },
+  {
+    "page": 57,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "57\nMC PAY AS YOU GO (PAYG) vs VISA MOBILITY TRANSPORT  TRANSACTION (MTT)\nPAY AS YOU GO \n(PAYG)\nAuthorization \nResult\nMOBILITY \nTRANSPORT \nTRANSACTION \n(MTT)\nSuccessful\nDebt \nrecovery\nFailed\nFirst Ride Risk\n(FRR)\nShare Liability \nLimit\n(SLL)\nDeferred Authorization \nwith nominal amount\nVerify card by CDA/ \nExpiry date/ Deny list\nFailed\nCustomer pay with \nanother method\nAdd card to deny list\nCustomer continues \nthe journey and other \ntrips\nSuccessful\nCustomer continues the \njourney\nAdd card to \ndeny list\nAFC aggregate \nother fare \nProcess clearing with \ntotal amount\nAuthorization \nResult\nSuccessful\nDebt \nrecovery\nFailed\nDeferred Verify with \nzero amount\nVerify card by CDA/ \nExpiry date/ Deny list\nFailed\nCustomer pay with \nanother method\nAdd card to deny list\nCustomer continues \nthe journey and other \ntrips\nSuccessful\nCustomer continues the \njourney\nAdd card to \ndeny list\nAFC aggregate \nother fare \nProcess authorization & \nclearing with total amount"
+  },
+  {
+    "page": 58,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "58\n58\nTravel\nExit\n0\nAuth Request\nIssuer\nAuth Request\nAuth  Response\nAuth Response\n1\n2\n3\n4\nRIDE 1\nRIDE 2\nBack office sends acquirer tap details \nto enable initial auth request with \nnominal amount\nMC PAY AS YOU GO (PAYG) MODEL FOR BUS\nTransaction \nManagement \nModule\n\nCard expiry date\n\nNot in Deny List\n\nCDA\nAccept\nDecline\nEntry\nTravel\nExit\nEntry\nDeferred Authorization\nSync transaction \ndata\nAccept\nDecline\nCapture Request\nCapture Response\n8\nTransaction \nManagement \nModule\nDeferred Authorization\n\nCard expiry date\n\nNot in Deny List\n\nCDA\nSync transaction \ndata\n7\nBack office calculates final cost of travel and \nacquirer sends final clearing amount to issuer\n9"
+  },
+  {
+    "page": 59,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "59\n59\nTravel\nExit\n0\nVerify Request\nIssuer\nVerify Request\nVerify  Response\nVerify Response\n1\n2\n3\n4\nRIDE 1\nRIDE 2\nBack office sends acquirer tap details \nto enable initial auth request with \nnominal amount\nVISA MOBILITY TRANSPORT TRANSACTION FOR BUS\nTransaction \nManagement \nModule\n\nCard expiry date\n\nNot in Deny List\n\nCDA\nAccept\nDecline\nEntry\nTravel\nExit\nEntry\nDeferred Authorization\nSync transaction \ndata\nAccept\nDecline\nDeferred Authorization\n\nCard expiry date\n\nNot in Deny List\n\nCDA\nSync transaction \ndata\n7\nBack office calculates final cost of travel and \nacquirer sends final authorize amount to issuer\nAuth Request\nIssuer\nAuth Request\nAuth  Response\nAuth Response\n1\n2\n3\n4\nTransaction \nManagement \nModule\nCapture API is processed after the authorization is successful"
+  },
+  {
+    "page": 60,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "60\nTravel\nExit\n0\nAuth Request\nIssuer\nAuth Request\nAuth  Response\nAuth Response\n1\n2\n3\n4\nRIDE 1\nRIDE 2\nBack office sends acquirer tap details to enable initial auth \nrequest with nominal amount\nMC PAY AS YOU GO (PAYG) MODEL FOR METRO\nTransaction \nManagement \nModule\n\nCard expiry date\n\nNot in Deny List\n\nCDA\nAccept\nDecline\nEntry\nTravel\nExit\nEntry\nDeferred Authorization\nSync transaction \ndata\nAccept\nDecline\nCapture Request\nCapture Response\n8\nTransaction \nManagement \nModule\n\nCard expiry date\n\nNot in Deny List\n\nCDA\nSync transaction \ndata\n5\nBack office calculates final cost of travel and acquirer \nsends final clearing amount to issuer\n7\nAccept\nDecline\n\nCard expiry date\n\nNot in Deny List\n\nCDA\nTransaction \nManagement Module\nSync transaction \ndata\n6\n9"
+  },
+  {
+    "page": 61,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "61\nTravel\nExit\n0\nVerify Request\nIssuer\nVerify Request\nVerify  Response\nVerify Response\n1\n2\n3\n4\nRIDE 1\nRIDE 2\nBack office sends acquirer tap details to enable initial auth \nrequest with nominal amount\nTransaction \nManagement \nModule\n\nCard expiry date\n\nNot in Deny List\n\nCDA\nAccept\nDecline\nEntry\nTravel\nExit\nEntry\nDeferred Authorization\nSync transaction \ndata\nAccept\nDecline\n\nCard expiry date\n\nNot in Deny List\n\nCDA\nSync transaction \ndata\n5\nBack office calculates final cost of travel and acquirer \nsends final authorize amount to issuer\n7\nAccept\nDecline\n\nCard expiry date\n\nNot in Deny List\n\nCDA\nTransaction \nManagement Module\nSync transaction \ndata\n6\n11\nVISA MOBILITY TRANSPORT TRANSACTION FOR METRO\nAuth Request\nIssuer\nAuth Request\nAuth  Response\nAuth Response\n8\n9\nTransaction \nManagement \nModule\nCapture API is processed after the authorization is successful\n10"
+  },
+  {
+    "page": 62,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "62\nDEBT RECOVERY AND FIRST RIDE RISK OR SHARE LIABILITY LIMIT\n12\n1.\nOverview MPMS System Development\n2.\nDebt Recovery Channels\n3.\nFirst Ride Risk & Share Liability Limit"
+  },
+  {
+    "page": 63,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "63\nOVERVIEW DEBT RECOVERY & FRR OR SLL\nFailed \nAuthorization\nAdd card to \nDeny List\nFailed \nAuthorization\nDebt Recovery \nProcess\nRemove card from Deny \nlist\nSuccessful\nFirst Ride Risk \nFailed\nCustomer can use card \nfor payment\nAdd card to \nDeny List\nDebt Recovery \nProcess\nRemove card from Deny \nlist\nSuccessful\nShare Liability Limit\nFailed\nCustomer can use card \nfor payment\n•\nRetail- Like Acceptance – Deferred Authorization\n•\nPay As you Go (PAYG)\n•\nKnown Fare Transaction (KFT)\n•\nMobility Transport Transaction (MTT)"
+  },
+  {
+    "page": 64,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "64\nMARCH 27, 2024\nCardholder-initiated\nAcquirer\n3. Debt Recovery Authorization (CNP)\nAUTHORIZE API WITH \nDEBT AMOUNT\nIssuer\nMerchant-initiated\nTICKET\nTRANSIT\nAPP\nPAY\nPAY\n1. Debt Recovery Authorization (CP)\n2. Debt Recovery Authorization (CNP)\n1\n2\nAttended \nterminal\nUnattended \nterminal\nTransit \napp/portal\nSystem scheduled\nOR\nNewly initiated authorization messages that occur to \nrecover a transit debt owed by the passenger or remove \npassenger from deny list in order to travel. \nMay occur under the following circumstances:  \nAutomatically, after set periods of time–possibly daily \nto obtain authorization for the amount owed by the \npassenger\nAutomatically after a tap from a card that is on the \nDeny List –usually at an attended or unattended \nterminal\nAt a passenger’s request without a card being tapped –\nsuch as through a call center or web page/mobile app\nDebt collection method\nDEBT COLLECTION CHANNELS\nFare Management\nFare Management"
+  },
+  {
+    "page": 65,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "65\nFIRST RIDE RISK (FRR) OR SHARE LIABILITY LIMIT (SLL)\n• Applicable to transit debt that is not recoverable via Debt Recovery process\n• Provides shared liabilities between transit merchants and card issuers with limited protection to transit \nmerchants for the first non-approved contactless transit transaction based on aggregation models. \n• Applicable to domestic and possibly extended to neighboring countries based on coverage agreements.\n• Ensures a consistent global approach in managing First Ride Risk that can be configured at the country \nlevel.\nCAPTURE API\nIssuer\nMerchant-initiated\nSystem scheduled\nFare Management"
+  },
+  {
+    "page": 66,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "66\nMASTERCARD BUS TRANSIT TRANSACTION FLOW FOR BUS \nTHROUGH MPGS\n13\n1.\nTransit implementation scope\n2.\nRetail Like Acceptance Model – Real time authorization\n3.\nRetail Like Acceptance Model- Deferred authorization\n4.\nPay As You Go (PAYG) \n5.\nMerchant Initiated Debt Recovery\n6.\nFirst Ride Risk\n7.\nZero Debt Recovery"
+  },
+  {
+    "page": 67,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "67\nRETAIL LIKE \nACCEPTANCE\nREAL - TIME\nRETAIL LIKE \nACCEPTANCE\nDEFERRED\nPAY AS YOU GO\n\n\nNOTE: Transit model will be implemented according the readiness of AFC and MPGS system\n\nDEBT RECOVERY\nAUTO\nDEBT RECOVERY\nCARDHOLDERS\nFIRST RIDE RISK\nLEVEL 2 & 3\nCERTIFICATION\n\n\n\n\n\n\n\n\n\nTRANSIT IMPLEMENTATION SCOPE"
+  },
+  {
+    "page": 68,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "68\nRETAIL LIKE ACCEPTANCE WITH \nREAL TIME AUTHORIZATION\nAuthorize with \nACTUAL amount\nCapture with \nACTUAL amount"
+  },
+  {
+    "page": 69,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "69\nCardholder\nTerminal\nMPGS\nTap card\nCDA check\nDenylist check\nExpiry date check\nFARE Management\nPayment Module\nAFC\nTap-in Updating status Request\nFAILED VALIDATION \nAT TERMINAL\nVerify Transit \nmodel\nRETAIL-LIKE ACCEPTANCE – REAL TIME AUTHORIZATION (1)\nTap-in Status Sync Request\nAdd to Denylist at Tap-\nin Terminal\n•\nDisplay Invalid Card\n•\nDo not open gate.\nTap-in Updating status Request\nTap-in Updating status Response\n•\nUpdate new denylist version\n•\nUpdate Tap-in status\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nDeny list updating & Tap-in \nstatus is sync to AFC\nVerify Tap-in \nstatus\nTap-in Status Sync Response"
+  },
+  {
+    "page": 70,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "70\n70\nCardholder\nTerminal\nMPGS\nTap-in Updating status Response\nAPI Request\nAPI Response\nAuthorize API with \nACTUAL amount\nDECLINED \nAUTHORIZATION\nFARE Management\nPayment Module\nAFC\nDisplay the Failed \nTransaction Result\nAdd to Denylist\nTap-in Status Sync Request\nUpdate new \ndenylist version\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nRETAIL-LIKE ACCEPTANCE – REAL TIME AUTHORIZATION (2)\nTap-in Status Sync Response"
+  },
+  {
+    "page": 71,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "71\nCardholder\nTerminal\nMPGS\nSUCCESFUL \nAUTHORIZATION\nTap-in Updating status Response\nDisplay Successful \nTransaction Result\nFARE Management\nPayment Module\nAFC\nRETAIL-LIKE ACCEPTANCE – REAL TIME AUTHORIZATION (3)\nAPI Request\nAPI Response\nAPI Response\nAuthorize API with \nACTUAL amount\nAPI Request\nCapture API with \nACTUAL amount\nTap-in Status Sync Request\nUpdate the \ntransaction\nTap-in Status Sync Response"
+  },
+  {
+    "page": 72,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "72\nUnrecoverable\nCapture card\n04\nInvalid card number\n14\nLost card\n41\nStolen card\n43\nRestricted card\n62\nSecurity violation\n63\nNot Claimable\nExpired card\n54\n• Transit Operator (AFC) can consider to add cards with Unrecoverable & Not \nClaimable Response codes to blacklist to not sending Authorization.\n• No authorization sending for blacklist card will help to reduce the cost of \nfailed authorization\n• If card numbers are added to blacklist, cardholder should contact Issuer for \ncontacting Transit Operator to whitelist/ remove the card from blacklist.\n• AFC must have the team to support whitelisting card as Issuer request.\nAUTHORIZE API Parameters  for terminal:\n• transaction.transit.knownFare.type =FARE_REAL_TIME_AUTHORIZATION\n• transaction.transit.knownFare.transportationMode = URBAN_BUS\n• posTerminal.attended = UNATTENDED\n• posTerminal.location = MERCHANT_TERMINAL_ON_PREMISES\n• posTerminal.cardholerActivated = NOT_CARDHOLDER_ACTIVATED\n• posTerminal.panEntryMode = CONTACTLESS\n• posTerminal.inputCapability = CONTACTLESS_CHIP\n• posTerminal.pinEntryCapability = PIN_NOT_SUPPORTED\n• posTerminal.cardPresenceCapability = CARD_PRESENT\nAUTHORIZE API Parameters :\n• referenceOrderId is required\nRETAIL-LIKE ACCEPTANCE – REAL TIME AUTHORIZATION - HIGHLIGHTING"
+  },
+  {
+    "page": 73,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "73\nRETAIL LIKE ACCEPTANCE WITH DEFERRED \nAUTHORIZATION\nAuthorize with \nACTUAL amount\nCapture with ACTUAL\namount\nDeferred \nAuthorization"
+  },
+  {
+    "page": 74,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "74\nCardholder\nTerminal\nMPGS\nTap card\nCDA check\nDenylist check\nExpiry date check\nFARE Management\nPayment Module\nAFC\nTap-in Updating status Request\nDisplay Valid\nCard\nVerify Transit \nmodel\nFAILED VALIDATION \nAT TERMINAL\nRETAIL-LIKE ACCEPTANCE – DEFERRED AUTHORIZATION (1)\nTap-in Status Sync Request\nAdd to Denylist at Tap-\nin Terminal\n•\nDisplay Invalid Card\n•\nDo not open gate.\nTap-in Updating status Request\nTap-in Updating status Response\n•\nUpdate new denylist version\n•\nUpdate Tap-in status\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nDeny list updating & Tap-in \nstatus is sync to AFC\nVerify Tap-in \nstatus\nTap-in Status Sync Response"
+  },
+  {
+    "page": 75,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "75\n75\nCardholder\nTerminal\nMPGS\nTap-in Updating status Response\n\nRecord Transaction data for AFC \noperation\n\nAdd to Debt Recovery list\n\nUpdate new denylist version\nAPI Request\nAPI Response\nAuthorize API with \nACTUAL amount\nDECLINED \nAUTHORIZATION\nFARE Management\nPayment Module\nAFC\nAdd to Denylist\nRequest to update Denylist\nResponse with \nDenylist updating result\nUpdate Denylist to \nother terminals\nUpdate transaction \nresult\nRETAIL-LIKE ACCEPTANCE – DEFERRED AUTHORIZATION (2)\nTap-in Status Sync Request\nTap-in Status Sync Response"
+  },
+  {
+    "page": 76,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "76\nCardholder\nTerminal\nMPGS\nAPI Request\nAPI Response\nAPI Response\nAuthorize API with \nACTUAL amount\nAPI Request\nCapture API with \nACTUAL amount\nSUCCESFUL \nAUTHORIZATION\nTap-in Updating status Response\nUpdate transaction \nresult\nFARE Management\nPayment Module\nAFC\nRecord Transaction data \nfor AFC operation\nFAILED AUTHORIZATION WILL BE PROCESSED WITH DEBT RECOVERY AND FIRST RIDE RISK (FRR)\nRETAIL-LIKE ACCEPTANCE – DEFERRED AUTHORIZATION (3)\nTap-in Status Sync Request\nTap-in Status Sync Response"
+  },
+  {
+    "page": 77,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "77\n• Deferred Authorization (Offline Authentication method in EMV) will support to increase the passenger experience.\n• Card must support offline CAM combined data authentication (CDA) method.\n• Checking against local Deny List and Card Expiration Date.\n• Deferred authorization is sent online after the passenger enters the transit system or connection availability.\n• The debt recovery and FRR are required for supporting deferred authorization. \nAUTHORIZE API Parameters for terminal:\n• transaction.transit.knownFare.type =FARE_DEFERRED_AUTHORIZATION\n• transaction.transit.knownFare.transportationMode = URBAN_BUS\n• posTerminal.attended = UNATTENDED\n• posTerminal.location = MERCHANT_TERMINAL_ON_PREMISES\n• posTerminal.cardholerActivated = NOT_CARDHOLDER_ACTIVATED\n• posTerminal.panEntryMode = CONTACTLESS\n• posTerminal.inputCapability = CONTACTLESS_CHIP\n• posTerminal.pinEntryCapability = PIN_NOT_SUPPORTED\n• posTerminal.cardPresenceCapability = CARD_PRESENT\nAUTHORIZE API Parameters :\n• referenceOrderId is required\n• transaction.resubmission = true\nRETAIL-LIKE ACCEPTANCE – DEFERRED AUTHORIZATION - HIGHLIGHTING"
+  },
+  {
+    "page": 78,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "78\nPAY AS YOU (PAYG)\nDeferred \nAuthorization\nAuthorize with \nNOMINAL amount\nCapture with \nAGGREGATED amount\nDEFERRED & \nAGGREGATE"
+  },
+  {
+    "page": 79,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "79\nCardholder\nTerminal\nMPGS\nTap card for Journey 1\n\nCDA check\n\nDenylist check\n\nExpiry date check\nFARE Management\nPayment Module\nAFC\nTap-in Updating status Request\nDisplay Valid\nCard\nVerify Transit model\nVerify Aggregation Info.\nFAILED VALIDATION \nAT TERMINAL\nPAY AS YOU GO (PAYG) (1)\nTap-in Status Sync Request\nAdd to Denylist at Tap-\nin Terminal\n•\nDisplay Invalid Card\n•\nDo not open gate.\nTap-in Updating status Request\nTap-in Updating status Response\n•\nUpdate new denylist version\n•\nUpdate Tap-in status\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nDeny list updating & Tap-in \nstatus is sync to AFC\nVerify Tap-in \nstatus\nTap-in Status Sync Response"
+  },
+  {
+    "page": 80,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "80\n80\nCardholder\nTerminal\nMPGS\nTap-in Updating status Response\nAPI Request\nAPI Response\nAuthorize API with \nNOMINAL amount\nDECLINED \nAUTHORIZATION\nFARE Management\nPayment Module\nAFC\nPAY AS YOU GO (PAYG) (2)\nTap-in Status Sync Request\nTap-in Status Sync Response\n\nNo Aggregation cycle for card\n\nCreate new Aggregation ID\n\nUpdate Tap in status\n\nAdd to Debt Recovery list\n\nUpdate new denylist version\nAdd to Denylist at Tap-\nin Terminal\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nAPI Response\nAuthorize API with \nNOMINAL amount\nAPI Request\nTap-in Updating status Response\n\nFor acknowledgement \n\nNo Display\nSUCCESFUL \nAUTHORIZATION\nTemporary \nAggregation info \nstoring\nNo Aggregation"
+  },
+  {
+    "page": 81,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "81\nCardholder\nTerminal\nMPGS\nSUCCESFUL \nAUTHORIZATION\nFARE Management\nPayment Module\nAFC\nPAY AS YOU GO (PAYG) (3)\nTap-in Status Sync Request\nTap-in Status Sync Response\n\nNo Aggregation cycle for card\n\nCreate new Aggregation ID\n\nUpdate Tap in status\n\nCDA check\n\nDenylist check\n\nExpiry date check\nTap card for Journey 2\n--------------------------------------------------------- JOURNEY 1 ENDING ---------------------------------------------------------\nFAILED VALIDATION \nAT TERMINAL\nTap-in Status Sync Request\nAdd to Denylist at Tap-\nin Terminal\n•\nDisplay Invalid Card\n•\nDo not open gate.\nTap-in Updating status Request\nTap-in Updating status Response\n•\nUpdate new denylist version\n•\nUpdate Tap-in status\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nDeny list updating & Tap-in \nstatus is sync to AFC\nVerify Tap-in \nstatus\nTap-in Status Sync Response"
+  },
+  {
+    "page": 82,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "82\nCardholder\nTerminal\nMPGS\nFARE Management\nPayment Module\nAFC\nDisplay Valid\nCard\nPAY AS YOU GO (PAYG) (4)\nVerify Transit model\nVerify Aggregation Info.\nHave Aggregation\nTap-in Updating status Request\nTap-in Updating status Response\nTap-in Status Sync Request\nTap-in Status Sync Response\n\nDo Aggregation\n\nUpdate Tap in status\nAggregation collect request\nAggregation collect response\nCapture API with \nAGGREGATED amount\nAPI Request\nAPI Response\nAGGREGATION \nPAYMENT\nCOLLECTION\n\nUpdate aggregated result\n\nClose the aggregation cycle\nRemove Aggregation info\nFAILED AUTHORIZATION WILL BE PROCESSED WITH DEBT RECOVERY AND FIRST RIDE RISK (FRR)\nIf Auth with nominal amount is \nsuccessful & the aggregated fare \namount hit to the aggregation limit"
+  },
+  {
+    "page": 83,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "83\n• Deferred Authorization (Offline Authentication method in EMV) will support to \nincrease the passenger experience.\n• Card must support offline CAM combined data authentication (CDA) method.\n• Checking against local Deny List and Card Expiration Date.\n• EMV Tag 9F02 should contain zero for Pay As You Go aggregation model\n• Contains a nominal amount determined by market\n• Aggregation limit is up to 14 days & limit 1 million VND.\n• The debt recovery and FRR are required for supporting deferred authorization. \n• FRR limit for Vietnam market is 50,000 VND\n•\nFor the transit Merchant to receive chargeback protection, all the following \nmust occur:\nThe Merchant must send a properly identified authorization Request/0100 \nmessage \nThe Issuer must approve the transaction \nThe combined amount of the taps must be equal to or less than the \napplicable CVM limit – Contactless transit aggregated\nThe maximum period from the first tap until the first presentment/1240 \nmessage is generated must be 14 calendar days or less\nAUTHORIZE API Parameters for terminal:\n• posTerminal.attended = UNATTENDED\n• posTerminal.location = MERCHANT_TERMINAL_ON_PREMISES\n• posTerminal.cardholerActivated = NOT_CARDHOLDER_ACTIVATED\n• posTerminal.panEntryMode = CONTACTLESS\n• posTerminal.inputCapability = CONTACTLESS_CHIP\n• posTerminal.pinEntryCapability = PIN_NOT_SUPPORTED\n• posTerminal.cardPresenceCapability = CARD_PRESENT\nAUTHORIZE API Parameters for FIRST TAP:\n• order.id\n• order.amount - The nominal amount agreed with acquirer\n• order.currency\n• transaction.id - Unique value\n• sourceOfFunds.provided.card.emvRequest = with valid EMV tag data\n• transaction.transit.aggregatedFare.type = FARE\n• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd\n• transaction.transit.aggregatedFare.transportationMode = URBAN_BUS\n• referenceOrderId is required\n• transaction.resubmission = true\nCAPTURE API Parameters for END OF TRAVEL:\n• order.id - Of the successful Authorize\n• transaction.id - Unique value\n• transaction.amount - The total aggregated fare\n• transaction.currency - Same as the successful Authorize\nPAY AS YOU GO (PAYG) - HIGHLIGHTING"
+  },
+  {
+    "page": 84,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "84\nMERCHANT INITIATED DEBT RECOVERY – AUTO\nDebt Recovery\nAFC"
+  },
+  {
+    "page": 85,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "85\nCardholder\nTerminal\nMPGS\nDebt Recovery Create request\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBTED  amount\nTemporarily Recoverable & \nRecoverable Response code –\nKeep sending 45 days (9 \nattempts)\nFRR will be applied for:\nFailed Debt Recover\nUnrecovered Response  \ncode with First-use card\nFAILED \nDEBT RECOVERY\nFARE Management\nPayment Module\nAFC\nDebt Recovery List\nDebt Recovery Create Response\nAttempt Debt Recovery Create \nRequest\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBTED  amount\nAttempt Debt Recovery Create\nResponse\nMERCHANT INITIATED DEBT RECOVERY – AUTO (1)"
+  },
+  {
+    "page": 86,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "Cardholder\nTerminal\nMPGS\nAPI Request\nAPI Response\nCapture API with  the \nDEBTED  amount\nRemove card from Debt \nRecovery list\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBTED  amount\nFARE Management\nPayment Module\nAFC\nSUCCESSFUL \nDEBT RECOVERY\nDebt Recovery Response\nRemove card from Denylist\nCreate new Denylist version\nUpdate Denylist to \nother terminals\nFAILED DEBT RECOVERY WILL BE PROCESSED FIRST RIDE RISK (FRR) ACCORDING TO RESPONSE CODE CLASSIFICATION\nMERCHANT INITIATED DEBT RECOVERY – AUTO (2)\nDenylist Updating Request\nDenylist Updating Response\nNotify any failed \nDenylist Updating"
+  },
+  {
+    "page": 87,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "87\nRecoverable\nInsufficient funds/Over credit limit\n51\nInvalid PIN\n55\nExceeds withdrawal limit\n61\nExceeds withdrawal count limit\n65\nPIN not changed\n71\nAllowable number of PIN tries exceeded\n75\nInvalid/nonexistent “To Account” specified\n76\nInvalid/nonexistent “From Account” specified\n77\nInvalid/Nonexistent account specified\n78\nProcedure:\nUtilize debt recovery procedure to send Authorization Request/0100 \nmessage to attempt debt recovery from issuer or cardholder\nUnrecoverable\nInvalid merchant\n03\nCapture card\n04\nInvalid transaction\n12\nInvalid amount\n13\nInvalid card number\n14\nLost card\n41\nStolen card\n43\nTransaction not permitted to acquirer/terminal\n58\nRestricted card\n62\nSecurity violation\n63\nCryptographic failure\n88\nProcedure:\nUtilize FRR Claim procedure by submitting a First \nPresentment/1240 clearing message without a valid \nauthorization approval\nAFC system should base on the response code to process debt recover properly\nMERCHANT INITIATED DEBT RECOVERY – HIGHLIGHTING (1)"
+  },
+  {
+    "page": 88,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "88\nNot Claimable\nInvalid issuer\n15\nFormat error\n30\nExpired card\n54\nTransaction not permitted to issuer/cardholder\n57\nUnable to route transaction\n92\nDuplicate transmission detected\n94\nSystem error\n96\nProcedure:\nNone – Transit merchant liable\nTemporarily Recoverable\nRefer to card issuer\n01\nDo not honor\n05\nContact card issuer\n70\nPIN Validation not possible\n86\nPurchase Amount Only. No Cash Back Allowed\n87\nAuthorization system or issuer system inoperative\n91\nProcedure:\nMake at least nine attempts at debt recovery from cardholder within 45 \ncalendar days. When all debt recovery attempts are exhausted, debt \nbecomes unrecoverable, and a First Presentment/1240 clearing \nmessage without a valid authorization approval may be submitted. \nMERCHANT INITIATED DEBT RECOVERY – HIGHLIGHTING (2)"
+  },
+  {
+    "page": 89,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "89\nAUTHORIZE API Parameters for MIDR:\n• order.id\n• order.amount - The debt recovery amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• transaction.transit.knownfare.type =DEBT_RECOVERY_MERCHANT_INITIATED\n• transaction.transit.knownfare.transportationMode = URBAN_BUS\n• referenceOrderId is required\n• transaction.resubmission = true\n• Sourceoffunds.type = CARD\nCAPTURE API Parameters for MIDR:\n• order.id - Of the successful Authorize\n• transaction.amount - The total aggregated fare\n• transaction.currency - Same as the successful Authorize\nRetail Like Acceptance – Deferred Authorization WITH referenceOrderId\nMERCHANT INITIATED DEBT RECOVERY – HIGHLIGHTING (3)\nCAPTURE API Parameters for MIDR:\n• order.id - Of the successful Authorize\n• transaction.amount - Same as successful Authorize\n• transaction.currency - Same as successful Authorize\nPAYG – Debt Recovery WITH referenceOrderId\nAUTHORIZE API Parameters for MIDR:\n• order.id\n• order.amount - The debt recovery amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• Sourceoffunds.type = CARD\n• transaction.transit.aggregatedFare.type = DEBT_RECOVERY_MERCHANT_INITIATED\n• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd\n• transaction.transit.aggregatedFare.transportationMode = URBAN_BUS\n• referenceOrderId is required\n• transaction.resubmission = true"
+  },
+  {
+    "page": 90,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "90\nFIRST RIDE RISK\nFIRST RIDE RISK\nAFC"
+  },
+  {
+    "page": 91,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "91\nCardholder\nTerminal\nMPGS\nFirst Ride Risk Create Request\nAPI Request\nAPI Response\nCAPTURE API with  the \nFRR  amount\n\nDo not remove card from \nDenylist\n\nUpdate Collected FRR list\nFARE Management\nPayment Module\nAFC\nFirst Ride Risk List\nFirst Ride Risk Create Response\nFIRST RIDE RISK"
+  },
+  {
+    "page": 92,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "92\n• The authorization declined with response code classified “Unrecoverable” or “Temporarily Recoverable” can be processed with FRR mechanism.\n• As the debt amount is recovered by FRR, the card is not removed from denylist.\n• To remove card from deny list, non-zero debt recovery must be processed to verify the card status.\n• As card is removed from deny with non-zero debt recovery mechanism, the FRR can be applied for this card again.\n• FRR is currently applied to domestic card.\nFRR for Retail Like Acceptance – Deferred Authorization with ReferenceOrderID\nCAPTURE API Parameters for FRR:\n• order.id\n• order.amount - The FRR amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• Sourceoffunds.type = CARD\n• transaction.transit.knownfare.type = FIRST_RIDE_RISK\n• transaction.transit.aggregatedFare.transportationMode = URBAN_BUS\n• referenceOrderId is required\n• transaction.resubmission = true\n• authorizationResponse.date = date of failed authorization\n• authorizationResponse.financialnetwork = from failed original authorization\n• authorizationResponse.transactionIdentifier = from failed original  authorization\nCAPTURE API Parameters for FRR:\n• order.id\n• order.amount - The FRR amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• Sourceoffunds.type = CARD\n• transaction.transit.aggregatedFare.type = FIRST_RIDE_RISK\n• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd\n• transaction.transit.aggregatedFare.transportationMode = URBAN_BUS\n• referenceOrderId is required\n• transaction.resubmission = true\n• authorizationResponse.date = date of failed authorization\n• authorizationResponse.financialnetwork = from failed authorization\n• authorizationResponse.transactionIdentifier = from failed authorization\nFRR for PAYG with referenceOrderID\nFIRST RIDE RISK HIGHLIGHTING"
+  },
+  {
+    "page": 93,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "93\nZERO DEBT RECOVERY THROUGH ACQ CALL CENTER\nZERO DEBT \nRECOVERY\nAFC"
+  },
+  {
+    "page": 94,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "94\nCardholder\nAcquirer\nMPGS\nContact to remove card \nfrom Deny list\nInstruct customer \nabout zero debt \nrecovery procedure\nFARE Management\nPayment Module\nAFC\nZero debt recovery Create\nRequest\nVerify the request\n•\nRetrieve information from \nthe zero-debt recovery list\n•\nInitiate Zero debt recovery \namount through portal\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBTED  amount\nFAILED \nNON-ZERO \nDEBT RECOVERY\nZero debt recovery Response\nDisplay FAILED \nTRANSACTION STATUS\nInform customer about \nzero debt recovery status\nDo not remove \ncard from Deny list\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (1)"
+  },
+  {
+    "page": 95,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "95\nCardholder\nMPGS\nFARE Management\nPayment Module\nAFC\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBT  amount\nSUCCESSFUL \nNON-ZERO \nDEBT RECOVERY\nWITH \nSUCCESSFUL \nREVERSAL\nZero debt recovery Create\nResponse\nDisplay SUCESSFUL\nVERIFICATION STATUS\nDisplay the authorization \nwith debt amount\nAPI Request\nAPI Response\nVOID API with  the \nDEBT  amount\nAcquirer\nAuto-Initiated the Reversal \nfor Successful Debt recovery\nUpdate new \ndenylist version\nInform customer when \ncustomer can start use card \nto pay their trip\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (2)"
+  },
+  {
+    "page": 96,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "96\nCardholder\nMPGS\nFARE Management\nPayment Module\nAFC\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBT  amount\nSUCCESSFUL \nNON-ZERO \nDEBT RECOVERY\nWITH \nFAILED \nREVERSAL\nZero debt recovery Create\nResponse\nDisplay SUCESSFUL\nVERIFICATION STATUS\nDisplay the authorization \nwith debt amount\nAPI Request\nAPI Response\nVOID API with  the \nDEBT  amount\nAcquirer\nAuto-Initiated the Reversal \nfor Successful Debt recovery\n\nUpdate new denylist version\n\nUpdate Zero Debt recovery \nreversal list\nInform customer \n•\nwhen customer can start use \ncard to pay their trip\n•\nReverse the fund asap.\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (3)"
+  },
+  {
+    "page": 97,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "97\nCardholder\nMPGS\nFARE Management\nPayment Module\nAFC\nSUCCESSFUL \nNON-ZERO \nDEBT RECOVERY\nWITH \nFAILED \nREVERSAL\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nZero Debt Recovery  Reversal\nResponse\nAttempt to send the \nreversal from the list \nuntil got successful\nAPI Request\nAPI Response\nVOID API with  the \nDEBT  amount\nZero Debt Recovery Reversal \nRequest\nVerify card is in \ndeny list or not\nNo update the \nDeny list\nUpdate new \ndenylist version\nAcquirer\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (4)"
+  },
+  {
+    "page": 98,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "98\nZERO Debt Recovery for Retail Like Acceptance – Deferred Authorization\nAUTHORIZE API Parameters for MIDR:\n• order.id\n• order.amount - The debt recovery amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• transaction.transit.knownfare.type =DEBT_RECOVERY_MERCHANT_INITIATED\n• transaction.transit.knownfare.transportationMode = URBAN_BUS\n• referenceOrderId is required\n• transaction.resubmission = true\n• Sourceoffunds.type = CARD\nVOID API Parameters for MIDR:\n• transaction.targetTransactionId - The identifier for the transaction you wish to void (That is the \n{transactionId} URL field for REST and the transaction.id field for NVP)\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER HIGLIGHTING\nPAYG – Debt Recovery WITH referenceOrderId\nAUTHORIZE API Parameters for MIDR:\n• order.id\n• order.amount - The debt recovery amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• Sourceoffunds.type = CARD\n• transaction.transit.aggregatedFare.type = DEBT_RECOVERY_MERCHANT_INITIATED\n• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd\n• transaction.transit.aggregatedFare.transportationMode = URBAN_BUS\n• referenceOrderId is required\n• transaction.resubmission = true\nVOID API Parameters for MIDR:\n• transaction.targetTransactionId - The identifier for the transaction you wish to void (That is the \n{transactionId} URL field for REST and the transaction.id field for NVP)"
+  },
+  {
+    "page": 99,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "99\nVISA BUS TRANSIT TRANSACTION FLOW FOR BUS \nTHROUGH MPGS\n14\n1.\nTransit implementation scope\n2.\nRetail Like Acceptance Model – Real time authorization\n3.\nRetail Like Acceptance Model- Deferred authorization\n4.\nPay As You Go (PAYG) \n5.\nMerchant Initiated Debt Recovery\n6.\nFirst Ride Risk\n7.\nZero Debt Recovery"
+  },
+  {
+    "page": 100,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "100\nKNOWN FARE \nTRANSACTION (KFT) \nREAL-TIME \nAUTHORIZATION\nMOBBILITY & TRANSPORT \nTRANSACTION (MTT) \nFRAMEWORK\n\n\nNOTE: Transit model will be implemented according the readiness of AFC and MPGS system\n\nDEBT RECOVERY\nAUTO\nDEBT RECOVERY\nCARDHOLDERS\nFIRST RIDE RISK\nLEVE 2 & 3\nCERTIFICATION\n\n\n\n\n\nKNOWN FARE \nTRANSACTION (KFT) \nDEFERRED\nAUTHORIZATION\n\n\n\n\nTRANSIT IMPLEMENTATION SCOPE"
+  },
+  {
+    "page": 101,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "101\nKNOWN FARE TRANSACTION\nWITH \nREAL TIME AUTHORIZATION\nAuthorize with \nACTUAL amount\nCapture with \nACTUAL amount"
+  },
+  {
+    "page": 102,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "102\nCardholder\nTerminal\nMPGS\nTap card\nODA check\nDenylist check\nExpiry date check\nFARE Management\nPayment Module\nAFC\nTap-in Updating status Request\nFAILED VALIDATION \nAT TERMINAL\nVerify Transit \nmodel\nKNOWN FARE TRANSACTION– REAL TIME AUTHORIZATION (1)\nTap-in Status Sync Request\nAdd to Denylist at Tap-\nin Terminal\n•\nDisplay Invalid Card\n•\nDo not open gate.\nTap-in Updating status Request\nTap-in Updating status Response\n•\nUpdate new denylist version\n•\nUpdate Tap-in status\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nDeny list updating & Tap-in \nstatus is sync to AFC\nVerify Tap-in \nstatus\nTap-in Status Sync Response"
+  },
+  {
+    "page": 103,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "103\n103\nCardholder\nTerminal\nMPGS\nTap-in Updating status Response\nAPI Request\nAPI Response\nAuthorize API with \nACTUAL amount\nDECLINED \nAUTHORIZATION\nFARE Management\nPayment Module\nAFC\nDisplay the Failed \nTransaction Result\nAdd to Denylist\nTap-in Status Sync Request\nUpdate new \ndenylist version\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nTap-in Status Sync Response\nKNOWN FARE TRANSACTION– REAL TIME AUTHORIZATION (1)"
+  },
+  {
+    "page": 104,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "104\nCardholder\nTerminal\nMPGS\nSUCCESFUL \nAUTHORIZATION\nTap-in Updating status Response\nDisplay Successful \nTransaction Result\nFARE Management\nPayment Module\nAFC\nAPI Request\nAPI Response\nAPI Response\nAuthorize API with \nACTUAL amount\nAPI Request\nCapture API with \nACTUAL amount\nTap-in Status Sync Request\nUpdate the \ntransaction\nTap-in Status Sync Response\nKNOWN FARE TRANSACTION– REAL TIME AUTHORIZATION (1)"
+  },
+  {
+    "page": 105,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "105\n105\nKNOWN FARE TRANSACTION WITH REAL-TIME AUTHORIZATION HILIGHTING\n• Terminal readers will send the authorization as real-time.\n• The amount of the fare charged is always known before the card is tapped.\n• No authorization sending for blacklist card will help to reduce the cost of failed \nauthorization\n• Transaction amounts are likely to be restricted to the market specific contactless \nCardholder Verification Limit (CVL), since the reader has no card contact chip reader \nor magnetic-stripe reader\n• If card numbers are added to blacklist, cardholder should contact Issuer for \ncontacting Transit Operator to whitelist/ remove the card from blacklist.\n• AFC must have the team to support removing the card in the deny list as Issuer \nrequest.\n• There is no special shared liability model available like there is with the MTT framework. All \ntransactions must be Authorized and approved before they may be submitted to Clearing\n• Terminal readers must successfully perform ODA on accepted cards to remove risk of counterfeit \ncard use.\n• Terminal readers must check the expiration date of the card and reject expired cards.\n• AFC operators must submit the Deferred Authorization request in accordance with the Visa Rules \nand issuers must be able to process these transactions correctly\nAUTHORIZE API Parameters  for terminal:\n• transaction.transit.knownFare.type =FARE_REAL_TIME_AUTHORIZATION\n•\ntransaction.transit.knownFare.transportationMode = URBAN_BUS\n• posTerminal.attended = UNATTENDED\n• posTerminal.location = MERCHANT_TERMINAL_ON_PREMISES\n• posTerminal.cardholerActivated = NOT_CARDHOLDER_ACTIVATED\n• posTerminal.panEntryMode = CONTACTLESS\n• posTerminal.inputCapability = CONTACTLESS_CHIP\n• posTerminal.pinEntryCapability = PIN_NOT_SUPPORTED\n• posTerminal.cardPresenceCapability = CARD_PRESENT\nAUTHORIZE API Parameters :\n• referenceOrderId is required"
+  },
+  {
+    "page": 106,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "106\nKNOWN FARE TRANSACTION\nWITH\nDEFERRED AUTHORIZATION\nAuthorize with \nACTUAL amount\nCapture with ACTUAL\namount\nDeferred \nAuthorization"
+  },
+  {
+    "page": 107,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "107\nCardholder\nTerminal\nMPGS\nTap card\nODA check\nDenylist check\nExpiry date check\nFARE Management\nPayment Module\nAFC\nTap-in Updating status Request\nDisplay Valid\nCard\nVerify Transit \nmodel\nFAILED VALIDATION \nAT TERMINAL\nTap-in Status Sync Request\nAdd to Denylist at Tap-\nin Terminal\n•\nDisplay Invalid Card\n•\nDo not open gate.\nTap-in Updating status Request\nTap-in Updating status Response\n•\nUpdate new denylist version\n•\nUpdate Tap-in status\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nDeny list updating & Tap-in \nstatus is sync to AFC\nVerify Tap-in \nstatus\nTap-in Status Sync Response\nKNOWN FARE TRANSACTION – DEFERRED AUTHORIZATION (1)"
+  },
+  {
+    "page": 108,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "108\n108\nCardholder\nTerminal\nMPGS\nTap-in Updating status Response\n\nRecord Transaction data for AFC \noperation\n\nAdd to Debt Recovery list\n\nUpdate new denylist version\nAPI Request\nAPI Response\nAuthorize API with \nACTUAL amount\nDECLINED \nAUTHORIZATION\nFARE Management\nPayment Module\nAFC\nAdd to Denylist\nRequest to update Denylist\nResponse with \nDenylist updating result\nUpdate Denylist to \nother terminals\nUpdate transaction \nresult\nTap-in Status Sync Request\nTap-in Status Sync Response\nKNOWN FARE TRANSACTION – DEFERRED AUTHORIZATION (1)"
+  },
+  {
+    "page": 109,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "109\nCardholder\nTerminal\nMPGS\nAPI Request\nAPI Response\nAPI Response\nAuthorize API with \nACTUAL amount\nAPI Request\nCapture API with \nACTUAL amount\nSUCCESFUL \nAUTHORIZATION\nTap-in Updating status Response\nUpdate transaction \nresult\nFARE Management\nPayment Module\nAFC\nRecord Transaction data \nfor AFC operation\nFAILED AUTHORIZATION WILL BE PROCESSED WITH DEBT RECOVERY AND FIRST RIDE RISK (FRR)\nTap-in Status Sync Request\nTap-in Status Sync Response\nKNOWN FARE TRANSACTION – DEFERRED AUTHORIZATION (1)"
+  },
+  {
+    "page": 110,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "110\n• Deferred Authorization (Offline Authentication method in EMV) will support to increase the passenger experience.\n• Offline Data Authentication (ODA) with Online Authorization using fast Dynamic Data Authentication (fDDA).\n• Checking against local Deny List and Card Expiration Date.\n• Deferred authorization is sent online after the passenger enters the transit system or connection availability within the day.\n• Submits a Deferred Authorization with the indicator 5206 present in Field 63.3\n• Perform Settlement for approved transactions (i.e. submit them to Clearing)\n• The debt recovery is required for supporting deferred authorization. \nKNOWN FARE TRANSACTION – DEFERRED AUTHORIZATION HIGHLIGHTING\nAUTHORIZE API Parameters for terminal:\n• transaction.transit.knownFare.type =FARE_DEFERRED_AUTHORIZATION\n•\ntransaction.transit.knownFare.transportationMode = URBAN_BUS\n• posTerminal.attended = UNATTENDED\n• posTerminal.location = MERCHANT_TERMINAL_ON_PREMISES\n• posTerminal.cardholerActivated = NOT_CARDHOLDER_ACTIVATED\n• posTerminal.panEntryMode = CONTACTLESS\n• posTerminal.inputCapability = CONTACTLESS_CHIP\n• posTerminal.pinEntryCapability = PIN_NOT_SUPPORTED\n• posTerminal.cardPresenceCapability = CARD_PRESENT\nAUTHORIZE API Parameters :\n• referenceOrderId is required\n• transaction.resubmission = true"
+  },
+  {
+    "page": 111,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "111\nOCTOBER 17, 2024\nMOBILITY & TRANSPORT TRANSACTION (MTT)\nDeferred \nAuthorization\nAuthorize with \nAGGREGATED amount\nCapture with \nAGGREGATED amount\nVerify NEW card"
+  },
+  {
+    "page": 112,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "112\nCardholder\nTerminal\nMPGS\nTap card for Journey 1\n\nCDA check\n\nDenylist check\n\nExpiry date check\nFARE Management\nPayment Module\nAFC\nTap-in Updating status Request\nDisplay Valid\nCard\nVerify Transit model\nVerify Aggregation Info.\nFAILED VALIDATION \nAT TERMINAL\nMOBILITY & TRANSPORT TRANSACTION (MTT) (1)\nTap-in Status Sync Request\nAdd to Denylist at Tap-\nin Terminal\n•\nDisplay Invalid Card\n•\nDo not open gate.\nTap-in Updating status Request\nTap-in Updating status Response\n•\nUpdate new denylist version\n•\nUpdate Tap-in status\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nDeny list updating & Tap-in \nstatus is sync to AFC\nVerify Tap-in \nstatus\nTap-in Status Sync Response"
+  },
+  {
+    "page": 113,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "113\n113\nCardholder\nTerminal\nMPGS\nTap-in Updating status Response\nAPI Request\nAPI Response\nVERIFY API with \nZero amount\nDECLINED \nAUTHORIZATION\nFARE Management\nPayment Module\nAFC\nTap-in Status Sync Request\nTap-in Status Sync Response\n\nNo Aggregation cycle for card\n\nCreate new Aggregation ID\n\nUpdate Tap in status\n\nAdd to Debt Recovery list\n\nUpdate new denylist version\nAdd to Denylist at Tap-\nin Terminal\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nAPI Response\nAPI Request\nTap-in Updating status Response\n\nFor acknowledgement \n\nNo Display\nSUCCESFUL \nAUTHORIZATION\nTemporary \nAggregation info \nstoring\nNo Aggregation\nMOBILITY & TRANSPORT TRANSACTION (MTT) (2)\nVERIFY API with \nZero amount"
+  },
+  {
+    "page": 114,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "114\nCardholder\nTerminal\nMPGS\nSUCCESFUL \nAUTHORIZATION\nFARE Management\nPayment Module\nAFC\nTap-in Status Sync Request\nTap-in Status Sync Response\n\nNo Aggregation cycle for card\n\nCreate new Aggregation ID\n\nUpdate Tap in status\n\nCDA check\n\nDenylist check\n\nExpiry date check\nTap card for Journey 2\n--------------------------------------------------------- JOURNEY 1 ENDING ---------------------------------------------------------\nFAILED VALIDATION \nAT TERMINAL\nTap-in Status Sync Request\nAdd to Denylist at Tap-\nin Terminal\n•\nDisplay Invalid Card\n•\nDo not open gate.\nTap-in Updating status Request\nTap-in Updating status Response\n•\nUpdate new denylist version\n•\nUpdate Tap-in status\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nDeny list updating & Tap-in \nstatus is sync to AFC\nVerify Tap-in \nstatus\nTap-in Status Sync Response\nMOBILITY & TRANSPORT TRANSACTION (MTT) (3)"
+  },
+  {
+    "page": 115,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "115\nCardholder\nTerminal\nMPGS\nFARE Management\nPayment Module\nAFC\nDisplay Valid\nCard\nVerify Transit model\nVerify Aggregation Info.\nHave Aggregation\nTap-in Updating status Request\nTap-in Updating status Response\nTap-in Status Sync Request\nTap-in Status Sync Response\n\nDo Aggregation\n\nUpdate Tap in status\nAggregation collect request\nAggregation collect response\nAuth API with \nAGGREGATED amount\nAPI Request\nAPI Response\n\nUpdate aggregated result\n\nClose the aggregation cycle\nRemove Aggregation info\nMOBILITY & TRANSPORT TRANSACTION (MTT) (4)\nSUCCESFUL \nAUTHORIZATION\nCapture API with \nAGGREGATED amount\nAPI Request\nAPI Response\nIf Auth with nominal amount is \nsuccessful & the aggregated fare \namount hit to the aggregation limit"
+  },
+  {
+    "page": 116,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "116\nCardholder\nTerminal\nMPGS\nFARE Management\nPayment Module\nAFC\nMOBILITY & TRANSPORT TRANSACTION (MTT) (5)\nFAILED AUTHORIZATION WILL BE PROCESSED WITH DEBT RECOVERY AND FIRST RIDE RISK (FRR)\nAggregation collect request\nIf new fare amount hit \nto Aggregation limit\nAggregation collect response\nAuth API with \nAGGREGATED amount\nAPI Request\nAPI Response\n\nUpdate aggregated result\n\nClose the aggregation cycle\n\nAdd to Debt Recovery list\n\nUpdate new denylist version\nRemove Aggregation info\nDECLINED \nAUTHORIZATION\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating"
+  },
+  {
+    "page": 117,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "117\n• Deferred Authorization (Offline Authentication method in EMV) will support to increase \nthe passenger experience.\n• Card must support Offline Data Authentication (ODA) with Online Authorization using fast \nDynamic Data Authentication (fDDA)\n• Checking against local Deny List and Card Expiration Date.\n• Performing an Account Verification Request (AVR) immediately after a contactless card is \nfirst used on an AFC operator’s network, to quickly identify cancelled, lost, or stolen cards\n• Centralizing tap data frequently (typically at least every hour)\n• Authorizing and Clearing each transaction at the end of the travel period (no more than \n24 hours), to limit the total amount of any outstanding fares due to the AFC operator\n• Submits a Deferred Authorization with the indicator 5206 present in Field 63.3\n• Maintaining and updating deny lists frequently (at least every hour) to prevent cards from \nbeing used for further travel where an issuer declined the Authorization request.\n•\nResubmitting previously declined Authorization requests, in attempt to recover debt \nowed to the AFC operator (e.g. unpaid fares), and remove cards from the deny list if a \nsubsequent Authorization request is approved.\nMOBILITY TRANSPORT TRANSACTION HIGHLIGHTING\nAUTHORIZE API Parameters for terminal:\n• posTerminal.attended = UNATTENDED\n• posTerminal.location = MERCHANT_TERMINAL_ON_PREMISES\n• posTerminal.cardholerActivated = NOT_CARDHOLDER_ACTIVATED\n• posTerminal.panEntryMode = CONTACTLESS\n• posTerminal.inputCapability = CONTACTLESS_CHIP\n• posTerminal.pinEntryCapability = PIN_NOT_SUPPORTED\n• posTerminal.cardPresenceCapability = CARD_PRESENT\nAUTHORIZE API Parameters for FIRST TAP:\n• order.id\n• order.amount - The nominal amount agreed with acquirer\n• order.currency\n• transaction.id - Unique value\n• sourceOfFunds.provided.card.emvRequest = with valid EMV tag data\n• transaction.transit.aggregatedFare.type = FARE\n• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd\n• transaction.transit.aggregatedFare.transportationMode = URBAN_BUS\n• referenceOrderId is required\n• transaction.resubmission = true\nCAPTURE API Parameters for END OF TRAVEL:\n• order.id - Of the successful Authorize\n• transaction.id - Unique value\n• transaction.amount - The total aggregated fare\n• transaction.currency - Same as the successful Authorize"
+  },
+  {
+    "page": 118,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "118\nMERCHANT INITIATED DEBT RECOVERY - AUTO\nDebt Recovery\nAFC"
+  },
+  {
+    "page": 119,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "119\nCardholder\nTerminal\nMPGS\nDebt Recovery Create Request\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBTED  amount\nTemporarily Recoverable & \nRecoverable Response code –\nKeep sending 14 days (4 \nattempts)\nSLL will be applied for:\nFailed Debt Recover with \nin 5 days\nResponse code in Category \n1\nFirst-use card\nFAILED \nDEBT RECOVERY\nFARE Management\nPayment Module\nAFC\nDebt Recovery List\nDebt Recovery Create Response\nAttempt Debt Recovery Create \nRequest\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBTED  amount\nMERCHANT INITIATED DEBT RECOVERY – AUTO (1)\nAttempt Debt Recovery Create \nResponse"
+  },
+  {
+    "page": 120,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "Cardholder\nTerminal\nMPGS\nAPI Request\nAPI Response\nCapture API with  the \nDEBTED  amount\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBTED  amount\nFARE Management\nPayment Module\nAFC\nSUCCESSFUL \nDEBT RECOVERY\nFAILED DEBT RECOVERY WILL BE PROCESSED SHARE LIBAIILITY LIMIT (SLL) ACCORDING TO RESPONSE CODE CLASSIFICATION\nMERCHANT INITIATED DEBT RECOVERY – AUTO (2)\nDebt Recovery Create Response\nRemove card from Denylist\nCreate new Denylist version\nUpdate Denylist to \nother terminals\nDenylist Updating Request\nDenylist Updating Response\nNotify any failed \nDenylist Updating"
+  },
+  {
+    "page": 121,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "121\n•\nAn Urban Mobility Merchant that receives a Decline Response must not resubmit the \nTransaction for Authorization to receive an Approval Response if the original Decline \nResponse code is one of the following:\n•\nFor the above Category 1 decline response codes any resubmission or re-attempt to \nauthorize will be assessed a fee.\n** For UM Operators response code 57 has been temporarily removed from the Issuer Will \nNever Approve—Reattempt System Integrity Fee\nCATERGORY 1\nPick up card\n04\nPick up card, special condition\n07\nInvalid Transaction\n12\nInvalid account number)\n14\nNo such issuer\n15\nLost card, pick up\n41 \nStolen card, pick up\n43\nClosed account\n46\nTransaction not permitted to cardholder **\n57\nStop payment order\nR0\nRevocation of authorization order\nR1\nRevocation of all authorizations order\nR3\nMERCHANT INITIATED DEBT RECOVERY – AUTO HIGHLIGHTING"
+  },
+  {
+    "page": 122,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "122\nAUTHORIZE API Parameters for MIDR:\n• order.id\n• order.amount - The debt recovery amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• transaction.transit.knownfare.type =DEBT_RECOVERY_MERCHANT_INITIATED\n• transaction.transit.knownfare.transportationMode = URBAN_BUS\n• referenceOrderId is required\n• transaction.resubmission = true\n• Sourceoffunds.type = CARD\nCAPTURE API Parameters for MIDR:\n• order.id - Of the successful Authorize\n• transaction.amount - The total aggregated fare\n• transaction.currency - Same as the successful Authorize\nRetail Like Acceptance – Deferred Authorization WITH referenceOrderId\nMERCHANT INITIATED DEBT RECOVERY – HIGHLIGHTING (3)\nCAPTURE API Parameters for MIDR:\n• order.id - Of the successful Authorize\n• transaction.amount - Same as successful Authorize\n• transaction.currency - Same as successful Authorize\nPAYG – Debt Recovery WITH referenceOrderId\nAUTHORIZE API Parameters for MIDR:\n• order.id\n• order.amount - The debt recovery amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• Sourceoffunds.type = CARD\n• transaction.transit.aggregatedFare.type = DEBT_RECOVERY_MERCHANT_INITIATED\n• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd\n• transaction.transit.aggregatedFare.transportationMode = URBAN_BUS\n• referenceOrderId is required\n• transaction.resubmission = true"
+  },
+  {
+    "page": 123,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "123\nSHARED LIABILITY LIMIT\nDebt Recovery\nMTT Shared Liability \nLimit"
+  },
+  {
+    "page": 124,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "124\nCardholder\nTerminal\nMPGS\nFirst Ride Risk Create Request\nAPI Request\nAPI Response\nCAPTURE API with  the \nFRR  amount\nFARE Management\nPayment Module\nAFC\nFirst Ride Risk List\nFirst Ride Risk Create Response\nSHARE LIABILITY LIMIT (SLL)\n\nDo not remove card from \nDenylist\n\nUpdate Collected FRR list"
+  },
+  {
+    "page": 125,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "125\n• The authorization declined with response code classified “Unrecoverable” or “Temporarily Recoverable” can be processed with FRR mechanism.\n• As the debt amount is recovered by FRR, the card is not removed from denylist.\n• To remove card from deny list, non-zero debt recovery must be processed to verify the card status.\n• As card is removed from deny with non-zero debt recovery mechanism, the FRR can be applied for this card again.\n• FRR is currently applied to domestic card.\nCAPTURE API Parameters for FRR:\n• order.id\n• order.amount - The FRR amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• Sourceoffunds.type = CARD\n• transaction.transit.aggregatedFare.type = FIRST_RIDE_RISK\n• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd\n• transaction.transit.aggregatedFare.transportationMode = URBAN_BUS\n• referenceOrderId is required\n• transaction.resubmission = true\n• authorizationResponse.date = date of failed authorization\n• authorizationResponse.financialnetwork = from failed authorization\n• authorizationResponse.transactionIdentifier = from failed authorization\n• authorizationResponse.returnAci = from failed authorization\nFRR for PAYG with referenceOrderID\nSHARE LIABILITY LIMIT (SLL)HIGHLIGHTING"
+  },
+  {
+    "page": 126,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "126\nZERO DEBT RECOVERY THROUGH ACQ CALL CENTER\nZERO DEBT \nRECOVERY\nAFC"
+  },
+  {
+    "page": 127,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "127\nCardholder\nAcquirer\nMPGS\nContact to remove card \nfrom Deny list\nInstruct customer \nabout zero debt \nrecovery procedure\nFARE Management\nPayment Module\nAFC\nZero debt recovery Create\nRequest\nVerify the request\n•\nRetrieve information from \nthe zero-debt recovery list\n•\nInitiate Zero debt recovery \namount through portal\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBTED  amount\nFAILED \nNON-ZERO \nDEBT RECOVERY\nZero debt recovery Response\nDisplay FAILED \nTRANSACTION STATUS\nInform customer about \nzero debt recovery status\nDo not remove \ncard from Deny list\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (1)"
+  },
+  {
+    "page": 128,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "128\nCardholder\nMPGS\nFARE Management\nPayment Module\nAFC\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBT  amount\nSUCCESSFUL \nNON-ZERO \nDEBT RECOVERY\nWITH \nSUCCESSFUL \nREVERSAL\nZero debt recovery Create\nResponse\nDisplay SUCESSFUL\nVERIFICATION STATUS\nDisplay the authorization \nwith debt amount\nAPI Request\nAPI Response\nVOID API with  the \nDEBT  amount\nAcquirer\nAuto-Initiated the Reversal \nfor Successful Debt recovery\nUpdate new \ndenylist version\nInform customer when \ncustomer can start use card \nto pay their trip\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (2)"
+  },
+  {
+    "page": 129,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "129\nCardholder\nMPGS\nFARE Management\nPayment Module\nAFC\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBT  amount\nSUCCESSFUL \nNON-ZERO \nDEBT RECOVERY\nWITH \nFAILED \nREVERSAL\nZero debt recovery Create\nResponse\nDisplay SUCESSFUL\nVERIFICATION STATUS\nDisplay the authorization \nwith debt amount\nAPI Request\nAPI Response\nVOID API with  the \nDEBT  amount\nAcquirer\nAuto-Initiated the Reversal \nfor Successful Debt recovery\n\nUpdate new denylist version\n\nUpdate Zero Debt recovery \nreversal list\nInform customer \n•\nwhen customer can start use \ncard to pay their trip\n•\nReverse the fund asap.\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (3)"
+  },
+  {
+    "page": 130,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "130\nCardholder\nMPGS\nFARE Management\nPayment Module\nAFC\nSUCCESSFUL \nNON-ZERO \nDEBT RECOVERY\nWITH \nFAILED \nREVERSAL\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nZero Debt Recovery  Reversal\nResponse\nAttempt to send the \nreversal from the list \nuntil got successful\nAPI Request\nAPI Response\nVOID API with  the \nDEBT  amount\nZero Debt Recovery Reversal \nRequest\nVerify card is in \ndeny list or not\nNo update the \nDeny list\nUpdate new \ndenylist version\nAcquirer\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (4)"
+  },
+  {
+    "page": 131,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "131\nZERO Debt Recovery for Retail Like Acceptance – Deferred Authorization\nAUTHORIZE API Parameters for MIDR:\n• order.id\n• order.amount - The debt recovery amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• transaction.transit.knownfare.type =DEBT_RECOVERY_MERCHANT_INITIATED\n• transaction.transit.knownfare.transportationMode = URBAN_BUS\n• referenceOrderId is required\n• transaction.resubmission = true\n• Sourceoffunds.type = CARD\nVOID API Parameters for MIDR:\n• transaction.targetTransactionId - The identifier for the transaction you wish to void (That is the \n{transactionId} URL field for REST and the transaction.id field for NVP)\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER HIGLIGHTING\nPAYG – Debt Recovery WITH referenceOrderId\nAUTHORIZE API Parameters for MIDR:\n• order.id\n• order.amount - The debt recovery amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• Sourceoffunds.type = CARD\n• transaction.transit.aggregatedFare.type = DEBT_RECOVERY_MERCHANT_INITIATED\n• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd\n• transaction.transit.aggregatedFare.transportationMode = URBAN_BUS\n• referenceOrderId is required\n• transaction.resubmission = true\nVOID API Parameters for MIDR:\n• transaction.targetTransactionId - The identifier for the transaction you wish to void (That is the \n{transactionId} URL field for REST and the transaction.id field for NVP)"
+  },
+  {
+    "page": 132,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "132\nMASTERCARD TRANSIT TRANSACTION FLOW FOR METRO \nTHROUGH MPGS\n15\n1.\nTransit implementation scope\n2.\nPay As You Go (PAYG) \n3.\nMerchant Initiated Debt Recovery\n4.\nFirst Ride Risk\n5.\nZero Debt Recovery"
+  },
+  {
+    "page": 133,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "133\nPAY AS YOU GO\n\nNOTE: Transit model will be implemented according the readiness of AFC and MPGS system\n\nDEBT RECOVERY\nAUTO\nDEBT RECOVERY\nCARDHOLDERS\nFIRST RIDE RISK\nLEVEL 2 & 3\nCERTIFICATION\n\n\nTRANSIT IMPLEMENTATION SCOPE"
+  },
+  {
+    "page": 134,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "134\nPAY AS YOU (PAYG)\nDeferred \nAuthorization\nAuthorize with \nNOMINAL amount\nCapture with \nAGGREGATED amount\nDEFERRED & \nAGGREGATE"
+  },
+  {
+    "page": 135,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "135\nCardholder\nTerminal\nMPGS\nTap In for Journey 1\n\nCDA check\n\nDenylist check\n\nExpiry date check\nFARE Management\nPayment Module\nAFC\nTap-in Updating status Request\nDisplay Valid\nCard\nVerify Transit model\nVerify Aggregation Info.\nFAILED VALIDATION \nAT TERMINAL\nPAY AS YOU GO (PAYG) (1)\nTap-in Status Sync Request\nAdd to Denylist at Tap-\nin Terminal\n•\nDisplay Invalid Card\n•\nDo not open gate.\nTap-in Updating status Request\nTap-in Updating status Response\n•\nUpdate new denylist version\n•\nUpdate Tap-in status\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nDeny list updating & Tap-in \nstatus is sync to AFC\nVerify Tap-in \nstatus\nTap-in Status Sync Response"
+  },
+  {
+    "page": 136,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "136\n136\nCardholder\nTerminal\nMPGS\nTap-in Updating status Response\nAPI Request\nAPI Response\nAuthorize API with \nNOMINAL amount\nDECLINED \nAUTHORIZATION\nFARE Management\nPayment Module\nAFC\nPAY AS YOU GO (PAYG) (2)\nTap-in Status Sync Request\nTap-in Status Sync Response\n\nNo Aggregation cycle for card\n\nCreate new Aggregation ID\n\nUpdate Tap in status\n\nAdd to Debt Recovery list\n\nUpdate new denylist version\nAdd to Denylist at Tap-\nin Terminal\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nAPI Response\nAuthorize API with \nNOMINAL amount\nAPI Request\nTap-in Updating status Response\n\nFor acknowledgement \n\nNo Display\nSUCCESFUL \nAUTHORIZATION\nTemporary \nAggregation info \nstoring\nNo Aggregation"
+  },
+  {
+    "page": 137,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "137\nCardholder\nTerminal\nMPGS\nSUCCESFUL \nAUTHORIZATION\nFARE Management\nPayment Module\nAFC\nPAY AS YOU GO (PAYG) (3)\nTap-in Status Sync Request\nTap-in Status Sync Response\n\nNo Aggregation cycle for card\n\nCreate new Aggregation ID\n\nUpdate Tap in status\n\nCDA check\n\nDenylist check\n\nExpiry date check\nTap out for Journey 1\nFAILED VALIDATION \nAT TERMINAL\nTap-in Status Sync Request\nAdd to Denylist at Tap-\nin Terminal\n•\nDisplay Invalid Card\n•\nDo not open gate.\nTap-in Updating status Request\nTap-in Updating status Response\n•\nUpdate new denylist version\n•\nUpdate Tap-in status\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nDeny list updating & Tap-in \nstatus is sync to AFC\nVerify Tap-in \nstatus\nTap-in Status Sync Response"
+  },
+  {
+    "page": 138,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "138\nPAY AS YOU GO (PAYG) (4)\nCardholder\nTerminal\nMPGS\nFARE Management\nPayment Module\nAFC\nTap-out Updating status Request\nTap-out Updating status Response\nVerify Tap-out \nstatus\nTap-out Status Sync Request\nTap-out Status Sync Response\n•\nVerify Tap-in/ Auth status\n•\nUpdate Tap-out status\nGate is opened as:\n•\nHave Tap-in & Successful Auth\n•\nHave Tap-in & No Auth \n•\nHave Tap-in & Failed Auth \n(Domestic)\nGate is closed as:\n•\nNo Tap-in & No Auth \n•\nNo Tap-in & Successful Auth\n•\nNo Tap-in & Failed Auth\n•\nHave Tap-in & Failed Auth \n(Cross-border)\nOPEN OR CLOSE TAP-OUT GATE WILL DEPEND ON THE TRANSIT OPERATOR’S OPERATION STRATEGY\n--------------------------------------------------------- JOURNEY 1 ENDING ---------------------------------------------------------"
+  },
+  {
+    "page": 139,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "139\nCardholder\nTerminal\nMPGS\nFARE Management\nPayment Module\nAFC\nPAY AS YOU GO (PAYG) (5)\nTAP-IN for Journey 2\nCDA check\nDenylist check\nExpiry date check\nFAILED VALIDATION \nAT TAP-IN TERMINAL\nTap-in Status Sync Request\nAdd to Denylist at Tap-\nin Terminal\n•\nDisplay Invalid Card\n•\nDo not open gate.\nTap-in Updating status Request\nTap-in Updating status Response\n•\nUpdate new denylist version\n•\nUpdate Tap-in status\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nDeny list updating & Tap-in \nstatus is sync to AFC\nVerify Tap-in \nstatus\nTap-in Status Sync Response\nTap-in Updating status Request\nDisplay Valid\nCard\nVerify Transit model\nVerify Aggregation Info."
+  },
+  {
+    "page": 140,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "140\nCardholder\nTerminal\nMPGS\nFARE Management\nPayment Module\nAFC\nPAY AS YOU GO (PAYG) (4)\nHave Aggregation\nTap-in Updating status Response\nTap-in Status Sync Request\nTap-in Status Sync Response\n\nDo Aggregation\n\nUpdate Tap in status\nTap-in Updating status Response\nFor acknowledge – No Display\nTAP- OUT for Journey 2\n\nCDA check\n\nDenylist check\n\nExpiry date check\nTap-in Status Sync Request\nAdd to Denylist at Tap-\nin Terminal\n•\nDisplay Invalid Card\n•\nDo not open gate.\nTap-in Updating status Request\nTap-in Updating status Response\n•\nUpdate new denylist version\n•\nUpdate Tap-in status\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nDeny list updating & Tap-in \nstatus is sync to AFC\nVerify Tap-in \nstatus\nTap-in Status Sync Response"
+  },
+  {
+    "page": 141,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "141\nCardholder\nTerminal\nMPGS\nFARE Management\nPayment Module\nAFC\nAggregation collect request\nAggregation collect response\nCapture API with \nAGGREGATED amount\nAPI Request\nAPI Response\nAGGREGATION \nPAYMENT\nCOLLECTION\n\nUpdate aggregated result\n\nClose the aggregation cycle\nRemove Aggregation info\nTap-out Updating status Request\nVerify Tap-out \nstatus\nTap-out Status Sync Request\nTap-out Status Sync Response\n•\nVerify Tap-in/ Auth status\n•\nUpdate Tap-out status\nTap-out Updating status Response\nGate is opened as:\n•\nHave Tap-in & Successful Auth\n•\nHave Tap-in & No Auth \n•\nHave Tap-in & Failed Auth \n(Domestic)\nGate is closed as:\n•\nNo Tap-in & No Auth \n•\nNo Tap-in & Successful Auth\n•\nNo Tap-in & Failed Auth\n•\nHave Tap-in & Failed Auth \n(Cross-border)\nIf Auth with nominal amount is \nsuccessful & the aggregated fare \namount hit to the aggregation limit\nOPEN OR CLOSE TAP-OUT GATE WILL DEPEND ON THE TRANSIT OPERATOR’S OPERATION STRATEGY\n--------------------------------------------------------- JOURNEY 2 ENDING ---------------------------------------------------------"
+  },
+  {
+    "page": 142,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "142\n• Deferred Authorization (Offline Authentication method in EMV) will support to \nincrease the passenger experience.\n• Card must support offline CAM combined data authentication (CDA) method.\n• Checking against local Deny List and Card Expiration Date.\n• EMV Tag 9F02 should contain zero for Pay As You Go aggregation model\n• Contains a nominal amount determined by market\n• Aggregation limit is up to 14 days & limit 1 million VND.\n• The debt recovery and FRR are required for supporting deferred authorization. \n• FRR limit for Vietnam market is 50,000 VND\n•\nFor the transit Merchant to receive chargeback protection, all the following \nmust occur:\nThe Merchant must send a properly identified authorization Request/0100 \nmessage \nThe Issuer must approve the transaction \nThe combined amount of the taps must be equal to or less than the \napplicable CVM limit – Contactless transit aggregated\nThe maximum period from the first tap until the first presentment/1240 \nmessage is generated must be 14 calendar days or less\nAUTHORIZE API Parameters for terminal:\n• posTerminal.attended = UNATTENDED\n• posTerminal.location = MERCHANT_TERMINAL_ON_PREMISES\n• posTerminal.cardholerActivated = NOT_CARDHOLDER_ACTIVATED\n• posTerminal.panEntryMode = CONTACTLESS\n• posTerminal.inputCapability = CONTACTLESS_CHIP\n• posTerminal.pinEntryCapability = PIN_NOT_SUPPORTED\n• posTerminal.cardPresenceCapability = CARD_PRESENT\nAUTHORIZE API Parameters for FIRST TAP:\n• order.id\n• order.amount - The nominal amount agreed with acquirer\n• order.currency\n• transaction.id - Unique value\n• sourceOfFunds.provided.card.emvRequest = with valid EMV tag data\n• transaction.transit.aggregatedFare.type = FARE\n• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd\n• transaction.transit.aggregatedFare.transportationMode = URBAN_BUS\n• referenceOrderId is required\n• transaction.resubmission = true\nCAPTURE API Parameters for END OF TRAVEL:\n• order.id - Of the successful Authorize\n• transaction.id - Unique value\n• transaction.amount - The total aggregated fare\n• transaction.currency - Same as the successful Authorize\nPAY AS YOU GO (PAYG) - HIGHLIGHTING"
+  },
+  {
+    "page": 143,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "143\nMERCHANT INITIATED DEBT RECOVERY – AUTO\nDebt Recovery\nAFC"
+  },
+  {
+    "page": 144,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "144\nCardholder\nTerminal\nMPGS\nDebt Recovery Create request\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBTED  amount\nTemporarily Recoverable & \nRecoverable Response code –\nKeep sending 45 days (9 \nattempts)\nFRR will be applied for:\nFailed Debt Recover\nUnrecovered Response  \ncode with First-use card\nFAILED \nDEBT RECOVERY\nFARE Management\nPayment Module\nAFC\nDebt Recovery List\nDebt Recovery Create Response\nAttempt Debt Recovery Create \nRequest\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBTED  amount\nAttempt Debt Recovery Create\nResponse\nMERCHANT INITIATED DEBT RECOVERY – AUTO (1)"
+  },
+  {
+    "page": 145,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "Cardholder\nTerminal\nMPGS\nAPI Request\nAPI Response\nCapture API with  the \nDEBTED  amount\nRemove card from Debt \nRecovery list\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBTED  amount\nFARE Management\nPayment Module\nAFC\nSUCCESSFUL \nDEBT RECOVERY\nDebt Recovery Response\nRemove card from Denylist\nCreate new Denylist version\nUpdate Denylist to \nother terminals\nFAILED DEBT RECOVERY WILL BE PROCESSED FIRST RIDE RISK (FRR) ACCORDING TO RESPONSE CODE CLASSIFICATION\nMERCHANT INITIATED DEBT RECOVERY – AUTO (2)\nDenylist Updating Request\nDenylist Updating Response\nNotify any failed \nDenylist Updating"
+  },
+  {
+    "page": 146,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "146\nRecoverable\nInsufficient funds/Over credit limit\n51\nInvalid PIN\n55\nExceeds withdrawal limit\n61\nExceeds withdrawal count limit\n65\nPIN not changed\n71\nAllowable number of PIN tries exceeded\n75\nInvalid/nonexistent “To Account” specified\n76\nInvalid/nonexistent “From Account” specified\n77\nInvalid/Nonexistent account specified\n78\nProcedure:\nUtilize debt recovery procedure to send Authorization Request/0100 \nmessage to attempt debt recovery from issuer or cardholder\nUnrecoverable\nInvalid merchant\n03\nCapture card\n04\nInvalid transaction\n12\nInvalid amount\n13\nInvalid card number\n14\nLost card\n41\nStolen card\n43\nTransaction not permitted to acquirer/terminal\n58\nRestricted card\n62\nSecurity violation\n63\nCryptographic failure\n88\nProcedure:\nUtilize FRR Claim procedure by submitting a First \nPresentment/1240 clearing message without a valid \nauthorization approval\nAFC system should base on the response code to process debt recover properly\nMERCHANT INITIATED DEBT RECOVERY – HIGHLIGHTING (1)"
+  },
+  {
+    "page": 147,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "147\nNot Claimable\nInvalid issuer\n15\nFormat error\n30\nExpired card\n54\nTransaction not permitted to issuer/cardholder\n57\nUnable to route transaction\n92\nDuplicate transmission detected\n94\nSystem error\n96\nProcedure:\nNone – Transit merchant liable\nTemporarily Recoverable\nRefer to card issuer\n01\nDo not honor\n05\nContact card issuer\n70\nPIN Validation not possible\n86\nPurchase Amount Only. No Cash Back Allowed\n87\nAuthorization system or issuer system inoperative\n91\nProcedure:\nMake at least nine attempts at debt recovery from cardholder within 45 \ncalendar days. When all debt recovery attempts are exhausted, debt \nbecomes unrecoverable, and a First Presentment/1240 clearing \nmessage without a valid authorization approval may be submitted. \nMERCHANT INITIATED DEBT RECOVERY – HIGHLIGHTING (2)"
+  },
+  {
+    "page": 148,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "148\nAUTHORIZE API Parameters for MIDR:\n• order.id\n• order.amount - The debt recovery amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• transaction.transit.knownfare.type =DEBT_RECOVERY_MERCHANT_INITIATED\n• transaction.transit.knownfare.transportationMode = TRAIN\n• referenceOrderId is required\n• transaction.resubmission = true\n• Sourceoffunds.type = CARD\nCAPTURE API Parameters for MIDR:\n• order.id - Of the successful Authorize\n• transaction.amount - The total aggregated fare\n• transaction.currency - Same as the successful Authorize\nRetail Like Acceptance – Deferred Authorization WITH referenceOrderId\nMERCHANT INITIATED DEBT RECOVERY – HIGHLIGHTING (3)\nCAPTURE API Parameters for MIDR:\n• order.id - Of the successful Authorize\n• transaction.amount - Same as successful Authorize\n• transaction.currency - Same as successful Authorize\nPAYG – Debt Recovery WITH referenceOrderId\nAUTHORIZE API Parameters for MIDR:\n• order.id\n• order.amount - The debt recovery amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• Sourceoffunds.type = CARD\n• transaction.transit.aggregatedFare.type = DEBT_RECOVERY_MERCHANT_INITIATED\n• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd\n• transaction.transit.aggregatedFare.transportationMode = TRAIN\n• referenceOrderId is required\n• transaction.resubmission = true"
+  },
+  {
+    "page": 149,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "149\nFIRST RIDE RISK\nFIRST RIDE RISK\nAFC"
+  },
+  {
+    "page": 150,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "150\nCardholder\nTerminal\nMPGS\nFirst Ride Risk Create Request\nAPI Request\nAPI Response\nCAPTURE API with  the \nFRR  amount\n\nDo not remove card from \nDenylist\n\nUpdate Collected FRR list\nFARE Management\nPayment Module\nAFC\nFirst Ride Risk List\nFirst Ride Risk Create Response\nFIRST RIDE RISK"
+  },
+  {
+    "page": 151,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "151\n• The authorization declined with response code classified “Unrecoverable” or “Temporarily Recoverable” can be processed with FRR mechanism.\n• As the debt amount is recovered by FRR, the card is not removed from denylist.\n• To remove card from deny list, non-zero debt recovery must be processed to verify the card status.\n• As card is removed from deny with non-zero debt recovery mechanism, the FRR can be applied for this card again.\n• FRR is currently applied to domestic card.\nFRR for Retail Like Acceptance – Deferred Authorization with ReferenceOrderID\nCAPTURE API Parameters for FRR:\n• order.id\n• order.amount - The FRR amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• Sourceoffunds.type = CARD\n• transaction.transit.knownfare.type = FIRST_RIDE_RISK\n• transaction.transit.aggregatedFare.transportationMode = TRAIN\n• referenceOrderId is required\n• transaction.resubmission = true\n• authorizationResponse.date = date of failed authorization\n• authorizationResponse.financialnetwork = from failed original authorization\n• authorizationResponse.transactionIdentifier = from failed original  authorization\nCAPTURE API Parameters for FRR:\n• order.id\n• order.amount - The FRR amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• Sourceoffunds.type = CARD\n• transaction.transit.aggregatedFare.type = FIRST_RIDE_RISK\n• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd\n• transaction.transit.aggregatedFare.transportationMode = TRAIN\n• referenceOrderId is required\n• transaction.resubmission = true\n• authorizationResponse.date = date of failed authorization\n• authorizationResponse.financialnetwork = from failed authorization\n• authorizationResponse.transactionIdentifier = from failed authorization\nFRR for PAYG with referenceOrderID\nFIRST RIDE RISK HIGHLIGHTING"
+  },
+  {
+    "page": 152,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "152\nZERO DEBT RECOVERY THROUGH ACQ CALL CENTER\nZERO DEBT \nRECOVERY\nAFC"
+  },
+  {
+    "page": 153,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "153\nCardholder\nAcquirer\nMPGS\nContact to remove card \nfrom Deny list\nInstruct customer \nabout zero debt \nrecovery procedure\nFARE Management\nPayment Module\nAFC\nZero debt recovery Create\nRequest\nVerify the request\n•\nRetrieve information from \nthe zero-debt recovery list\n•\nInitiate Zero debt recovery \namount through portal\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBTED  amount\nFAILED \nNON-ZERO \nDEBT RECOVERY\nZero debt recovery Response\nDisplay FAILED \nTRANSACTION STATUS\nInform customer about \nzero debt recovery status\nDo not remove \ncard from Deny list\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (1)"
+  },
+  {
+    "page": 154,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "154\nCardholder\nMPGS\nFARE Management\nPayment Module\nAFC\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBT  amount\nSUCCESSFUL \nNON-ZERO \nDEBT RECOVERY\nWITH \nSUCCESSFUL \nREVERSAL\nZero debt recovery Create\nResponse\nDisplay SUCESSFUL\nVERIFICATION STATUS\nDisplay the authorization \nwith debt amount\nAPI Request\nAPI Response\nVOID API with  the \nDEBT  amount\nAcquirer\nAuto-Initiated the Reversal \nfor Successful Debt recovery\nUpdate new \ndenylist version\nInform customer when \ncustomer can start use card \nto pay their trip\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (2)"
+  },
+  {
+    "page": 155,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "155\nCardholder\nMPGS\nFARE Management\nPayment Module\nAFC\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBT  amount\nSUCCESSFUL \nNON-ZERO \nDEBT RECOVERY\nWITH \nSUCCESSFUL \nREVERSAL\nZero debt recovery Create\nResponse\nDisplay SUCESSFUL\nVERIFICATION STATUS\nDisplay the authorization \nwith debt amount\nAPI Request\nAPI Response\nVOID API with  the \nDEBT  amount\nAcquirer\nAuto-Initiated the Reversal \nfor Successful Debt recovery\nUpdate new \ndenylist version\nInform customer \n•\nwhen customer can start use \ncard to pay their trip\n•\nReverse the fund asap.\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (3)"
+  },
+  {
+    "page": 156,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "156\nCardholder\nMPGS\nFARE Management\nPayment Module\nAFC\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBT  amount\nSUCCESSFUL \nNON-ZERO \nDEBT RECOVERY\nWITH \nFAILED \nREVERSAL\nZero debt recovery Response\nDisplay SUCESSFUL\nVERIFICATION STATUS\nSynchronize \ntransaction data internally\nZero debt recovery Reversal Request\nAPI Request\nAPI Response\nVOID API with  the \nDEBT  amount\nZero debt recovery  Reversal Response\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (3)\nDisplay the authorization \nwith debt amount\nAuto-Initiated the Reversal \nfor Successful Debt recovery\nInform customer when \ncustomer can start use card \nto pay their trip\nAcquirer\nUpdate new \ndenylist version\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating"
+  },
+  {
+    "page": 157,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "157\nCardholder\nMPGS\nFARE Management\nPayment Module\nAFC\nSUCCESSFUL \nNON-ZERO \nDEBT RECOVERY\nWITH \nFAILED \nREVERSAL\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nZero Debt Recovery  Reversal\nResponse\nAttempt to send \nthe reversal until \ngot successful\nAPI Request\nAPI Response\nVOID API with  the \nDEBT  amount\nZero Debt Recovery Reversal \nRequest\nVerify card is in \ndeny list or not\nNo update the \nDeny list\nUpdate new \ndenylist version\nAcquirer\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (4)"
+  },
+  {
+    "page": 158,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "158\nZERO Debt Recovery for Retail Like Acceptance – Deferred Authorization\nAUTHORIZE API Parameters for MIDR:\n• order.id\n• order.amount - The debt recovery amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• transaction.transit.knownfare.type =DEBT_RECOVERY_MERCHANT_INITIATED\n• transaction.transit.knownfare.transportationMode = TRAIN\n• referenceOrderId is required\n• transaction.resubmission = true\n• Sourceoffunds.type = CARD\nVOID API Parameters for MIDR:\n• transaction.targetTransactionId - The identifier for the transaction you wish to void (That is the \n{transactionId} URL field for REST and the transaction.id field for NVP)\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER HIGLIGHTING\nPAYG – Debt Recovery WITH referenceOrderId\nAUTHORIZE API Parameters for MIDR:\n• order.id\n• order.amount - The debt recovery amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• Sourceoffunds.type = CARD\n• transaction.transit.aggregatedFare.type = DEBT_RECOVERY_MERCHANT_INITIATED\n• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd\n• transaction.transit.aggregatedFare.transportationMode = TRAIN\n• referenceOrderId is required\n• transaction.resubmission = true\nVOID API Parameters for MIDR:\n• transaction.targetTransactionId - The identifier for the transaction you wish to void (That is the \n{transactionId} URL field for REST and the transaction.id field for NVP)"
+  },
+  {
+    "page": 159,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "159\nVISA TRANSIT TRANSACTION FLOW FOR METRO \nTHROUGH MPGS\n16\n1.\nTransit implementation scope\n2.\nMobility Transport Transaction\n3.\nMerchant Initiated Debt Recovery\n4.\nFirst Ride Risk\n5.\nZero Debt Recovery"
+  },
+  {
+    "page": 160,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "160\nMOBILITY TRANSPORT \nTRANSACTION\n\nNOTE: Transit model will be implemented according the readiness of AFC and MPGS system\n\nDEBT RECOVERY\nAUTO\nDEBT RECOVERY\nCARDHOLDERS\nFIRST RIDE RISK\nLEVEL 2 & 3\nCERTIFICATION\n\n\nTRANSIT IMPLEMENTATION SCOPE"
+  },
+  {
+    "page": 161,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "161\nOCTOBER 17, 2024\nMOBILITY & TRANSPORT TRANSACTION (MTT)\nDeferred \nAuthorization\nAuthorize with \nAGGREGATED amount\nCapture with \nAGGREGATED amount\nVerify NEW card"
+  },
+  {
+    "page": 162,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "162\nCardholder\nTerminal\nMPGS\nTap In for Journey 1\n\nCDA check\n\nDenylist check\n\nExpiry date check\nFARE Management\nPayment Module\nAFC\nTap-in Updating status Request\nDisplay Valid\nCard\nVerify Transit model\nVerify Aggregation Info.\nFAILED VALIDATION \nAT TERMINAL\nTap-in Status Sync Request\nAdd to Denylist at Tap-\nin Terminal\n•\nDisplay Invalid Card\n•\nDo not open gate.\nTap-in Updating status Request\nTap-in Updating status Response\n•\nUpdate new denylist version\n•\nUpdate Tap-in status\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nDeny list updating & Tap-in \nstatus is sync to AFC\nVerify Tap-in \nstatus\nTap-in Status Sync Response\nMOBILITY & TRANSPORT TRANSACTION (MTT) (1)"
+  },
+  {
+    "page": 163,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "163\n163\nCardholder\nTerminal\nMPGS\nTap-in Updating status Response\nAPI Request\nAPI Response\nVerify API with \nZero amount\nDECLINED \nAUTHORIZATION\nFARE Management\nPayment Module\nAFC\nTap-in Status Sync Request\nTap-in Status Sync Response\n\nNo Aggregation cycle for card\n\nCreate new Aggregation ID\n\nUpdate Tap in status\n\nAdd to Debt Recovery list\n\nUpdate new denylist version\nAdd to Denylist at Tap-\nin Terminal\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nAPI Response\nVerify API with \nZero amount\nAPI Request\nTap-in Updating status Response\n\nFor acknowledgement \n\nNo Display\nSUCCESFUL \nAUTHORIZATION\nTemporary \nAggregation info \nstoring\nNo Aggregation\nMOBILITY & TRANSPORT TRANSACTION (MTT) (2)"
+  },
+  {
+    "page": 164,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "164\nCardholder\nTerminal\nMPGS\nSUCCESFUL \nAUTHORIZATION\nFARE Management\nPayment Module\nAFC\nTap-in Status Sync Request\nTap-in Status Sync Response\n\nNo Aggregation cycle for card\n\nCreate new Aggregation ID\n\nUpdate Tap in status\n\nCDA check\n\nDenylist check\n\nExpiry date check\nTap out for Journey 1\nFAILED VALIDATION \nAT TERMINAL\nTap-in Status Sync Request\nAdd to Denylist at Tap-\nin Terminal\n•\nDisplay Invalid Card\n•\nDo not open gate.\nTap-in Updating status Request\nTap-in Updating status Response\n•\nUpdate new denylist version\n•\nUpdate Tap-in status\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nDeny list updating & Tap-in \nstatus is sync to AFC\nVerify Tap-in \nstatus\nTap-in Status Sync Response\nMOBILITY & TRANSPORT TRANSACTION (MTT) (3)"
+  },
+  {
+    "page": 165,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "165\nCardholder\nTerminal\nMPGS\nFARE Management\nPayment Module\nAFC\nTap-out Updating status Request\nTap-out Updating status Response\nVerify Tap-out \nstatus\nTap-out Status Sync Request\nTap-out Status Sync Response\n•\nVerify Tap-in/ Auth status\n•\nUpdate Tap-out status\nGate is opened as:\n•\nHave Tap-in & Successful Auth\n•\nHave Tap-in & No Auth \n•\nHave Tap-in & Failed Auth \n(Domestic)\nGate is closed as:\n•\nNo Tap-in & No Auth \n•\nNo Tap-in & Successful Auth\n•\nNo Tap-in & Failed Auth\n•\nHave Tap-in & Failed Auth \n(Cross-border)\nOPEN OR CLOSE TAP-OUT GATE WILL DEPEND ON THE TRANSIT OPERATOR’S OPERATION STRATEGY\n--------------------------------------------------------- JOURNEY 1 ENDING ---------------------------------------------------------\nMOBILITY & TRANSPORT TRANSACTION (MTT) (4)"
+  },
+  {
+    "page": 166,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "166\nCardholder\nTerminal\nMPGS\nFARE Management\nPayment Module\nAFC\nTAP-IN for Journey 2\nCDA check\nDenylist check\nExpiry date check\nFAILED VALIDATION \nAT TAP-IN TERMINAL\nTap-in Status Sync Request\nAdd to Denylist at Tap-\nin Terminal\n•\nDisplay Invalid Card\n•\nDo not open gate.\nTap-in Updating status Request\nTap-in Updating status Response\n•\nUpdate new denylist version\n•\nUpdate Tap-in status\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nDeny list updating & Tap-in \nstatus is sync to AFC\nVerify Tap-in \nstatus\nTap-in Status Sync Response\nTap-in Updating status Request\nDisplay Valid\nCard\nVerify Transit model\nVerify Aggregation Info.\nMOBILITY & TRANSPORT TRANSACTION (MTT) (5)"
+  },
+  {
+    "page": 167,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "167\nCardholder\nTerminal\nMPGS\nFARE Management\nPayment Module\nAFC\nHave Aggregation\nTap-in Updating status Response\nTap-in Status Sync Request\nTap-in Status Sync Response\n\nDo Aggregation\n\nUpdate Tap in status\nTap-in Updating status Response\nFor acknowledge – No Display\nTAP- OUT for Journey 2\n\nCDA check\n\nDenylist check\n\nExpiry date check\nTap-in Status Sync Request\nAdd to Denylist at Tap-\nin Terminal\n•\nDisplay Invalid Card\n•\nDo not open gate.\nTap-in Updating status Request\nTap-in Updating status Response\n•\nUpdate new denylist version\n•\nUpdate Tap-in status\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nDeny list updating & Tap-in \nstatus is sync to AFC\nVerify Tap-in \nstatus\nTap-in Status Sync Response\nMOBILITY & TRANSPORT TRANSACTION (MTT) (6)"
+  },
+  {
+    "page": 168,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "168\nCardholder\nTerminal\nMPGS\nFARE Management\nPayment Module\nAFC\nAggregation collect request\nAggregation collect response\nAGGREGATION \nPAYMENT\nCOLLECTION\n\nUpdate aggregated result\n\nClose the aggregation cycle\nTap-out Updating status Request\nVerify Tap-out \nstatus\nTap-out Status Sync Request\nTap-out Status Sync Response\n•\nVerify Tap-in/ Auth status\n•\nUpdate Tap-out status\nTap-out Updating status Response\nGate is opened as:\n•\nHave Tap-in & Successful Auth\n•\nHave Tap-in & No Auth \n•\nHave Tap-in & Failed Auth \n(Domestic)\nGate is closed as:\n•\nNo Tap-in & No Auth \n•\nNo Tap-in & Successful Auth\n•\nNo Tap-in & Failed Auth\n•\nHave Tap-in & Failed Auth \n(Cross-border)\nIf Auth with nominal amount is \nsuccessful & the aggregated fare \namount hit to the aggregation limit\nOPEN OR CLOSE TAP-OUT GATE WILL DEPEND ON THE TRANSIT OPERATOR’S OPERATION STRATEGY\nAuth API with \nAGGREGATED amount\nAPI Request\nAPI Response\nCapture API with \nAGGREGATED amount\nAPI Request\nAPI Response\nRemove Aggregation info\nMOBILITY & TRANSPORT TRANSACTION (MTT) (7)"
+  },
+  {
+    "page": 169,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "169\nCardholder\nTerminal\nMPGS\nFARE Management\nPayment Module\nAFC\nMOBILITY & TRANSPORT TRANSACTION (MTT) (8)\nFAILED AUTHORIZATION WILL BE PROCESSED WITH DEBT RECOVERY AND FIRST RIDE RISK (FRR)\nAggregation collect request\nIf new fare amount hit \nto Aggregation limit\nAggregation collect response\nAuth API with \nAGGREGATED amount\nAPI Request\nAPI Response\n\nUpdate aggregated result\n\nClose the aggregation cycle\n\nAdd to Debt Recovery list\n\nUpdate new denylist version\nRemove Aggregation info\nDECLINED \nAUTHORIZATION\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\n--------------------------------------------------------- JOURNEY 2 ENDING ---------------------------------------------------------"
+  },
+  {
+    "page": 170,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "170\n• Deferred Authorization (Offline Authentication method in EMV) will support to \nincrease the passenger experience.\n• Card must support offline CAM combined data authentication (CDA) method.\n• Checking against local Deny List and Card Expiration Date.\n• EMV Tag 9F02 should contain zero for Pay As You Go aggregation model\n• Contains a nominal amount determined by market\n• Aggregation limit is up to 14 days & limit 1 million VND.\n• The debt recovery and FRR are required for supporting deferred authorization. \n• FRR limit for Vietnam market is 50,000 VND\n•\nFor the transit Merchant to receive chargeback protection, all the following \nmust occur:\nThe Merchant must send a properly identified authorization Request/0100 \nmessage \nThe Issuer must approve the transaction \nThe combined amount of the taps must be equal to or less than the \napplicable CVM limit – Contactless transit aggregated\nThe maximum period from the first tap until the first presentment/1240 \nmessage is generated must be 14 calendar days or less\nAUTHORIZE API Parameters for terminal:\n• posTerminal.attended = UNATTENDED\n• posTerminal.location = MERCHANT_TERMINAL_ON_PREMISES\n• posTerminal.cardholerActivated = NOT_CARDHOLDER_ACTIVATED\n• posTerminal.panEntryMode = CONTACTLESS\n• posTerminal.inputCapability = CONTACTLESS_CHIP\n• posTerminal.pinEntryCapability = PIN_NOT_SUPPORTED\n• posTerminal.cardPresenceCapability = CARD_PRESENT\nAUTHORIZE API Parameters for FIRST TAP:\n• order.id\n• order.amount - The nominal amount agreed with acquirer\n• order.currency\n• transaction.id - Unique value\n• sourceOfFunds.provided.card.emvRequest = with valid EMV tag data\n• transaction.transit.aggregatedFare.type = FARE\n• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd\n• transaction.transit.aggregatedFare.transportationMode = TRAIN\n• referenceOrderId is required\n• transaction.resubmission = true\nCAPTURE API Parameters for END OF TRAVEL:\n• order.id - Of the successful Authorize\n• transaction.id - Unique value\n• transaction.amount - The total aggregated fare\n• transaction.currency - Same as the successful Authorize\nPAY AS YOU GO (PAYG) - HIGHLIGHTING"
+  },
+  {
+    "page": 171,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "171\nMERCHANT INITIATED DEBT RECOVERY – AUTO\nDebt Recovery\nAFC"
+  },
+  {
+    "page": 172,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "172\nCardholder\nTerminal\nMPGS\nDebt Recovery Create Request\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBTED  amount\nTemporarily Recoverable & \nRecoverable Response code –\nKeep sending 14 days (4 \nattempts)\nSLL will be applied for:\nFailed Debt Recover with \nin 5 days\nResponse code in Category \n1\nFirst-use card\nFAILED \nDEBT RECOVERY\nFARE Management\nPayment Module\nAFC\nDebt Recovery List\nDebt Recovery Create Response\nAttempt Debt Recovery Create \nRequest\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBTED  amount\nMERCHANT INITIATED DEBT RECOVERY – AUTO (1)\nAttempt Debt Recovery Create \nResponse"
+  },
+  {
+    "page": 173,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "Cardholder\nTerminal\nMPGS\nAPI Request\nAPI Response\nCapture API with  the \nDEBTED  amount\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBTED  amount\nFARE Management\nPayment Module\nAFC\nSUCCESSFUL \nDEBT RECOVERY\nFAILED DEBT RECOVERY WILL BE PROCESSED SHARE LIBAIILITY LIMIT (SLL) ACCORDING TO RESPONSE CODE CLASSIFICATION\nMERCHANT INITIATED DEBT RECOVERY – AUTO (2)\nDebt Recovery Create Response\nRemove card from Denylist\nCreate new Denylist version\nUpdate Denylist to \nother terminals\nDenylist Updating Request\nDenylist Updating Response\nNotify any failed \nDenylist Updating"
+  },
+  {
+    "page": 174,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "174\nRecoverable\nInsufficient funds/Over credit limit\n51\nInvalid PIN\n55\nExceeds withdrawal limit\n61\nExceeds withdrawal count limit\n65\nPIN not changed\n71\nAllowable number of PIN tries exceeded\n75\nInvalid/nonexistent “To Account” specified\n76\nInvalid/nonexistent “From Account” specified\n77\nInvalid/Nonexistent account specified\n78\nProcedure:\nUtilize debt recovery procedure to send Authorization Request/0100 \nmessage to attempt debt recovery from issuer or cardholder\nUnrecoverable\nInvalid merchant\n03\nCapture card\n04\nInvalid transaction\n12\nInvalid amount\n13\nInvalid card number\n14\nLost card\n41\nStolen card\n43\nTransaction not permitted to acquirer/terminal\n58\nRestricted card\n62\nSecurity violation\n63\nCryptographic failure\n88\nProcedure:\nUtilize FRR Claim procedure by submitting a First \nPresentment/1240 clearing message without a valid \nauthorization approval\nAFC system should base on the response code to process debt recover properly\nMERCHANT INITIATED DEBT RECOVERY – HIGHLIGHTING (1)"
+  },
+  {
+    "page": 175,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "175\nNot Claimable\nInvalid issuer\n15\nFormat error\n30\nExpired card\n54\nTransaction not permitted to issuer/cardholder\n57\nUnable to route transaction\n92\nDuplicate transmission detected\n94\nSystem error\n96\nProcedure:\nNone – Transit merchant liable\nTemporarily Recoverable\nRefer to card issuer\n01\nDo not honor\n05\nContact card issuer\n70\nPIN Validation not possible\n86\nPurchase Amount Only. No Cash Back Allowed\n87\nAuthorization system or issuer system inoperative\n91\nProcedure:\nMake at least nine attempts at debt recovery from cardholder within 45 \ncalendar days. When all debt recovery attempts are exhausted, debt \nbecomes unrecoverable, and a First Presentment/1240 clearing \nmessage without a valid authorization approval may be submitted. \nMERCHANT INITIATED DEBT RECOVERY – HIGHLIGHTING (2)"
+  },
+  {
+    "page": 176,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "176\nAUTHORIZE API Parameters for MIDR:\n• order.id\n• order.amount - The debt recovery amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• transaction.transit.knownfare.type =DEBT_RECOVERY_MERCHANT_INITIATED\n• transaction.transit.knownfare.transportationMode = TRAIN\n• referenceOrderId is required\n• transaction.resubmission = true\n• Sourceoffunds.type = CARD\nCAPTURE API Parameters for MIDR:\n• order.id - Of the successful Authorize\n• transaction.amount - The total aggregated fare\n• transaction.currency - Same as the successful Authorize\nRetail Like Acceptance – Deferred Authorization WITH referenceOrderId\nMERCHANT INITIATED DEBT RECOVERY – HIGHLIGHTING (3)\nCAPTURE API Parameters for MIDR:\n• order.id - Of the successful Authorize\n• transaction.amount - Same as successful Authorize\n• transaction.currency - Same as successful Authorize\nPAYG – Debt Recovery WITH referenceOrderId\nAUTHORIZE API Parameters for MIDR:\n• order.id\n• order.amount - The debt recovery amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• Sourceoffunds.type = CARD\n• transaction.transit.aggregatedFare.type = DEBT_RECOVERY_MERCHANT_INITIATED\n• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd\n• transaction.transit.aggregatedFare.transportationMode = TRAIN\n• referenceOrderId is required\n• transaction.resubmission = true"
+  },
+  {
+    "page": 177,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "177\nFIRST RIDE RISK\nFIRST RIDE RISK\nAFC"
+  },
+  {
+    "page": 178,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "178\nCardholder\nTerminal\nMPGS\nFirst Ride Risk Create Request\nAPI Request\nAPI Response\nCAPTURE API with  the \nFRR  amount\nFARE Management\nPayment Module\nAFC\nFirst Ride Risk List\nFirst Ride Risk Create Response\nSHARE LIABILITY LIMIT (SLL)\n\nDo not remove card from \nDenylist\n\nUpdate Collected FRR list"
+  },
+  {
+    "page": 179,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "179\n• The authorization declined with response code classified “Unrecoverable” or “Temporarily Recoverable” can be processed with FRR mechanism.\n• As the debt amount is recovered by FRR, the card is not removed from denylist.\n• To remove card from deny list, non-zero debt recovery must be processed to verify the card status.\n• As card is removed from deny with non-zero debt recovery mechanism, the FRR can be applied for this card again.\n• FRR is currently applied to domestic card.\nCAPTURE API Parameters for FRR:\n• order.id\n• order.amount - The FRR amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• Sourceoffunds.type = CARD\n• transaction.transit.aggregatedFare.type = FIRST_RIDE_RISK\n• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd\n• transaction.transit.aggregatedFare.transportationMode = URBAN_BUS\n• referenceOrderId is required\n• transaction.resubmission = true\n• authorizationResponse.date = date of failed authorization\n• authorizationResponse.financialnetwork = from failed authorization\n• authorizationResponse.transactionIdentifier = from failed authorization\n• authorizationResponse.returnAci = from failed authorization\nFRR for PAYG with referenceOrderID\nSHARE LIABILITY LIMIT (SLL)HIGHLIGHTING"
+  },
+  {
+    "page": 180,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "180\nZERO DEBT RECOVERY THROUGH ACQ CALL CENTER\nZERO DEBT \nRECOVERY\nAFC"
+  },
+  {
+    "page": 181,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "181\nCardholder\nAcquirer\nMPGS\nContact to remove card \nfrom Deny list\nInstruct customer \nabout zero debt \nrecovery procedure\nFARE Management\nPayment Module\nAFC\nZero debt recovery Create\nRequest\nVerify the request\n•\nRetrieve information from \nthe zero-debt recovery list\n•\nInitiate Zero debt recovery \namount through portal\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBTED  amount\nFAILED \nNON-ZERO \nDEBT RECOVERY\nZero debt recovery Response\nDisplay FAILED \nTRANSACTION STATUS\nInform customer about \nzero debt recovery status\nDo not remove \ncard from Deny list\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (1)"
+  },
+  {
+    "page": 182,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "182\nCardholder\nMPGS\nFARE Management\nPayment Module\nAFC\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBT  amount\nSUCCESSFUL \nNON-ZERO \nDEBT RECOVERY\nWITH \nSUCCESSFUL \nREVERSAL\nZero debt recovery Create\nResponse\nDisplay SUCESSFUL\nVERIFICATION STATUS\nDisplay the authorization \nwith debt amount\nAPI Request\nAPI Response\nVOID API with  the \nDEBT  amount\nAcquirer\nAuto-Initiated the Reversal \nfor Successful Debt recovery\nUpdate new \ndenylist version\nInform customer when \ncustomer can start use card \nto pay their trip\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (2)"
+  },
+  {
+    "page": 183,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "183\nCardholder\nMPGS\nFARE Management\nPayment Module\nAFC\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBT  amount\nSUCCESSFUL \nNON-ZERO \nDEBT RECOVERY\nWITH \nSUCCESSFUL \nREVERSAL\nZero debt recovery Create\nResponse\nDisplay SUCESSFUL\nVERIFICATION STATUS\nDisplay the authorization \nwith debt amount\nAPI Request\nAPI Response\nVOID API with  the \nDEBT  amount\nAcquirer\nAuto-Initiated the Reversal \nfor Successful Debt recovery\nUpdate new \ndenylist version\nInform customer \n•\nwhen customer can start use \ncard to pay their trip\n•\nReverse the fund asap.\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (3)"
+  },
+  {
+    "page": 184,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "184\nCardholder\nMPGS\nFARE Management\nPayment Module\nAFC\nAPI Request\nAPI Response\nAuthorize API with  the \nDEBT  amount\nSUCCESSFUL \nNON-ZERO \nDEBT RECOVERY\nWITH \nFAILED \nREVERSAL\nZero debt recovery Response\nDisplay SUCESSFUL\nVERIFICATION STATUS\nSynchronize \ntransaction data internally\nZero debt recovery Reversal Request\nAPI Request\nAPI Response\nVOID API with  the \nDEBT  amount\nZero debt recovery  Reversal Response\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (3)\nDisplay the authorization \nwith debt amount\nAuto-Initiated the Reversal \nfor Successful Debt recovery\nInform customer when \ncustomer can start use card \nto pay their trip\nAcquirer\nUpdate new \ndenylist version\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating"
+  },
+  {
+    "page": 185,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "185\nCardholder\nMPGS\nFARE Management\nPayment Module\nAFC\nSUCCESSFUL \nNON-ZERO \nDEBT RECOVERY\nWITH \nFAILED \nREVERSAL\nDenylist Updating Request\nDenylist Updating Response\nUpdate Denylist to \nother terminals\nNotify any failed \nDenylist Updating\nZero Debt Recovery  Reversal\nResponse\nAttempt to send \nthe reversal until \ngot successful\nAPI Request\nAPI Response\nVOID API with  the \nDEBT  amount\nZero Debt Recovery Reversal \nRequest\nVerify card is in \ndeny list or not\nNo update the \nDeny list\nUpdate new \ndenylist version\nAcquirer\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER (4)"
+  },
+  {
+    "page": 186,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "186\nZERO Debt Recovery for Retail Like Acceptance – Deferred Authorization\nAUTHORIZE API Parameters for MIDR:\n• order.id\n• order.amount - The debt recovery amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• transaction.transit.knownfare.type =DEBT_RECOVERY_MERCHANT_INITIATED\n• transaction.transit.knownfare.transportationMode = TRAIN\n• referenceOrderId is required\n• transaction.resubmission = true\n• Sourceoffunds.type = CARD\nVOID API Parameters for MIDR:\n• transaction.targetTransactionId - The identifier for the transaction you wish to void (That is the \n{transactionId} URL field for REST and the transaction.id field for NVP)\nZERO DEBT RECOVERY – ACQUIRER CALL CENTER HIGLIGHTING\nPAYG – Debt Recovery WITH referenceOrderId\nAUTHORIZE API Parameters for MIDR:\n• order.id\n• order.amount - The debt recovery amount\n• order.currency\n• transaction.id - Unique value\n• Transaction.source = MERCHANT\n• Sourceoffunds.type = CARD\n• transaction.transit.aggregatedFare.type = DEBT_RECOVERY_MERCHANT_INITIATED\n• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd\n• transaction.transit.aggregatedFare.transportationMode = TRAIN\n• referenceOrderId is required\n• transaction.resubmission = true\nVOID API Parameters for MIDR:\n• transaction.targetTransactionId - The identifier for the transaction you wish to void (That is the \n{transactionId} URL field for REST and the transaction.id field for NVP)"
+  },
+  {
+    "page": 187,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "187\nOPEN-LOOP TRANSIT PAYMENT IMPLEMENTATION METRO \nTHROUGH MPGS\n17"
+  },
+  {
+    "page": 188,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "188\nNote\nStatus\nTimeline\nIn-charge\nTask\nNo\nSoftware Solution team\nDevelop Transit account for Client\n1\n•\nThe transit back office must include any card in the deny list and make it \navailable to individual transit terminals or to middle offices within 60 minutes \nafter a related authorization is declined by the issuer.\n•\nThe transit back office should not add the cards to deny list when \nauthorization declines are due to technical reasons\n•\nThe transit back office should link the deny or whitelist entries to the \nPayment Account Reference (PAR) if available\nSoftware Solution team\nDevelop List Management\n•\nDeny list\n•\nDebt Recovery List\n•\nFRR List\n•\nZero Debt Recovery List\n•\nZero Debt Recovery Reversal List\n2\n•\nIf the PAN is returned in the authorization response, the returned PAN must \nbe used for the card-not-present debt recovery transaction.\n•\nThe transit back office must remove any card from the deny list and make it \navailable to individual transit terminals or to middle-offices within 60 minutes \nafter the debt recovery authorization is approved\nSoftware Solution team\nDevelop API and function for:\n•\nDebt Recovery  Function\n•\nFRR Function\n•\nZero Debt Recovery Function\n3\nIMPLEMENTATION – DEVELOP FARE MANAGEMENT"
+  },
+  {
+    "page": 189,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "189\nNote\nStatus\nTimeline\nIn-charge\nTask\nNo\n•\nThe transit back office must remove the card from the automatic debt \nrecovery process immediately after the debt recovery authorization has been \napproved by the issuer\n•\nThe transit back office should automatically schedule debt recovery jobs to \nrequest debt recovery authorization\n•\nThe number of attempts to retrieve the debt and the interval between the \nattempts should be configurable and reassessed periodically together with \nMastercard and local issuers to achieve an optimal debt recovery success rate \nwithin a market.\n•\nMastercard recommends a maximum of three debt recovery attempts per \nweek after the outstanding debt is detected.\n•\nThe transit back office should remove the card from the automatic debt \nrecovery process when it considers the debt associated with the card is \nunrecoverable and automatic debt recovery should not be attempted \nindefinitely.\nSoftware Solution team\nDevelop Automated Debt Recovery \n4\n•\nChannel for Debt Recovery: Website or App/ Call Center/ Service Desk/ \nTransit Terminal.\n•\nThe transit back office should only accept the payment account of the card \nthat is on the deny list for paying a debt.\n•\nIf the passenger settles the outstanding debt with other payment method or \naccount, Mastercard recommends removing the card from the deny list only \nafter a successful nominal authorization.\nSoftware Solution team\nDevelop Channel for Passenger to initiate \nDebt recovery\n5\nIMPLEMENTATION – DEVELOP FARE MANAGEMENT"
+  },
+  {
+    "page": 190,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "190\nNote\nStatus\nTimeline\nIn-charge\nTask\nNo\n•\nThe transit back office must capture all details of the passenger’s aggregated \njourneys (for example, date, location, fare) and provide this information to \nthe relevant systems to provide travel history upon the passenger’s request\n•\nThe transit back office must provide the travel history for at least 120 days.\n•\nPAYG, are not displayed\nSoftware Solution team\nDevelop Transaction History on Client \napplication\n6\n•\nThe transit back office should be able to validate in real time whether a card \nhas checked in for revenue inspection\nSoftware Solution team\nDevelop Inspector system for checking\n7\nSoftware Solution team\nDevelop API collection for Fare \nManagement’s communication\n8\nSoftware Solution team\nDevelop Fare Pricing with\n•\nAPI integration with Transit \nManagement Systems\n•\nManual Fare configuration with many \nfare type.\n•\nFare calculation according Ticket Type\n9\nSoftware Solution team\nDevelop Fare payment processing \naccording to transit model\n10\nIMPLEMENTATION – DEVELOP FARE MANAGEMENT"
+  },
+  {
+    "page": 191,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "191\nNote\nStatus\nTimeline\nIn-charge\nTask\nNo\n•\nThe transit back office must collect each transaction from every terminal, \nduring entry as well as exit, if applicable.\n•\nThe PAN  Token and the application cryptogram as well as transit and general \ndata such as the bus line, stop information, date, time, and transaction \nidentifier.\n•\nThe transit back office should additionally collect transaction data of failed \nattempts to access the transit system with cards that failed one or more \neligibility checks. This data can be used by the transit operator to identify \nfailure patterns and resolve issues.\n•\nIn line with PCI DSS, the sensitive Mastercard Contactless transaction data \nmust not be stored after the authorization.\n•\nThis module will collect EMV data\nSoftware Solution team\nDevelop Transaction Data Collection \nmodule for transit to comply PCIDSS\n1\nSoftware Solution team\nDevelop API:\n-\nFor internal communication\n-\nMPGS API for card payment\n2\n•\nAggregation may be stopped after a predefined number of journeys or the \naggregated fare limit may be lower for repeat offenders.\n•\nThe actions taken by the transit back office differ slightly among card \nschemes, because of the differences in the aggregation rules.\n•\nThe transit back office must initiate an online authorization request for a \nnominal amount if no aggregation is active for the card or a device (for \nexample, when the card or device is first seen by the system or when the \nprevious aggregation has been ended).\n•\nTo receive chargeback protection, the maximum aggregation amount for \nMastercard must not exceed the applicable Contactless Transit Aggregated \nlimit defined for the market.\n•\nThe maximum aggregation period for Mastercard is 14 days from the time of \nthe first tap.\n•\nTo avoid chargeback risks, recommend setting the aggregation limit lower \nthan the Contactless Transit Aggregated limit defined for the market\n•\nThe transit back office must initiate an Application Transaction Counter(ATC) \nupdate request to the acquirer with the most recent ATC value at least once, \nevery 20 times a card is used in the transit system from the last authorization \nor ATC update.\nSoftware Solution team\nDevelop Aggregation & Risk Management \nmodule\n3\nIMPLEMENTATION – DEVELOP TRANSACTION PROCESSING"
+  },
+  {
+    "page": 192,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "192\nMARCH 8, 2026\nIMPLEMENTATION – DEVELOP TRANSACTION PROCESSING\nNote\nStatus\nTimeline\nIn-charge\nTask\nNo\n•\nThe payment processing component receives the Mastercard Contactless \ntransaction data and constructs the financial messages and sends them to the \nacquirer\n•\nThe transit back office should separate the Mastercard contactless \ntransaction data as early as possible and keep it out of the systems that do \nnot explicitly require this data.\n•\nThis component initially decrypts the transaction data, if necessary, extracts \nthe PAN and shares it with the Card Data Vault together with the transit token \nif used.\nSoftware Solution team\nDevelop Encrypt and Decryption and \nTransaction Storage\n4"
+  },
+  {
+    "page": 193,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "193\nIMPLEMENTATION – TERMINAL APP & DEVICE MANAGEMENT\nNote\nStatus\nTimeline\nIn-charge\nTask\nNo\nSoftware Solution \nteam\nDevelop app/ services on terminal:\n-\nPayment services\n-\nQR Payment\n-\nDevice status\n3\nSoftware Solution \nteam\nDevelop Device Management \nmodules\n4"
+  },
+  {
+    "page": 194,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "Note\nStatus\nTimeline\nIn-charge\nTask\nNo\nACQ/ MC\nCreate new MSO for transit\n1\nSoftware team/ Acquirer/ \nMC\nDiscuss about business pricing/ \nMerchant onboarding / Terminal \nCertification\n2\nSoftware team/ Acquirer\nSign-up the business contract for \ntransit merchant\n3\nSoftware team/ Acquirer\nComplete all procedure for \nTerminal Certification\n4\nSoftware team/ ATG/ POS \nvendor\nComplete all necessary setup for \ntesting\n5\nAcquirer\nSet up transit merchant on MSO \nfor testing\n6\nAcquirer/Software team/ \nMC\nTesting transit transaction on \nTEST environment\n7\nSoftware team/ Acquirer/ \nMC\nComplete Terminal Certification\n8\nSoftware team/ Acquirer\nSign-off tesing\n9\nSoftware team/Acquirer/ \nATG/ MC\nProduction Migration\n10\n194\nIMPLEMENTATION – TRANSIT CERTIFICATION"
+  },
+  {
+    "page": 195,
+    "width": 792.0,
+    "height": 612.0,
+    "text": "195\n18\nWILL BE UPDATED AFTER DISCUSSION\nBIOMETRIC FOR TRANSIT"
+  }
+]

@@ -1,0 +1,67 @@
+36
+NOTE
+Direct Payment Model
+Hosted Payment Session Model
+Hosted Checkout
+•
+Hosted Payment Session 
+Model uses Session ID as the 
+FPAN for API operation
+•
+Direct Payment use FPAN for 
+API operation
+Create Session API
+Update Session API
+Initiate Checkout API
+Session Management
+Initiate Authentication API
+Authenticate Payer API
+Initiate Authentication API
+Authenticate Payer API
+MPGS handles 3DS authentication
+3DS Authentication
+Authorize API & Capture API
+Pay API
+Void API
+Refund API
+Verify API
+Retrieve Order API
+Retrieve Transaction API
+Authorize API & Capture API
+Pay API
+Void API
+Refund API
+Verify API
+Retrieve Order API
+Retrieve Transaction API
+Single Authorization
+Transaction source & Agreement 
+ID will be updated according to 
+specific scenarios
+Initiate Authentication API
+Authenticate Payer API
+Authorize API & Capture API
+Pay API
+Initiate Authentication API
+Authenticate Payer API
+Authorize API & Capture API
+Pay API
+Credential on file transaction
+Support Gateway Token & 
+Network Token
+Create or Update Token API
+Retrieve token API
+Delete Token API
+Search Token API
+Create or Update Token API
+Retrieve token API
+Delete Token API
+Search Token API
+Tokenization
+Reporting API
+Reporting API
+Reporting
+MODELS & TRANSACTION TYPE SUPPORTING
+NOTE:  
+-
+Ecommerce API will be developed according to Transaction Context to support business demand and card scheme’s mandates

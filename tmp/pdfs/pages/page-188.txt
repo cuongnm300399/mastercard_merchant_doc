@@ -1,0 +1,50 @@
+188
+Note
+Status
+Timeline
+In-charge
+Task
+No
+Software Solution team
+Develop Transit account for Client
+1
+•
+The transit back office must include any card in the deny list and make it 
+available to individual transit terminals or to middle offices within 60 minutes 
+after a related authorization is declined by the issuer.
+•
+The transit back office should not add the cards to deny list when 
+authorization declines are due to technical reasons
+•
+The transit back office should link the deny or whitelist entries to the 
+Payment Account Reference (PAR) if available
+Software Solution team
+Develop List Management
+•
+Deny list
+•
+Debt Recovery List
+•
+FRR List
+•
+Zero Debt Recovery List
+•
+Zero Debt Recovery Reversal List
+2
+•
+If the PAN is returned in the authorization response, the returned PAN must 
+be used for the card-not-present debt recovery transaction.
+•
+The transit back office must remove any card from the deny list and make it 
+available to individual transit terminals or to middle-offices within 60 minutes 
+after the debt recovery authorization is approved
+Software Solution team
+Develop API and function for:
+•
+Debt Recovery  Function
+•
+FRR Function
+•
+Zero Debt Recovery Function
+3
+IMPLEMENTATION – DEVELOP FARE MANAGEMENT

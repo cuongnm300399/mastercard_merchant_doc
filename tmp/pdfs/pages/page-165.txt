@@ -1,0 +1,38 @@
+165
+Cardholder
+Terminal
+MPGS
+FARE Management
+Payment Module
+AFC
+Tap-out Updating status Request
+Tap-out Updating status Response
+Verify Tap-out 
+status
+Tap-out Status Sync Request
+Tap-out Status Sync Response
+•
+Verify Tap-in/ Auth status
+•
+Update Tap-out status
+Gate is opened as:
+•
+Have Tap-in & Successful Auth
+•
+Have Tap-in & No Auth 
+•
+Have Tap-in & Failed Auth 
+(Domestic)
+Gate is closed as:
+•
+No Tap-in & No Auth 
+•
+No Tap-in & Successful Auth
+•
+No Tap-in & Failed Auth
+•
+Have Tap-in & Failed Auth 
+(Cross-border)
+OPEN OR CLOSE TAP-OUT GATE WILL DEPEND ON THE TRANSIT OPERATOR’S OPERATION STRATEGY
+--------------------------------------------------------- JOURNEY 1 ENDING ---------------------------------------------------------
+MOBILITY & TRANSPORT TRANSACTION (MTT) (4)

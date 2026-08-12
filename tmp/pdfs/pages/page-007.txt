@@ -1,0 +1,38 @@
+7
+CONTACTLESS POS TERMINAL TRANSACTION FLOW 
+THROUGH ACQUIRING HOST
+Merchants
+Merchants
+Management
+Acquirers
+Napas Nostro Bank
+Nostro Banks for 
+Cross-border 
+Settlement
+Issuers
+Nostro Bank for Domestic 
+Settlement
+Payment Request
+Payment Response
+Clearing
+Settlement
+Clearing for cards 
+transaction 
+Domestic 
+Settlement
+Authorization API
+Authorization
+ISO 8583
+Napas Settlement
+Napas Settlement
+Authorization
+ISO 8583
+Card Scheme 
+System
+Authorization
+ISO 8583
+Issuers
+Clearing for cards 
+transaction 
+Cross-border 
+Settlement

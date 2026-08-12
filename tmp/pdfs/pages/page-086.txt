@@ -1,0 +1,29 @@
+Cardholder
+Terminal
+MPGS
+API Request
+API Response
+Capture API with  the 
+DEBTED  amount
+Remove card from Debt 
+Recovery list
+API Request
+API Response
+Authorize API with  the 
+DEBTED  amount
+FARE Management
+Payment Module
+AFC
+SUCCESSFUL 
+DEBT RECOVERY
+Debt Recovery Response
+Remove card from Denylist
+Create new Denylist version
+Update Denylist to 
+other terminals
+FAILED DEBT RECOVERY WILL BE PROCESSED FIRST RIDE RISK (FRR) ACCORDING TO RESPONSE CODE CLASSIFICATION
+MERCHANT INITIATED DEBT RECOVERY – AUTO (2)
+Denylist Updating Request
+Denylist Updating Response
+Notify any failed 
+Denylist Updating

@@ -1,0 +1,36 @@
+51
+Tap-in Updating status Request
+Tap-in Updating status Response
+Tap-in Status Sync Request
+Tap-in Status Sync Response
+FARE Management
+Transaction Management
+Terminal
+MPGS
+Denylist Updating Request
+Denylist Updating Response
+Tap-out Updating status Request
+Tap-out Updating status Response
+Authorize API Request with NOMINAL amount
+Authorize API Response with NOMINAL amount
+Tap-out Status Sync Request
+Tap-out Status Sync Response
+Capture API Request with Aggerated amount
+Capture API Response with Aggregated amount
+Debt Recovery Create Request
+Debt Recovery Create Response
+Attempt Debt Recovery Create Request
+Attempt Debt Recovery Create Response
+First Ride Risk Create Request
+First Ride Risk Create Response
+Zero Debt Recovery Create Request
+Zero Debt Recovery Create Response
+Zero Debt Recovery Reversal Request
+Zero Debt Recovery Reversal Response
+ADDITIONAL API DEVELOPMENT FOR TRANSIT
+Authorize API Request with Debt amount
+Authorize API Response with Debt amount
+Capture API Request with FRR amount
+Capture API Response with FRR amount
+Void API Request with Debt amount
+Void API Response with Debt amount

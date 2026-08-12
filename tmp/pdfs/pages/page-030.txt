@@ -1,0 +1,52 @@
+30
+RISK MANAGEMENT FUNCTION
+Transaction Processing 
+Module
+Risk Management
+Negative/Positive Acquirer Lists
+• Card Good List: Checks if the card used in the transaction is on the good list. 
+• BIN Good List: Checks if the BIN, denoted by the first 6 or 8 digits of the card, is on the good list. 
+• Email Address Good List: Checks if the email address used in the transaction is on the good list.
+• Mobile Number Good List: Checks if the Mobile telephone number used in the transaction is on the good list. 
+• Bad Card: Checks if the card used in the transaction is on the bad list
+• BIN Bad List: Checks if the BIN, denoted by the first 6 or 8 digits of the card, is on the bad list.
+• Email Address Bad List: Checks if the email address used in the transaction is on the bad list
+• Merchant BIN Country Bad List: Checks if the issuing country of the card is on the bad list for this Merchant. 
+• Unacceptable Country and 3DS Unauthenticated: For specific Merchants, checks whether the card is not in the acceptable issuing 
+country list and 3DS was not fully authenticated denoted by the ECI indicator of '02’ or '05’.
+• Unknown Country and 3DS Unauthenticated: For specific Merchants, checks whether the card issuing country is unknown and 3DS was 
+not fully authenticated denoted by the ECI indicator of '02’ or '05’.
+• Merchant BIN Bad List: The BIN, denoted by the first 6 digits of the card, is on the bad list for this specific Merchant.
+• IP Country found in the Merchant Bad List: The country of the IP address is on the bad list for this specific Merchant.
+• Approved Merchant BIN List: The BIN,  denoted by the first 6 digits of the card, is not in the approved list for this specific Merchant.
+Merchant 
+Profiles
+Service 
+Profiles
+Counter Velocity
+Daily Transaction Count Exceeded (card): Checks that the card has not been 
+used more than ‘x’ times across all the Acquirers Merchants in the last 24 
+hours. 
+Weekly Transaction Count Exceeded (card): Checks that the card has not 
+been used more than ‘x’ times across all the Acquirers Merchants in the last 7 
+days. 
+Monthly Transaction Count Exceeded (card): Checks that the card has not 
+been used more than ‘x’ times across all the Acquirers Merchants in the last 
+30 days. 
+Transaction is routed to Risk 
+Management to verify Risk 
+Rule Management setup
+Pass or Reject Rules
+Warning Rules
+Value-Base d Velocity
+Daily Spend Limit Exceeded (card): Checks the spend on the card across
+all the Acquirers Merchants does not exceed the set threshold in the last
+24 hours. The threshold will be set in VND with transaction amounts. 
+Weekly Spend Limit Exceeded (card): Checks the spend on the card across
+all the Acquirers Merchants does not exceed the set threshold in the last
+7 days. The threshold will be set in VND with transaction amounts. 
+Monthly Spend Limit Exceeded (card): Checks the spend on the card across 
+all the Acquirers Merchants does not exceed the set threshold in the last 30 
+days. The threshold will be set in VND with transaction amounts. 
+Warning Rules
+OTHER RULES CAN BE SETUP ACCORDING TO THE SERVICE’S PERFORMANCE

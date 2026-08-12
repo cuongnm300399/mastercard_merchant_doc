@@ -1,0 +1,72 @@
+32
+FINANCIAL PROCESSING FUNCTION
+Transaction Processing 
+Module
+Financial Processing 
+Module
+Invoice 
+Issuers
+Merchants (A = B + C)
+• Transaction amount (A)
+• Settlement amount (B) (Merchant receives)
+• Processing fee with acquirer (C) (Merchant pays to ACQ)
+Services (A = B’ + C’)
+• Transaction amount (A)
+• Settlement amount (B’) (Service Provider receives)
+• Processing fee with Service Providers (C’) (SP pays to Merchant)
+Revenue (C’ = C + D)
+• Processing fee with acquirer (C)
+• Processing fee with Service provider (C’)
+• Processing fee revenue (D)
+Invoice 
+Issuing
+SFTP for daily 
+reconciliation file 
+exchange
+Acquirers
+Wallets
+Transaction Accounting
+Reconcile between Merchant’s record and Acquirer’s record
+-
+Matched file – Merchant and Acquirers have
+-
+Mismatch file – 2 sheets
+
+Merchant have but Acquirers does not have
+
+Merchant does not have but Acquirer have.
+Transaction record updating
+Mark the matched/settled record
+Mark the matched/ unsettled record
+Mark the unmatched/ settled record
+Mark the unmatched/ unsettled record
+Reconciliation
+Loyalty point capital
+• Loyalty funding
+• Loyalty available
+Loyalty point earning
+• Loyalty point expense
+• Loyalty point accumulate (client)
+Loyalty point burning
+• Loyalty point collect from client
+• Loyalty point spending
+Loyalty Accounting
+• Reconcile report for Merchants
+• Reconcile report for service providers
+• Settlement report for Merchants
+• Settlement report for service providers
+Financial reports
+Service Providers
+Daily reconciliation file 
+exchange
+NOTE: Should work with Accounting team to have proper accounting for transactions and loyalty service
+Promotion
+• Promotion funding
+• Promotion available
+Promotion transaction
+• Promotion transaction
+• Promotion expense
+Promotion remaining
+• Remained Promotion Funding
+• Remained Promotion Available
+Promotion Accounting

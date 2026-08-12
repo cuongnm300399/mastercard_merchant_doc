@@ -1,0 +1,20 @@
+124
+Cardholder
+Terminal
+MPGS
+First Ride Risk Create Request
+API Request
+API Response
+CAPTURE API with  the 
+FRR  amount
+FARE Management
+Payment Module
+AFC
+First Ride Risk List
+First Ride Risk Create Response
+SHARE LIABILITY LIMIT (SLL)
+
+Do not remove card from 
+Denylist
+
+Update Collected FRR list

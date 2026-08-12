@@ -1,0 +1,49 @@
+13
+OVERVIEW MODULES INTEGRATION
+13
+Website
+Transaction 
+Processing Module
+Risk Management 
+Module
+Payment Processing 
+Module
+Historical Transaction 
+Module
+Merchant/Service/ 
+Terminal Management
+Account Management 
+Module
+Financial Processing 
+Module
+Loyalty & Promotion 
+Module
+Reporting Module
+Merchant Management System
+Operation Management System
+Application
+Web/ App Server
+Acquirer
+E-Wallet
+Integration for 
+payment 
+processing
+Integration for 
+transaction 
+processing status
+Integrate for 
+merchant parameters 
+management
+Integrate for merchant 
+parameters Synchronize
+Web/ App Server
+Payment Request
+Payment Response
+Internal Integration
+Integration for payment 
+processing
+Integrate for internal 
+account parameters 
+management
+Internal Merchant 
+App/ Web Portal

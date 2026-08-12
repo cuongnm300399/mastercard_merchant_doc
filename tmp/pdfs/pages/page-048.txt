@@ -1,0 +1,113 @@
+48
+FARE CONFIGURATION AND MANAGEMENT
+Fare Management
+Transit Management
+Systems
+Integrate for 
+Pricing Sync & 
+Trip information
+Device Management 
+Module
+Integrate for 
+Transit Payment 
+Operation Info
+•
+There is manual Fare Configuration for 
+Transit Fare such as 
+o
+Trip & Fare
+o
+Vehicle Information
+o
+Terminal Information
+o
+Stations
+o
+Fare types (Flat, By Distance, 
+By time,  Multiple trips)
+•
+Support to integrate with Transit 
+Management System for Trip & Fare
+•
+Transit Payment Model Management
+o
+MID
+o
+TID
+•
+Scheduler for Fare Updating
+Fare Configuration
+•
+Bus Ticket Payment
+o
+Aggregation ID
+o
+Ticket Number
+o
+Tap In
+o
+Auth
+o
+Tap out (If have)
+o
+Capture
+o
+Payment Information
+o
+Stations
+o
+Payment Status
+•
+Metro Ticket Payment
+o
+Aggregation ID
+o
+Ticket Number
+o
+Tap In
+o
+Auth
+o
+Tap out 
+o
+Capture
+o
+Payment Information
+o
+Payment Status
+Ticket Payment Management
+•
+Deny List: Managed by Version
+o
+PAN Hash
+o
+Token Hash
+o
+Masked PAN
+o
+Payment Account Reference
+•
+Debt Recovery List: Managed by Version
+o
+Failed Authorization
+o
+Failed tap-out (uncollected Fare)
+•
+FRR List: Managed by Version
+o
+Failed Debt Recovery
+•
+Zero Debt Recovery: Managed by Version
+o
+Successful FRR
+•
+Zero Debt Recovery Reversal List: Managed by Version
+o
+Successful Auth after Successful FRR
+•
+Scheduler for List Updating
+Fare Payment List Management
+Transaction 
+Processing Module
+Integrate for 
+payment operation

@@ -1,0 +1,39 @@
+82
+Cardholder
+Terminal
+MPGS
+FARE Management
+Payment Module
+AFC
+Display Valid
+Card
+PAY AS YOU GO (PAYG) (4)
+Verify Transit model
+Verify Aggregation Info.
+Have Aggregation
+Tap-in Updating status Request
+Tap-in Updating status Response
+Tap-in Status Sync Request
+Tap-in Status Sync Response
+
+Do Aggregation
+
+Update Tap in status
+Aggregation collect request
+Aggregation collect response
+Capture API with 
+AGGREGATED amount
+API Request
+API Response
+AGGREGATION 
+PAYMENT
+COLLECTION
+
+Update aggregated result
+
+Close the aggregation cycle
+Remove Aggregation info
+FAILED AUTHORIZATION WILL BE PROCESSED WITH DEBT RECOVERY AND FIRST RIDE RISK (FRR)
+If Auth with nominal amount is 
+successful & the aggregated fare 
+amount hit to the aggregation limit

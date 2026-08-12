@@ -1,0 +1,72 @@
+18
+MERCHANT MANAGEMENT MODULES – LOYALTY & PROMOTIONS MANAGEMENT
+• Loyalty ID
+• Loyalty Name
+• Period (Timeline for Loyalty 
+Program)
+• Customer types
+• Earn Rate setup
+–
+Earn Rate
+–
+Round up
+–
+Round down
+–
+Condition for point earning
+• Burn rate
+–
+Burn Rate
+–
+Service ID
+• Scheduler for applying
+Loyalty Program Setup
+• Promotion ID
+• Promotion Name
+• Promotion Period
+• Promotion Rule
+–
+Card Payment
+–
+Wallet Payment
+• Promotion Funding
+• Additional Rule
+• Scheduler for applying
+Promotion Campaign
+• L&P Processing ID
+• L&P Name
+• Service ID (Choose multiple 
+service to apply)
+• Processing L&P order
+Loyalty & Promotion 
+Processing 
+Loyalty & Promotion Module
+Account Management 
+Module
+Manage User access
+Synchronize Service Provider 
+Info
+MST Management 
+Module
+Transaction Processing 
+Module
+Risk Management 
+Module
+Payment Processing 
+Module
+Transaction Management Modules
+Financial Processing 
+Module
+Historical Transaction 
+Module
+Reporting Module
+Operation Management Modules
+Synchronize Loyalty & Promotion for 
+processing configuration
+Synchronize Loyalty & Promotion for financial 
+configuration and reporting customize
+Loyalty 
+Program
+Promotion 
+Campaign
+L & P Processing

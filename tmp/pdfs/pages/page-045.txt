@@ -1,0 +1,44 @@
+45
+MPMS vs AFC
+Website
+Application
+Terminals
+Transaction 
+Processing Module
+Risk Management 
+Module
+Payment Processing 
+Module
+Historical Transaction 
+Module
+Merchant/Service/ 
+Terminal Management
+Account Management 
+Module
+Financial Processing 
+Module
+Loyalty Module
+Reporting Module
+Web Server
+App Server
+MDM Server
+Partner Integration 
+Server
+Partner 
+Systems
+Transaction Management Modules
+Operation Management Modules
+Acquirer
+E-Wallet
+Layer 2 - Front-
+end Equipment
+Layer 3 - Concentrator
+Merchant Management Modules
+Layer 4  - Back office
+Layer 5 - Central Clearing House
+•
+The structure is similar between MPMS and AFC system 
+concepts.
+•
+The settlement in layer 5 is processed through acquirer 
+banks

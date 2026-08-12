@@ -1,0 +1,17 @@
+25
+OVERVIEW MPMS TRANSACTION PROCESSING FUNCTIONS
+7
+1.
+Overview Transaction processing Concept
+2.
+Configuration and Sync flow on MPMS
+3.
+Transaction Through in MPMS
+4.
+Transaction Processing Function
+5.
+Risk Management Function
+6.
+Payment Processing Function
+7.
+Financial Processing Function

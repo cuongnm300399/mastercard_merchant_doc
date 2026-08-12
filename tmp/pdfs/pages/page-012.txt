@@ -1,0 +1,33 @@
+12
+MPMS’S FUNCTION MODULES 
+Website
+Application
+Terminals
+Web Server
+App Server
+MDM Server
+Transaction 
+Processing Module
+Risk Management 
+Module
+Payment Processing 
+Module
+Historical Transaction 
+Module
+Merchant/Service/ 
+Terminal Management
+Account Management 
+Module
+Financial Processing 
+Module
+Loyalty Module
+Reporting Module
+Partner Integration 
+Server
+Partner 
+Systems
+Transaction Management Modules
+Merchant Management Modules
+Operation Management Modules
+Acquirer
+E-Wallet

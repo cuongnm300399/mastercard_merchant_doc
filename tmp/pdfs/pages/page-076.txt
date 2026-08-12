@@ -1,0 +1,26 @@
+76
+Cardholder
+Terminal
+MPGS
+API Request
+API Response
+API Response
+Authorize API with 
+ACTUAL amount
+API Request
+Capture API with 
+ACTUAL amount
+SUCCESFUL 
+AUTHORIZATION
+Tap-in Updating status Response
+Update transaction 
+result
+FARE Management
+Payment Module
+AFC
+Record Transaction data 
+for AFC operation
+FAILED AUTHORIZATION WILL BE PROCESSED WITH DEBT RECOVERY AND FIRST RIDE RISK (FRR)
+RETAIL-LIKE ACCEPTANCE – DEFERRED AUTHORIZATION (3)
+Tap-in Status Sync Request
+Tap-in Status Sync Response

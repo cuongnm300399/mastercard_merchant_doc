@@ -1,0 +1,43 @@
+117
+• Deferred Authorization (Offline Authentication method in EMV) will support to increase 
+the passenger experience.
+• Card must support Offline Data Authentication (ODA) with Online Authorization using fast 
+Dynamic Data Authentication (fDDA)
+• Checking against local Deny List and Card Expiration Date.
+• Performing an Account Verification Request (AVR) immediately after a contactless card is 
+first used on an AFC operator’s network, to quickly identify cancelled, lost, or stolen cards
+• Centralizing tap data frequently (typically at least every hour)
+• Authorizing and Clearing each transaction at the end of the travel period (no more than 
+24 hours), to limit the total amount of any outstanding fares due to the AFC operator
+• Submits a Deferred Authorization with the indicator 5206 present in Field 63.3
+• Maintaining and updating deny lists frequently (at least every hour) to prevent cards from 
+being used for further travel where an issuer declined the Authorization request.
+•
+Resubmitting previously declined Authorization requests, in attempt to recover debt 
+owed to the AFC operator (e.g. unpaid fares), and remove cards from the deny list if a 
+subsequent Authorization request is approved.
+MOBILITY TRANSPORT TRANSACTION HIGHLIGHTING
+AUTHORIZE API Parameters for terminal:
+• posTerminal.attended = UNATTENDED
+• posTerminal.location = MERCHANT_TERMINAL_ON_PREMISES
+• posTerminal.cardholerActivated = NOT_CARDHOLDER_ACTIVATED
+• posTerminal.panEntryMode = CONTACTLESS
+• posTerminal.inputCapability = CONTACTLESS_CHIP
+• posTerminal.pinEntryCapability = PIN_NOT_SUPPORTED
+• posTerminal.cardPresenceCapability = CARD_PRESENT
+AUTHORIZE API Parameters for FIRST TAP:
+• order.id
+• order.amount - The nominal amount agreed with acquirer
+• order.currency
+• transaction.id - Unique value
+• sourceOfFunds.provided.card.emvRequest = with valid EMV tag data
+• transaction.transit.aggregatedFare.type = FARE
+• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd
+• transaction.transit.aggregatedFare.transportationMode = URBAN_BUS
+• referenceOrderId is required
+• transaction.resubmission = true
+CAPTURE API Parameters for END OF TRAVEL:
+• order.id - Of the successful Authorize
+• transaction.id - Unique value
+• transaction.amount - The total aggregated fare
+• transaction.currency - Same as the successful Authorize

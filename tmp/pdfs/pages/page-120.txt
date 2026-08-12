@@ -1,0 +1,27 @@
+Cardholder
+Terminal
+MPGS
+API Request
+API Response
+Capture API with  the 
+DEBTED  amount
+API Request
+API Response
+Authorize API with  the 
+DEBTED  amount
+FARE Management
+Payment Module
+AFC
+SUCCESSFUL 
+DEBT RECOVERY
+FAILED DEBT RECOVERY WILL BE PROCESSED SHARE LIBAIILITY LIMIT (SLL) ACCORDING TO RESPONSE CODE CLASSIFICATION
+MERCHANT INITIATED DEBT RECOVERY – AUTO (2)
+Debt Recovery Create Response
+Remove card from Denylist
+Create new Denylist version
+Update Denylist to 
+other terminals
+Denylist Updating Request
+Denylist Updating Response
+Notify any failed 
+Denylist Updating

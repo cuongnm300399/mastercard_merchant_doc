@@ -1,0 +1,24 @@
+179
+• The authorization declined with response code classified “Unrecoverable” or “Temporarily Recoverable” can be processed with FRR mechanism.
+• As the debt amount is recovered by FRR, the card is not removed from denylist.
+• To remove card from deny list, non-zero debt recovery must be processed to verify the card status.
+• As card is removed from deny with non-zero debt recovery mechanism, the FRR can be applied for this card again.
+• FRR is currently applied to domestic card.
+CAPTURE API Parameters for FRR:
+• order.id
+• order.amount - The FRR amount
+• order.currency
+• transaction.id - Unique value
+• Transaction.source = MERCHANT
+• Sourceoffunds.type = CARD
+• transaction.transit.aggregatedFare.type = FIRST_RIDE_RISK
+• transaction.transit.aggregatedFare.aggreationStartDate = <Date> of first trip yyyy-mm-dd
+• transaction.transit.aggregatedFare.transportationMode = URBAN_BUS
+• referenceOrderId is required
+• transaction.resubmission = true
+• authorizationResponse.date = date of failed authorization
+• authorizationResponse.financialnetwork = from failed authorization
+• authorizationResponse.transactionIdentifier = from failed authorization
+• authorizationResponse.returnAci = from failed authorization
+FRR for PAYG with referenceOrderID
+SHARE LIABILITY LIMIT (SLL)HIGHLIGHTING

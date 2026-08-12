@@ -1,0 +1,23 @@
+110
+• Deferred Authorization (Offline Authentication method in EMV) will support to increase the passenger experience.
+• Offline Data Authentication (ODA) with Online Authorization using fast Dynamic Data Authentication (fDDA).
+• Checking against local Deny List and Card Expiration Date.
+• Deferred authorization is sent online after the passenger enters the transit system or connection availability within the day.
+• Submits a Deferred Authorization with the indicator 5206 present in Field 63.3
+• Perform Settlement for approved transactions (i.e. submit them to Clearing)
+• The debt recovery is required for supporting deferred authorization. 
+KNOWN FARE TRANSACTION – DEFERRED AUTHORIZATION HIGHLIGHTING
+AUTHORIZE API Parameters for terminal:
+• transaction.transit.knownFare.type =FARE_DEFERRED_AUTHORIZATION
+•
+transaction.transit.knownFare.transportationMode = URBAN_BUS
+• posTerminal.attended = UNATTENDED
+• posTerminal.location = MERCHANT_TERMINAL_ON_PREMISES
+• posTerminal.cardholerActivated = NOT_CARDHOLDER_ACTIVATED
+• posTerminal.panEntryMode = CONTACTLESS
+• posTerminal.inputCapability = CONTACTLESS_CHIP
+• posTerminal.pinEntryCapability = PIN_NOT_SUPPORTED
+• posTerminal.cardPresenceCapability = CARD_PRESENT
+AUTHORIZE API Parameters :
+• referenceOrderId is required
+• transaction.resubmission = true

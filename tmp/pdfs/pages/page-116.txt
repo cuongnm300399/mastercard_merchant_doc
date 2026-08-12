@@ -1,0 +1,34 @@
+116
+Cardholder
+Terminal
+MPGS
+FARE Management
+Payment Module
+AFC
+MOBILITY & TRANSPORT TRANSACTION (MTT) (5)
+FAILED AUTHORIZATION WILL BE PROCESSED WITH DEBT RECOVERY AND FIRST RIDE RISK (FRR)
+Aggregation collect request
+If new fare amount hit 
+to Aggregation limit
+Aggregation collect response
+Auth API with 
+AGGREGATED amount
+API Request
+API Response
+
+Update aggregated result
+
+Close the aggregation cycle
+
+Add to Debt Recovery list
+
+Update new denylist version
+Remove Aggregation info
+DECLINED 
+AUTHORIZATION
+Denylist Updating Request
+Denylist Updating Response
+Update Denylist to 
+other terminals
+Notify any failed 
+Denylist Updating

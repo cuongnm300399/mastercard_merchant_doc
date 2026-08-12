@@ -1,0 +1,13 @@
+65
+FIRST RIDE RISK (FRR) OR SHARE LIABILITY LIMIT (SLL)
+• Applicable to transit debt that is not recoverable via Debt Recovery process
+• Provides shared liabilities between transit merchants and card issuers with limited protection to transit 
+merchants for the first non-approved contactless transit transaction based on aggregation models. 
+• Applicable to domestic and possibly extended to neighboring countries based on coverage agreements.
+• Ensures a consistent global approach in managing First Ride Risk that can be configured at the country 
+level.
+CAPTURE API
+Issuer
+Merchant-initiated
+System scheduled
+Fare Management

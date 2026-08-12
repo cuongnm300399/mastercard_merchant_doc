@@ -1,0 +1,77 @@
+31
+PAYMENT PROCESSING FUNCTION
+Transaction Processing 
+Module
+Risk Management
+Payment Processing
+API Gateway
+MPGS Gateway 
+-
+MID
+-
+API Credential  information
+-
+API integration collection
+Another international gateway 
+-
+MID
+-
+API Credential information
+-
+API integration collection
+Napas
+-
+MID
+-
+API Credential information
+-
+API integration collection
+Wallet
+-
+Integration information
+-
+API Credential information
+-
+API integration collection
+ISO Gateway
+MC ISO message 
+-
+MID
+-
+Message Encryption keys
+-
+ISO Message collection
+Another international ISO 
+message 
+-
+MID
+-
+Message Encryption keys
+-
+ISO Message collection
+Napas ISO message 
+-
+MID
+-
+Message Encryption keys
+-
+ISO Message collection
+Payment Initiator
+Key Management System
+Synchronize keys to device:
+•
+For communication
+•
+For PAN Hash Processing
+Synchronize keys to external 
+partner for communication if 
+needed
+Token Vault/ Card Data Vault
+• Client ID
+• Card Schemes
+• Encrypted card
+• PAN Hash
+• Masked card number
+• Token number
+• Payment account Reference (PAR)
+• Wallet information

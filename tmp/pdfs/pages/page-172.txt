@@ -1,0 +1,35 @@
+172
+Cardholder
+Terminal
+MPGS
+Debt Recovery Create Request
+API Request
+API Response
+Authorize API with  the 
+DEBTED  amount
+Temporarily Recoverable & 
+Recoverable Response code –
+Keep sending 14 days (4 
+attempts)
+SLL will be applied for:
+Failed Debt Recover with 
+in 5 days
+Response code in Category 
+1
+First-use card
+FAILED 
+DEBT RECOVERY
+FARE Management
+Payment Module
+AFC
+Debt Recovery List
+Debt Recovery Create Response
+Attempt Debt Recovery Create 
+Request
+API Request
+API Response
+Authorize API with  the 
+DEBTED  amount
+MERCHANT INITIATED DEBT RECOVERY – AUTO (1)
+Attempt Debt Recovery Create 
+Response

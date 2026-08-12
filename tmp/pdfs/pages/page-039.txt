@@ -1,0 +1,42 @@
+39
+Note
+Status
+Timeline
+In-charge
+Task
+No.
+Merchant
+Develop MPMS function & API Integration flow
+1.
+Merchant/ Acquirer
+Discuss about business pricing/ Merchant onboarding 
+with Acquirer
+2
+Merchant/ Acquirer
+Sign-up the business contract for transaction processing 
+through payment gateway
+3
+Acquirer/ MPGS
+Create new MSO for transit (If needed)
+4
+Acquirer/ MPGS
+Open MPGS project for new MSO setup
+5
+Acquirer/ MPGS/ Merchant
+Setup merchant profile for transit testing
+6
+Acquirer/ MPGS/ Merchant
+Process MPGS API integration testing
+7
+Acquirer/ MPGS
+Process DCF testing (If Acquirer did not support new 
+features before)
+8
+Acquirer/ MPGS
+Do Production Migration (for new MSO) or Create 
+production merchant profile
+9
+Acquirer/ MPGS/ Merchant
+Pilot
+10
+OVERVIEW IMPLEMENTATION TASKS

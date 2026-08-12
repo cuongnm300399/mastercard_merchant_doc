@@ -1,0 +1,50 @@
+Note
+Status
+Timeline
+In-charge
+Task
+No
+ACQ/ MC
+Create new MSO for transit
+1
+Software team/ Acquirer/ 
+MC
+Discuss about business pricing/ 
+Merchant onboarding / Terminal 
+Certification
+2
+Software team/ Acquirer
+Sign-up the business contract for 
+transit merchant
+3
+Software team/ Acquirer
+Complete all procedure for 
+Terminal Certification
+4
+Software team/ ATG/ POS 
+vendor
+Complete all necessary setup for 
+testing
+5
+Acquirer
+Set up transit merchant on MSO 
+for testing
+6
+Acquirer/Software team/ 
+MC
+Testing transit transaction on 
+TEST environment
+7
+Software team/ Acquirer/ 
+MC
+Complete Terminal Certification
+8
+Software team/ Acquirer
+Sign-off tesing
+9
+Software team/Acquirer/ 
+ATG/ MC
+Production Migration
+10
+194
+IMPLEMENTATION – TRANSIT CERTIFICATION

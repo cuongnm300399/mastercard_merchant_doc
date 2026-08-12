@@ -1,0 +1,25 @@
+192
+MARCH 8, 2026
+IMPLEMENTATION – DEVELOP TRANSACTION PROCESSING
+Note
+Status
+Timeline
+In-charge
+Task
+No
+•
+The payment processing component receives the Mastercard Contactless 
+transaction data and constructs the financial messages and sends them to the 
+acquirer
+•
+The transit back office should separate the Mastercard contactless 
+transaction data as early as possible and keep it out of the systems that do 
+not explicitly require this data.
+•
+This component initially decrypts the transaction data, if necessary, extracts 
+the PAN and shares it with the Card Data Vault together with the transit token 
+if used.
+Software Solution team
+Develop Encrypt and Decryption and 
+Transaction Storage
+4

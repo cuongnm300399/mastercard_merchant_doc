@@ -1,0 +1,14 @@
+132
+MASTERCARD TRANSIT TRANSACTION FLOW FOR METRO 
+THROUGH MPGS
+15
+1.
+Transit implementation scope
+2.
+Pay As You Go (PAYG) 
+3.
+Merchant Initiated Debt Recovery
+4.
+First Ride Risk
+5.
+Zero Debt Recovery

@@ -1,0 +1,53 @@
+33
+OVERVIEW SYSTEM CONNECTION – USER INTERFACE 
+Merchant 
+Monitoring
+MERCHANT INTERFACE
+CLIENT
+INTERFACE
+Merchant Web 
+for client
+• MFA for access with Admin 
+user and Operator users
+• Dashboard for mobile to view
+–
+Daily volume
+–
+Est. Cost for processing
+–
+Est. Revenue
+• Transaction performance
+• System performance
+• Number of Client
+• Other status
+• MFA for access
+• Sell Product on mobile
+• Manage client account 
+with Loyalty point
+Merchant app for 
+client
+Merchant 
+Monitoring
+Admin User
+•
+Can config merchant/ service & 
+terminal.
+•
+Full access
+Operator Users
+•
+View config merchant/ service & 
+terminal.
+• Dashboard
+• Merchant Management
+• Transaction Search
+• Risk rule setup
+• Loyalty & Promotion Setup
+• Transaction Processing setup
+• Admin User Management
+FUNCTIONS
+• Online Shopping
+• Account Management
+• Transaction History
+• Loyalty Management
+FUNCTIONS

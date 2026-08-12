@@ -1,0 +1,36 @@
+127
+Cardholder
+Acquirer
+MPGS
+Contact to remove card 
+from Deny list
+Instruct customer 
+about zero debt 
+recovery procedure
+FARE Management
+Payment Module
+AFC
+Zero debt recovery Create
+Request
+Verify the request
+•
+Retrieve information from 
+the zero-debt recovery list
+•
+Initiate Zero debt recovery 
+amount through portal
+API Request
+API Response
+Authorize API with  the 
+DEBTED  amount
+FAILED 
+NON-ZERO 
+DEBT RECOVERY
+Zero debt recovery Response
+Display FAILED 
+TRANSACTION STATUS
+Inform customer about 
+zero debt recovery status
+Do not remove 
+card from Deny list
+ZERO DEBT RECOVERY – ACQUIRER CALL CENTER (1)

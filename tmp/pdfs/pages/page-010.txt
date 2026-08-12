@@ -1,0 +1,19 @@
+10
+ROLE OF MERCHANT MANAGEMENT SYSTEM IN PAYMENT
+Merchants
+Management
+• Support to expand payment channel for different digital sale channels.
+• Be technical readiness for new payment method integration 
+• Be convenience to manage payment for goods & services
+• Centralize payment management through different channels 
+• Attract more customers through different payment channel connections.
+• Manage risk & fraud through payment channels.
+• Be easy to create loyal customer through monitor their shopping behavior 
+with loyalty program or promotion program
+TECH
+BIZ
+• Be easy to connect Third Party Invoice issuer and other vendors for financial 
+operation activity.
+• Manage Payment processing cost effectively
+• Visualize & customize the reporting according to management activities.
+OPS

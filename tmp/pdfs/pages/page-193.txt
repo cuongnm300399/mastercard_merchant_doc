@@ -1,0 +1,23 @@
+193
+IMPLEMENTATION – TERMINAL APP & DEVICE MANAGEMENT
+Note
+Status
+Timeline
+In-charge
+Task
+No
+Software Solution 
+team
+Develop app/ services on terminal:
+-
+Payment services
+-
+QR Payment
+-
+Device status
+3
+Software Solution 
+team
+Develop Device Management 
+modules
+4

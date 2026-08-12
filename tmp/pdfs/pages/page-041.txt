@@ -1,0 +1,39 @@
+41
+Layer 1 
+Fare Media
+Layer 2 
+Front-end Equipment
+Layer 3 
+Concentrator
+Layer 4 
+Back office
+Terminal Management System
+Usage Data Collection System
+Fare Configuration 
+& Management
+Bus validator
+Inspector Device
+Service desk
+Mobile device
+Layer 5 
+Central Clearing House
+Clearing & Settlement
+Common Reporting
+Revenue Partitioning
+EMV 
+Contactless card
+QR Scan
+Device 
+Payment
+Cash
+Contactless Public 
+Transportation card
+E-wallet
+Bus Management
+System
+Transit Back-office
+System
+*** Citizenship card is removed from the Layer 1 – because of processing cost. We can use KYC through application as another option 
+TRANSIT AUTOMATED FARE COLLECTION (AFC) CONCEPT – 5 LAYERS
+Metro Management
+System

@@ -1,0 +1,22 @@
+42
+EMV 
+Contactless card
+QR Scan
+Device 
+Payment
+Cash
+Contactless Public 
+Transportation card
+E-wallet
+• Record Cash volume into system for analysis
+• Digitize the operation with paper ticket and cash  
+• Build up EMV card payment for transit
+• Accept the card payment from all issued bank cards  
+• Build up QR payment 
+• Create e-ticket system through QR payment  
+• Accept the advance Device payment 
+• Build up open payment 
+integration system with 
+popular e-wallet 
+• Maintain the existing Fare card (if have)
+LAYER 1 – DEFINE & TARGET

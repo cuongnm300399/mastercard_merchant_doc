@@ -1,0 +1,22 @@
+3
+Acquirer
+Issuer
+Merchant
+Cardholder
+•
+Contract with the merchant and 
+•
+Enable card payments acceptance
+National or/and 
+international network
+•
+Merchant equipped with a POS terminal
+•
+Bank that issues the payment card and 
+gives it to the cardholder
+•
+Owner of a payment card
+4 PATIES MODEL IN CARD PAYMENT
+Card Issuing
+Card 
+Acceptance

@@ -1,0 +1,13 @@
+6
+OVERVIEW CARD PAYMENT TRANSACTION FLOW
+WITH
+MERCHANT PAYMENT MANAGEMENT SYSTEM
+2
+1.
+Contactless POS through Acquiring host
+2.
+Ecommerce transaction through MPGS
+3.
+Contactless POS through MPGS
+4.
+Role of MPMS

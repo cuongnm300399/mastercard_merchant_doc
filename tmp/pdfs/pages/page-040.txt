@@ -1,0 +1,17 @@
+40
+TRANSIT AUTOMATED FARE COLLECTION (AFC) SYSTEM
+9
+1.
+Transit AFC Concept
+2.
+Layer 1 – Fare Media
+3.
+Layer 2 - Front-end Equipment
+4.
+Layer 3 – Concentrator
+5.
+Layer 4 - Back office
+6.
+Layer 5 - Central Clearing House
+7.
+MPMS vs AFC

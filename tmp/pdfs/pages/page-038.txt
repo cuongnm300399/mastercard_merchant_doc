@@ -1,0 +1,43 @@
+38
+38
+38
+AUTHENTICATE PAYER API Request
+AUTHENTICATE PAYER API Response
+Initiate Cardholder Authentication
+Frictionless
+(No OTP/ No authentication methods)
+Redirect to Payment page
+Notify authentication result
+Challenge
+(OTP/ Other authentication methods)
+•
+Redirect to Authentication page
+•
+Notify authentication result
+•
+Redirect to Payment page
+Process Cardholder Authentication
+Failed authentication - STOP
+Synchronize 
+authentication data
+Successful authentication Verify card 
+Synchronize authentication data 
+& Request Verify card
+VERIFY API Request
+Verify card information with Issuer
+VERIFY API Response
+Failed Verification – Notify and STOP
+Successful Verification – Notify result 
+Collect card information: 
+•
+First 8, Last 4
+•
+PAR
+Web/App
+Cardholders
+MPMS
+MPGS
+3DS Directory 
+Servers
+Issuer ACS
+SAMPLE FLOW – 3DS AUTHENTICATION & VERFY CARD (2)

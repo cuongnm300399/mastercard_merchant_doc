@@ -1,0 +1,9 @@
+22
+6
+1.
+Financial Processing Module
+2.
+Historical Transaction Module
+3.
+Reporting Module
+OPERATION MANAGEMENT MODULES

@@ -1,0 +1,46 @@
+162
+Cardholder
+Terminal
+MPGS
+Tap In for Journey 1
+
+CDA check
+
+Denylist check
+
+Expiry date check
+FARE Management
+Payment Module
+AFC
+Tap-in Updating status Request
+Display Valid
+Card
+Verify Transit model
+Verify Aggregation Info.
+FAILED VALIDATION 
+AT TERMINAL
+Tap-in Status Sync Request
+Add to Denylist at Tap-
+in Terminal
+•
+Display Invalid Card
+•
+Do not open gate.
+Tap-in Updating status Request
+Tap-in Updating status Response
+•
+Update new denylist version
+•
+Update Tap-in status
+Denylist Updating Request
+Denylist Updating Response
+Update Denylist to 
+other terminals
+Notify any failed 
+Denylist Updating
+Deny list updating & Tap-in 
+status is sync to AFC
+Verify Tap-in 
+status
+Tap-in Status Sync Response
+MOBILITY & TRANSPORT TRANSACTION (MTT) (1)

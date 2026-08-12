@@ -1,0 +1,69 @@
+23
+• Financial Processing Module:  is for financial operation such as accounting, 
+invoice issuing, reconciliation, settlement,…
+• Historical Transaction Module: It serves the transaction data such as transaction 
+data, API log request & response,… and provide data for front-end dashboard
+• Reporting Module: Build up reports for management and monitor system
+Historical Transaction 
+Module
+Financial Processing 
+Module
+Reporting Module
+Operation Management System
+OPERATION MANAGEMENT MODULES
+Financial Processing
+Accounting setup
+• Merchant & Bank
+–
+Merchant ID
+–
+Settlement amount
+–
+Processing Amount 
+• Merchant & Service Provider 
+–
+Service ID
+–
+Settlement amount
+–
+Processing Amount
+–
+Commission Amount (If have)
+• Loyalty point
+–
+Service ID
+–
+Expense for point
+• Promotion Campaign
+–
+Service ID
+–
+Expense for promotion
+Invoice Integration
+Reconciliation & Settlement
+Historical Transaction Module
+Transaction Data Record
+• Transaction date
+• MID & Service ID
+• Processed by
+• Payment method
+• Card/ Wallet ID/…
+• Transaction Amount
+• Reference ID/ Order ID/ Ref. code
+• Approval code
+• Response code
+• Invoice ID
+• Reconciliation status
+• Settlement status.
+• View log
+Reporting Module
+• Gateway processing fee report
+• Transaction volume by MID
+• Transaction volume by Service ID
+• Processing fee by MID
+• Processing fee by Service ID
+• Pending settlement report
+• Mismatch reconciliation report
+• Acquiring volume by MPGS
+• Acquiring volume by Napas
+• Other reports
