@@ -1830,18 +1830,18 @@ Mastercard PAYG đã có `AUTHORIZE` danh nghĩa ở đầu chu kỳ nên khi đ
 **[Đề xuất kỹ thuật]** PDF không định nghĩa máy trạng thái hành trình, giá mặc định/tối đa hoặc cách xử lý thiếu lượt chạm. Các mã dưới đây chỉ là mẫu thiết kế:
 
 ```mermaid
-stateDiagram-v2
-    [*] --> CREATED
-    CREATED --> TAPPED_IN
-    TAPPED_IN --> TAPPED_OUT: Lượt chạm ra hợp lệ
-    TAPPED_IN --> INCOMPLETE: Thiếu chạm ra hoặc hết thời hạn
-    TAPPED_OUT --> FARE_CALCULATED
-    INCOMPLETE --> FARE_CALCULATED: Áp dụng chính sách đã được phê duyệt
-    FARE_CALCULATED --> AGGREGATED
-    AGGREGATED --> PAID
-    AGGREGATED --> DEBT
-    PAID --> CLOSED
-    DEBT --> CLOSED: Chỉ đóng hành trình, không đóng khoản nợ
+flowchart TB
+    START(["Bắt đầu"]) --> CREATED["CREATED"]
+    CREATED --> TAPPED_IN["TAPPED_IN"]
+    TAPPED_IN -->|Lượt chạm ra hợp lệ| TAPPED_OUT["TAPPED_OUT"]
+    TAPPED_IN -->|Thiếu chạm ra hoặc hết thời hạn| INCOMPLETE["INCOMPLETE"]
+    TAPPED_OUT --> FARE_CALCULATED["FARE_CALCULATED"]
+    INCOMPLETE -->|Áp dụng chính sách đã được phê duyệt| FARE_CALCULATED
+    FARE_CALCULATED --> AGGREGATED["AGGREGATED"]
+    AGGREGATED --> PAID["PAID"]
+    AGGREGATED --> DEBT["DEBT"]
+    PAID --> CLOSED["CLOSED"]
+    DEBT -->|Chỉ đóng hành trình, không đóng khoản nợ| CLOSED
 ```
 
 Các chính sách khách hàng phải chốt trước khi lập trình:
